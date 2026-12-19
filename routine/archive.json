@@ -1256,6 +1256,59 @@
   },
   "archived": "2026-12-07"
  },
+ "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+  "EN": {
+   "and": [
+    "Please see the official README: it does not mention an Android version."
+   ],
+   "bani": "Path of Exile 2 has thousands of passive nodes (small points on a skill tree), gems and items. Working out how they combine by hand was very hard. The community built one program that shows the result at once.",
+   "job": "gamers, Path of Exile 2 players, game guide writers, content creators",
+   "kahan": "Gaming communities, guide writers, streamers and YouTube creators who share builds.",
+   "kya": "An offline build planner for the game Path of Exile 2. You plan your character, skills and items, and the program works out your damage and defence numbers.",
+   "need": "Useful for a player who wants a strong character without having to restart the game after a mistake. For example, you paste a new item (a piece of game gear) and instantly see whether your damage goes up or down.",
+   "plat": [
+    "Windows"
+   ],
+   "rn": "Low risk because it is only an offline planner and the download comes from the official Releases page on GitHub. It does not hack or change the game; items arrive by copy and paste (questions 1 to 5 are all no).",
+   "type": "Game helper program (offline build planner, desktop)",
+   "win": [
+    "From this repo's Releases page on GitHub, download the install wizard or the portable zip (as the README says).",
+    "Run the install wizard, or unzip the file and open the program; it updates itself."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Android ke liye koi version README mein nahi bataya gaya."
+   ],
+   "bani": "Path of Exile 2 mein hazaaron passive nodes (skill tree ke chhote points), gems aur items hain. Inka asar haath se hisaab lagana bahut mushkil tha. Community ne ek aisa program banaya jo sab combination ka result turant dikhata hai.",
+   "job": "gamers, Path of Exile 2 players, game guide writers, content creators",
+   "kahan": "Gaming community, game guide aur build share karne wale streamers, YouTube creators.",
+   "kya": "Path of Exile 2 game ke liye offline build planner: aap apna character, skills aur items plan karte ho aur program damage aur defence ke numbers nikaal deta hai.",
+   "lang": [
+    [
+     "Lua",
+     99.7
+    ],
+    [
+     "Other",
+     0.3
+    ]
+   ],
+   "need": "Jo player apna character sahi banana chahta hai, par game ke andar galti karke dubara shuru nahi karna chahta, use ye kaam aata hai. Jaise: aap ek naya item (game ka saaman) paste karte ho aur turant dekh lete ho ki damage badhega ya ghatega.",
+   "plat": [
+    "Windows"
+   ],
+   "r": "low",
+   "rn": "Low risk: ye sirf ek offline planner hai aur download GitHub ke official Releases page se aata hai. Game ko hack ya change nahi karta; items copy-paste se aate hain (sawaal 1 se 5 sab no).",
+   "t": "life",
+   "type": "Game helper program (offline build planner, desktop)",
+   "win": [
+    "GitHub par is repo ke Releases page se install wizard ya portable zip download karein (README ke anusaar).",
+    "Install wizard chalayein ya zip ko extract karke program kholein; update khud ho jata hai."
+   ]
+  },
+  "archived": "2026-12-20"
+ },
  "PurpleDoubleD/locally-uncensored": {
   "EN": {
    "and": [
@@ -2486,65 +2539,6 @@
   },
   "archived": "2026-12-19"
  },
- "dream-num/univer": {
-  "EN": {
-   "and": [
-    "Please see the official README: Univer runs inside a web project, and a computer is a better place than an Android tablet to build with it."
-   ],
-   "bani": "Every company needs spreadsheets inside its software, but building one from zero is very hard. The Univer team built this whole office layer ready-made, with formulas, formatting and plugins (add-ons).",
-   "job": "Web developers, SaaS founders, product teams, automation builders",
-   "kahan": "Business software, finance dashboards, HR tools, education platforms, reporting apps.",
-   "kya": "An open-source spreadsheet like Excel and a document editor like Word that you can place inside your own website or app. An AI agent can connect to it too.",
-   "need": "If you are building HR, billing or accounts software and need an Excel-like table, you can plug in Univer instead of writing a new editor. Example: in a school fees app, a teacher fills an Excel-like table and runs formulas right inside the app.",
-   "plat": [
-    "Web app",
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Low risk: this is a developer library installed from the official npm registry (the public store for JavaScript packages). It needs no account control and runs no internet script. Some commercial packages need a separate license, so check the license before use.",
-   "type": "SDK (ready-made building blocks for developers) + open-source Sheets and Docs",
-   "win": [
-    "Install Node.js and `pnpm`, then in your web project run: `pnpm add @univerjs/presets @univerjs/preset-sheets-core`",
-    "The next code steps are in the Quick start of the official README."
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: Univer web project ke andar chalta hai, Android tablet par development ke liye computer behtar hai."
-   ],
-   "bani": "Har company ko apne software mein spreadsheet chahiye hota hai, lekin zero se banana bahut mushkil hai. Univer team ne ye pura office layer ready-made bana diya, jisme formulas, formatting aur plugins (add-ons) hain.",
-   "job": "Web developers, SaaS founders, product teams, automation builders",
-   "kahan": "Business software, finance dashboards, HR tools, education platforms, reporting apps.",
-   "kya": "Ek open-source Excel jaisa spreadsheet aur Word jaisa document editor, jo aap apni website ya app ke andar laga sakte hain. AI agent bhi isse connect ho sakta hai.",
-   "lang": [
-    [
-     "TypeScript",
-     98.9
-    ],
-    [
-     "Other",
-     1.1
-    ]
-   ],
-   "need": "Aap apna HR, billing ya accounts software bana rahe hon aur usme Excel jaisa table chahiye, to naya editor likhne ki jagah Univer laga sakte hain. Example: aapki school ki fees app mein teacher seedha sheet jaisa table bharein aur formulas chalayein.",
-   "plat": [
-    "Web app",
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "low",
-   "rn": "Low risk: ye developer library hai, official npm package se install hoti hai, na koi account control chahiye na internet script chalti hai. Commercial packages ke liye alag license lag sakta hai, to use se pehle license check karein.",
-   "t": "infra",
-   "type": "SDK (developers ke liye ready-made building blocks) + open-source Sheets/Docs",
-   "win": [
-    "Node.js aur `pnpm` install karein, phir apne web project mein: `pnpm add @univerjs/presets @univerjs/preset-sheets-core`",
-    "Aage ke code steps official README ke Quick start mein diye gaye hain."
-   ]
-  },
-  "archived": "2026-11-19"
- },
  "elastic/elasticsearch": {
   "EN": {
    "and": [
@@ -3062,6 +3056,65 @@
    ]
   },
   "archived": "2026-12-19"
+ },
+ "google-gemini/gemini-skills": {
+  "EN": {
+   "and": [
+    "On Android inside a Termux terminal with Node.js installed, run: `npx skills add google-gemini/gemini-skills --skill gemini-api-dev`",
+    "Inside a mobile terminal running Claude Code CLI, run: `/plugin install gemini-skills@gemini-skills`"
+   ],
+   "bani": "Large Language Models (LLMs) have fixed training data while software libraries change quickly, causing AI assistants to write deprecated API calls. To fix this gap, the Google team created this skills repository. It provides up-to-date context and best practice guidelines to coding assistants, improving Gemini code generation accuracy up to 96% with Gemini 3.1 Pro.",
+   "job": "developers, AI engineers, Claude Code users, automation builders",
+   "kahan": "Software development firms, AI automation startups, multi-modal app studios (real-time audio and video apps), and cloud engineering teams.",
+   "kya": "This project is a collection of pre-built skills designed to give AI coding assistants (such as Claude Code, Cursor, or Antigravity) updated context about the Gemini API, SDKs, and development best practices. It includes modules like gemini-api-dev, gemini-api-cli, gemini-embeddings-rag, and gemini-live-api-dev. These skills teach your AI tool how to write accurate code for text generation, real-time audio/video streaming, vector search (RAG) stores, and shell commands.",
+   "need": "If you build AI applications using the Gemini API and your AI editor produces outdated code patterns, you should try this repo. For example, loading these skills into your coding assistant allows it to instantly generate proper code for live audio streaming, vector search retrieval, or image generation without guessing syntax.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Antigravity",
+    "OpenAI Codex",
+    "Node.js"
+   ],
+   "rn": "Low risk because this is a standard collection of prompt/context skills and uses safe package manager install steps. Note that as stated in the README disclaimer, this is not an officially supported Google product and is not eligible for vulnerability rewards. You must set up your own Gemini API key before executing generated scripts.",
+   "type": "A collection of Gemini API skills for AI coding tools",
+   "win": [
+    "To install a specific skill in a Node.js environment, run: `npx skills add google-gemini/gemini-skills --skill gemini-api-dev`",
+    "To add the plugin directly inside Claude Code, run: `/plugin install gemini-skills@gemini-skills`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phone ya tablet par Termux terminal mein Node.js ke sath skill install karne ke liye run karein: `npx skills add google-gemini/gemini-skills --skill gemini-api-dev`",
+    "Mobile command line environment mein Claude Code CLI par setup karne ke liye run karein: `/plugin install gemini-skills@gemini-skills`"
+   ],
+   "bani": "Large Language Models (LLMs) ka knowledge static hota hai aur software development bahut fast change hota hai, jisse AI assistants aksar purane API formats ya purane SDK methods use kar lete hain. Is problem ko solve karne ke liye Google team ne ye skills repo banaya hai jo coding assistants ko latest Gemini 3.1 Pro aur Gemini 3 Flash API standards aur best practices ka updated context deta hai, jisse generated code accuracy 96% tak pahunch sakti hai.",
+   "job": "developers, AI engineers, Claude Code users, automation builders",
+   "kahan": "Software development firms, AI automation startups, multi-modal app studios (real-time voice aur video tools), aur cloud backend teams.",
+   "kya": "Ye project AI coding assistants (jaise Claude Code, Cursor, ya Antigravity) ko Gemini API, SDKs aur coding best practices ki taaza jaankari dene ke liye skills ka ek official-style collection hai. Isme gemini-api-dev, gemini-api-cli, gemini-embeddings-rag, aur gemini-live-api-dev jaise modules milte hain. Ye skills aapke AI tool ko text generation, real-time audio/video streaming, vector search (RAG) stores, aur CLI commands ka sahi code likhna sikhate hain.",
+   "lang": [
+    [
+     "Python",
+     100.0
+    ]
+   ],
+   "need": "Agar aap Gemini API ka istemal karke AI applications bana rahe hain aur aapka coding agent galat ya outdated code generate kar raha hai, to aapko is library ki zarurat hai. Ek practical example: jaise ek automated coding assistant ko latest API documentation ka card dena taaki wo multi-turn chat, file search, ya audio transcription ke liye ek baar mein sahi code likh sake.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Antigravity",
+    "OpenAI Codex",
+    "Node.js"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye ek standard prompt aur instruction skills collection hai jo safe package manager commands use karta hai. Dhyaan rakhein ki README disclaimer ke anusar ye Google ka official product nahi hai aur vulnerability rewards ke liye eligible nahi hai. Code test karne se pehle apni Gemini API keys configure karna zaroori hai.",
+   "t": "agent",
+   "type": "AI coding tools ke liye Gemini API skills ka collection",
+   "win": [
+    "Node.js environment mein specific skill add karne ke liye command run karein: `npx skills add google-gemini/gemini-skills --skill gemini-api-dev`",
+    "Claude Code terminal assistant mein plugin attach karne ke liye ye command chalayein: `/plugin install gemini-skills@gemini-skills`"
+   ]
+  },
+  "archived": "2026-12-20"
  },
  "google-research/paper-orchestra": {
   "EN": {
@@ -4536,6 +4589,79 @@
   },
   "archived": "2026-11-30"
  },
+ "php/php-src": {
+  "EN": {
+   "and": [
+    "The official README does not list Android support or installation steps; this core C source code is designed for desktop and server environments."
+   ],
+   "bani": "This codebase was created to give developers and system engineers direct access to the PHP execution engine. Beyond prebuilt binaries, it supports custom build configurations (like debug builds) and testing suites to modify and inspect the core C-based PHP runtime.",
+   "job": "developers, web developers, DevOps, QA testers, PHP core contributors",
+   "kahan": "Web hosting platforms, backend infrastructure systems, software maintenance teams, and enterprise web service organizations.",
+   "kya": "The official source code repository for the PHP interpreter, used to execute web applications and scripts. It enables developers to compile custom PHP binaries directly from source code and run automated test suites.",
+   "need": "You need this if you want to build custom PHP extensions or contribute directly to the PHP language core. A simple first step to try: fetch the source code, run the configuration setup, and execute `make -j4` to compile a custom PHP binary.",
+   "plat": [
+    "Windows",
+    "Ubuntu",
+    "Fedora",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "Low risk because this is the official PHP source code repository. Compiling from source requires standard build tools (like autoconf, bison, re2c) and standard admin permissions for system installation.",
+   "type": "Programming language interpreter and execution engine",
+   "win": [
+    "On a Windows laptop, download prebuilt binaries from `windows.php.net`. On Linux, install Ubuntu build dependencies using:",
+    "`sudo apt install -y pkg-config build-essential autoconf bison re2c libxml2-dev libsqlite3-dev`",
+    "To prepare the build script, run:",
+    "`./buildconf`",
+    "To set up a development build configuration, run:",
+    "`./configure --enable-debug`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README mein Android support ya installation steps mention nahi hain; ye core C source code main desktop aur server operating systems ke liye hai."
+   ],
+   "bani": "Web developers aur system engineers ko language execution engine ka direct access dene ke liye ye codebase banaya gaya hai. Pehle se bane binaries ke alawa custom build options (jaise debug mode) aur test suite ke zariye C-based core PHP runtime ko modify aur test karna aasan banaya gaya hai.",
+   "job": "developers, web developers, DevOps, QA testers, PHP core contributors",
+   "kahan": "Web hosting platforms, backend infrastructure systems, software maintenance teams, aur enterprise web service organizations.",
+   "kya": "PHP interpreter ka official source code repository jo web applications aur general-purpose scripts run karne ke liye use hota hai. Ye system source files compile karke PHP binary executable banane aur test suite run karne ki functionality deta hai.",
+   "lang": [
+    [
+     "C",
+     68.7
+    ],
+    [
+     "PHP",
+     28.7
+    ],
+    [
+     "Other",
+     2.6
+    ]
+   ],
+   "need": "Agar aap custom PHP extensions build karna chahte hain ya PHP core engine mein contribute kar rahe hain to iski zaroorat hai. Ek simple first step: source download karein, configure script chalayein, aur `make -j4` se custom PHP binary generate karein.",
+   "plat": [
+    "Windows",
+    "Ubuntu",
+    "Fedora",
+    "macOS",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye PHP ka official source code repository hai. Source code compile karte time system dependencies (jaise autoconf, bison, re2c) ki zaroorat hoti hai aur final install ke liye system permissions check kar lein.",
+   "t": "infra",
+   "type": "Programming language interpreter and execution engine",
+   "win": [
+    "Windows laptop par prebuilt binaries `windows.php.net` se download kar sakte hain. Linux par Ubuntu dependencies install karne ke liye command:",
+    "`sudo apt install -y pkg-config build-essential autoconf bison re2c libxml2-dev libsqlite3-dev`",
+    "Build script prepare karne ke liye command:",
+    "`./buildconf`",
+    "Development configuration set up karne ke liye command:",
+    "`./configure --enable-debug`"
+   ]
+  },
+  "archived": "2026-12-20"
+ },
  "pookjw/HermesEnabler": {
   "EN": {
    "and": [
@@ -4995,69 +5121,6 @@
   },
   "archived": "2026-11-23"
  },
- "shiyu-coder/Kronos": {
-  "EN": {
-   "and": [
-    "The README gives no Android steps; it is meant for a computer with Python 3.10+.",
-    "Please see the official README."
-   ],
-   "bani": "Market data is very noisy, and general forecasting models struggle with it. Kronos turns candle data into tokens (small coded pieces) and trains a Transformer on data from over 45 exchanges.",
-   "job": "researchers, data analysts, students, AI learners",
-   "kahan": "Finance research, trading experiments and study projects.",
-   "kya": "Kronos is an open-source AI model that reads stock-market candlestick (K-line) data like a language and predicts what may come next.",
-   "need": "Researchers and students who want to experiment with forecasting. Example: a student feeds in past candles of a stock and gets a guess for the next ones.",
-   "plat": [
-    "Windows",
-    "macOS",
-    "Linux"
-   ],
-   "rn": "Low risk: it installs with normal pip packages and needs no internet script or account access. Forecasts are for research; do not base money decisions on them.",
-   "type": "AI model for market charts (Python)",
-   "win": [
-    "Install Python 3.10+, then run: `pip install -r requirements.txt`",
-    "Pre-trained models load from the Hugging Face Hub."
-   ]
-  },
-  "R": {
-   "and": [
-    "README mein Android ke liye step nahi hai; Python 3.10+ wale computer par chalane ke liye bana hai.",
-    "Official README dekhein."
-   ],
-   "bani": "Financial data bahut noisy hota hai aur general time-series models usme kamzor padte hain. Kronos ne candle data ko tokens mein todkar ek Transformer ko 45 se zyada exchanges ke data par train kiya.",
-   "job": "researchers, data analysts, students, AI learners",
-   "kahan": "Quantitative finance research, trading experiments, academic study.",
-   "kya": "Kronos ek open-source foundation model hai jo share-market ke candlestick (K-line) data ko 'bhasha' ki tarah padhta hai aur aage ka forecast banata hai.",
-   "lang": [
-    [
-     "Python",
-     93.8
-    ],
-    [
-     "Shell",
-     3.1
-    ],
-    [
-     "HTML",
-     3.1
-    ]
-   ],
-   "need": "Quant researchers aur students jo market data par forecasting experiment karna chahte hain. Example: koi student apni stock ke purane candles dekar next candles ka andaza nikalta hai.",
-   "plat": [
-    "Windows",
-    "macOS",
-    "Linux"
-   ],
-   "r": "low",
-   "rn": "Low risk: install normal pip packages se hota hai, koi internet script ya account control nahi chahiye. Forecast sirf research ke liye hain, paise ka decision inpar na lein.",
-   "t": "agent",
-   "type": "AI model for market charts (Python)",
-   "win": [
-    "Python 3.10+ install karke: `pip install -r requirements.txt`",
-    "Pre-trained model Hugging Face Hub se load hota hai."
-   ]
-  },
-  "archived": "2026-12-17"
- },
  "sveltejs/svelte": {
   "EN": {
    "and": [
@@ -5304,6 +5367,85 @@
   },
   "archived": "2026-12-11"
  },
+ "unitycatalog/unitycatalog": {
+  "EN": {
+   "and": [
+    "Android phones and tablets are not supported as a host server due to JDK 17+ system requirements. Please see the official README."
+   ],
+   "bani": "Data in large organizations is often fragmented across multiple file formats (Delta Lake, Parquet, Iceberg) and cloud services. LF AI & Data Foundation hosted this project to create an open context and governance layer that works across different processing engines without vendor lock-in.",
+   "job": "data analysts, AI engineers, DevOps, developers, researchers",
+   "kahan": "Used in data platform engineering, enterprise AI infrastructure, financial reporting systems, and cloud storage governance.",
+   "kya": "Unity Catalog is a universal governance and catalog platform for data, AI models, and AI agents. It provides a single interface to manage tabular data, unstructured files, and AI models while maintaining compatibility with Apache Hive metastore and Apache Iceberg REST catalog APIs.",
+   "need": "Try this if you need a single governance catalog for your datasets and AI models. For example, a data analyst can list available tables and preview Delta Lake contents from a remote catalog server using a lightweight command line client.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Docker"
+   ],
+   "rn": "Low risk because this is a standard open-source foundation project running locally under JDK 17+ with full transparency.",
+   "type": "Open-source data and AI governance platform",
+   "win": [
+    "Ensure Java JDK 17 or later is installed and set in `JAVA_HOME`.",
+    "Clone the repository and build the binary: `build/sbt package`",
+    "Start the catalog server: `bin/start-uc-server`",
+    "In another terminal window, list catalog tables: `bin/uc table list --catalog unity --schema default`",
+    "Get metadata for a specific table: `bin/uc table get --full_name unity.default.numbers`",
+    "Read table data directly from CLI: `bin/uc table read --full_name unity.default.numbers`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phone ya tablet par yeh server run karna recommended nahi hai kyunki iske liye server-grade Java environment chahiye. Official README dekhein."
+   ],
+   "bani": "Badi organizations mein data alag-alag formats (Delta Lake, Parquet, Iceberg) aur tools mein bikhra rehta hai. Linux Foundation ke is open-source project ko isliye banaya gaya hai taaki bina kisi proprietary lock-in ke saare data aur AI resources ka ek unified catalog aur access control banaya ja sake.",
+   "job": "data analysts, AI engineers, DevOps, developers, researchers",
+   "kahan": "Data engineering teams, enterprise analytics, AI research labs, aur cloud data governance systems mein use hota hai.",
+   "kya": "Unity Catalog ek open-source catalog system hai jo aapke data assets (jaise tables, CSV, JSON), AI models, aur AI agents (samajhdar bots) ko ek hi interface se manage aur secure karne mein help karta hai. Yeh Apache Hive metastore aur Apache Iceberg REST catalog APIs ke saath kaam karta hai, jisse alag-alag tools se data padhna easy ho jata hai.",
+   "lang": [
+    [
+     "Java",
+     68.1
+    ],
+    [
+     "Python",
+     15.5
+    ],
+    [
+     "TypeScript",
+     6.6
+    ],
+    [
+     "Jupyter Notebook",
+     4.5
+    ],
+    [
+     "Other",
+     5.3
+    ]
+   ],
+   "need": "Agar aap multi-format data storage aur AI assets ko ek sath organize karna chahte hain, to yeh project zaroor try karein. Example ke liye, jab ek data analyst kisi remote server par moojood sales dataset (Delta table) dekhna chahta hai, to woh CLI command se table list aur uske contents check kar sakta hai.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Docker"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki yeh Linux Foundation ke andar hosted open-source project hai jo local computer par Java JDK 17+ ke sath chalta hai. Isme koi automatic background installation script nahi hai.",
+   "t": "infra",
+   "type": "Open-source data aur AI governance platform",
+   "win": [
+    "Java JDK 17 ya naya version system par configure hona chahiye (JAVA_HOME set karein).",
+    "Repository clone karne ke baad project build karein: `build/sbt package`",
+    "UC server ko start karein: `bin/start-uc-server`",
+    "Dusre terminal mein tables list karein: `bin/uc table list --catalog unity --schema default`",
+    "Table metadata dekhne ke liye: `bin/uc table get --full_name unity.default.numbers`",
+    "Delta table ke contents padhne ke liye: `bin/uc table read --full_name unity.default.numbers`"
+   ]
+  },
+  "archived": "2026-12-20"
+ },
  "unslothai/unsloth": {
   "EN": {
    "and": [
@@ -5364,75 +5506,6 @@
    ]
   },
   "archived": "2026-12-11"
- },
- "vercel-labs/agent-browser": {
-  "EN": {
-   "and": [
-    "Not available on Android."
-   ],
-   "bani": "It was hard to make AI agents work on websites because a page's full code is very big. The Vercel team made a small snapshot with only the clickable parts, so the agent makes fewer mistakes.",
-   "job": "AI automation developers, QA testers, data and research teams.",
-   "kahan": "Website testing, AI agent projects, research automation, internal tools.",
-   "kya": "Agent-browser is a command line tool (a tool you run from the terminal) that lets an AI agent control the Chrome browser: open a page, take a snapshot, click a button, fill a form.",
-   "need": "If you want an AI agent to work on websites for you, such as filling a form or checking something, it must be able to run a browser. For example, you ask the agent to look up prices on 5 sites and make a list.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Claude Code"
-   ],
-   "rn": "Medium risk because through the browser the agent can click inside your logged-in accounts (email, shopping, GitHub) (question 2). It is an official Vercel project. Use a separate browser profile or test accounts only.",
-   "type": "Browser control command line tool for AI agents",
-   "win": [
-    "You need Node.js. In the terminal: `npm install -g agent-browser`",
-    "The first time, to download the browser: `agent-browser install`",
-    "To try it without installing: `npx agent-browser open example.com`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Android par nahi."
-   ],
-   "bani": "AI agents ko website par kaam karwana mushkil tha, kyunki page ka poora code bahut bada hota hai. Vercel ki team ne chhota snapshot banaya jisme sirf click hone wale elements hote hain, taaki agent kam galti kare.",
-   "job": "AI automation developers, QA testers, data aur research teams.",
-   "kahan": "Website testing, AI agent projects, research automation, internal tools.",
-   "kya": "Agent-browser ek command line tool (terminal se chalne wala tool) hai jisse AI agent Chrome browser ko control kar sakta hai: page kholna, snapshot lena, button click karna, form bharna.",
-   "lang": [
-    [
-     "TypeScript",
-     58
-    ],
-    [
-     "Rust",
-     33
-    ],
-    [
-     "JavaScript",
-     7
-    ],
-    [
-     "Other",
-     2
-    ]
-   ],
-   "need": "Agar aap chahte hain ki AI agent aapke liye website par kaam kare, jaise form bharna ya cheez check karna, to use browser chalana aana chahiye. Jaise aap agent se kehte hain ki 5 sites se price dekh kar list banaye.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Claude Code"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki agent browser ke through aapke logged-in accounts (email, shop, GitHub) par click kar sakta hai (sawaal 2). Ye Vercel ka official project hai. Alag browser profile ya test accounts se hi chalayein.",
-   "t": "agent",
-   "type": "AI agents ke liye browser control CLI",
-   "win": [
-    "Node.js chahiye. Terminal mein: `npm install -g agent-browser`",
-    "Pehli baar browser download karne ke liye: `agent-browser install`",
-    "Bina install ke try karne ke liye: `npx agent-browser open example.com`"
-   ]
-  },
-  "archived": "2026-11-19"
  },
  "vllm-project/vllm-ascend": {
   "EN": {
@@ -5620,6 +5693,69 @@
    ]
   },
   "archived": "2026-12-07"
+ },
+ "zed-industries/gpui": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "Fast desktop apps were hard to build. GPUI draws straight through the graphics system (Metal, DirectX 11, wgpu) at 120fps and lets you write layout in a Tailwind-like style.",
+   "job": "developers, students, AI learners",
+   "kahan": "Code editors, desktop software companies, Rust developers.",
+   "kya": "A GPU-powered UI framework for Rust from the makers of the Zed editor and Delta. It runs on desktop and in the browser (WebAssembly).",
+   "need": "If you want to build your own text editor or a small tool that feels smooth, GPUI handles the screen work. Like getting a ready foundation instead of digging your own. The README says it is pre-1.0, so the API can change.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Web app"
+   ],
+   "rn": "Low risk because it is an open-source library (Apache-2.0) and asks for no account or install script. Being pre-1.0, updates may break things.",
+   "type": "UI framework (a code toolkit for building app screens in Rust)",
+   "win": [
+    "Install Rust (`rustup update stable`).",
+    "To run an example, clone the repo and use: `cargo run -p gpui --example hello_world`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Tez desktop apps banana mushkil tha. GPUI seedha graphics system (Metal, DirectX 11, wgpu) se 120fps par draw karta hai aur layout Tailwind jaisa likhne deta hai.",
+   "job": "developers, students, AI learners",
+   "kahan": "Code editors, desktop software companies, Rust developers.",
+   "kya": "GPU se chalne wala UI framework Rust ke liye, jo Zed editor aur Delta ke makers ne banaya. Desktop aur browser (WebAssembly) dono par chalta hai.",
+   "lang": [
+    [
+     "Rust",
+     89.0
+    ],
+    [
+     "TypeScript",
+     4.3
+    ],
+    [
+     "Other",
+     6.7
+    ]
+   ],
+   "need": "Agar aap apna text editor ya chhota tool banana chahte hain jo bilkul smooth chale, to GPUI screen ka kaam sambhalta hai. Jaise ghar banate time naya plot nahi, ready neev mil jaye. README batata hai ki ye abhi pre-1.0 hai aur API badal sakti hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Web app"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye ek open-source library hai (Apache-2.0) aur koi account ya install-script nahi maangti. Bas pre-1.0 hone se updates mein cheezein toot sakti hain.",
+   "t": "infra",
+   "type": "UI framework (Rust mein app ki screen banane ka code-toolkit)",
+   "win": [
+    "Rust install karein (`rustup update stable`).",
+    "Example chalane ke liye repo clone karke: `cargo run -p gpui --example hello_world`"
+   ]
+  },
+  "archived": "2026-12-20"
  },
  "zhouxiaoka/autoclip": {
   "EN": {
