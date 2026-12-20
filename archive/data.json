@@ -9084,6 +9084,196 @@
      ]
     ]
    }
+  },
+  "2026-12-21": {
+   "daily": {
+    "lbl": "Daily",
+    "src": "GitHub",
+    "upd": "2026-12-21",
+    "rows": [
+     [
+      "google/GNM",
+      "1.2k"
+     ],
+     [
+      "HiveForensics-AI/knolo-core",
+      "326"
+     ],
+     [
+      "Leonxlnx/cinetic",
+      "1.4k"
+     ],
+     [
+      "ag-ui-protocol/ag-ui",
+      "91"
+     ],
+     [
+      "1jehuang/jcode",
+      "180"
+     ],
+     [
+      "antirez/ds4",
+      "202"
+     ],
+     [
+      "sickn33/agentic-awesome-skills",
+      "613"
+     ],
+     [
+      "google-research/harness2",
+      "357"
+     ],
+     [
+      "SnailSploit/Claude-Red",
+      "191"
+     ],
+     [
+      "fastrepl/anarlog",
+      "532"
+     ]
+    ]
+   },
+   "weekly": {
+    "lbl": "Weekly",
+    "src": "GitHub",
+    "upd": "2026-12-21",
+    "rows": [
+     [
+      "BitterSecurity/Decepticon",
+      "9.2k"
+     ],
+     [
+      "openai/plugins",
+      "3.6k"
+     ],
+     [
+      "shanraisshan/claude-code-best-practice",
+      "4.2k"
+     ],
+     [
+      "twobirdsfly/Hentai-Park",
+      "11.4k"
+     ],
+     [
+      "Ray-lea/Argus",
+      "11.6k"
+     ],
+     [
+      "Leonxlnx/cinetic",
+      "3.2k"
+     ],
+     [
+      "mksglu/context-mode",
+      "5.5k"
+     ],
+     [
+      "abhinavxd/libredesk",
+      "1.8k"
+     ],
+     [
+      "google-gemini/gemini-skills",
+      "1.5k"
+     ],
+     [
+      "magnitudedev/magnitude",
+      "4.8k"
+     ]
+    ]
+   },
+   "monthly": {
+    "lbl": "Monthly",
+    "src": "GitHub",
+    "upd": "2026-12-21",
+    "rows": [
+     [
+      "BaaRai/ARTEX",
+      "36.4k"
+     ],
+     [
+      "elementalsouls/Claude-BugHunter",
+      "28.3k"
+     ],
+     [
+      "openai/plugins",
+      "4.3k"
+     ],
+     [
+      "mvanhorn/last30days-skill",
+      "15.7k"
+     ],
+     [
+      "stablyai/orca",
+      "67.3k"
+     ],
+     [
+      "p-e-w/heretic",
+      "6.0k"
+     ],
+     [
+      "pingdotgg/t3code",
+      "40.4k"
+     ],
+     [
+      "HKUDS/CLI-Anything",
+      "14.8k"
+     ],
+     [
+      "cursor/plugins",
+      "9.1k"
+     ],
+     [
+      "google-labs-code/stitch-skills",
+      "8.1k"
+     ]
+    ]
+   },
+   "yearly": {
+    "lbl": "Yearly",
+    "src": "Trendshift",
+    "upd": "2026-12-21",
+    "rows": [
+     [
+      "openclaw/openclaw",
+      "396.5k"
+     ],
+     [
+      "obra/superpowers",
+      "341.2k"
+     ],
+     [
+      "morluto/rea",
+      "505.5k"
+     ],
+     [
+      "NousResearch/hermes-agent",
+      "274.8k"
+     ],
+     [
+      "mattpocock/skills",
+      "353.7k"
+     ],
+     [
+      "affaan-m/ECC",
+      "325.6k"
+     ],
+     [
+      "anomalyco/opencode",
+      "234.7k"
+     ],
+     [
+      "anthropics/skills",
+      "210.2k"
+     ],
+     [
+      "multica-ai/andrej-karpathy-skills",
+      "242.2k"
+     ],
+     [
+      "msitarzewski/agency-agents",
+      "177.0k"
+     ]
+    ]
+   }
   }
  }
 }
