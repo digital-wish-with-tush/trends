@@ -96,7 +96,8 @@ jobs:
               x = re.sub(r"digital-wish-with-tush|Tushar-Chabra", "@@", x, flags=re.I)
               return re.sub(r"'sha256-[A-Za-z0-9+/=]+'", "'H'", x)
           def relink_ok(p):
-              return _norm(git("show", before + ":" + p).decode("utf-8")) == _norm(open(p, encoding="utf-8").read())
+              old = git("show", before + ":" + p).decode("utf-8").replace("\r\n", "\n")
+              return bool(old) and _norm(old) == _norm(open(p, encoding="utf-8").read())
           page = open("index.html", encoding="utf-8").read()
           OPEN = '<script type="application/json" id="radar-data">'
           s = page.find(OPEN) + len(OPEN)
