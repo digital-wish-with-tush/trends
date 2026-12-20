@@ -92,6 +92,11 @@ jobs:
           raw = git("diff", "--no-renames", "--name-status", "-z", before, "HEAD").decode().split("\0")
           changes = [(raw[i], raw[i + 1]) for i in range(0, len(raw) - 1, 2)]
           bad = []
+          def _norm(x):
+              x = re.sub(r"digital-wish-with-tush|Tushar-Chabra", "@@", x, flags=re.I)
+              return re.sub(r"'sha256-[A-Za-z0-9+/=]+'", "'H'", x)
+          def relink_ok(p):
+              return _norm(git("show", before + ":" + p).decode("utf-8")) == _norm(open(p, encoding="utf-8").read())
           page = open("index.html", encoding="utf-8").read()
           OPEN = '<script type="application/json" id="radar-data">'
           s = page.find(OPEN) + len(OPEN)
@@ -115,6 +120,8 @@ jobs:
               elif p == "archive/data.json":
                   if st == "D": bad.append("archive/data.json deleted")
                   else: json.load(open(p, encoding="utf-8"))
+              elif (not daily) and st == "M" and re.match(r"^archive/\d{4}-\d{2}-\d{2}\.html$", p) and relink_ok(p):
+                  pass  # only the GitHub username and the script hash changed (username change, 2026-12-20)
               else: bad.append(f"saved day changed, or unknown file in archive: {p}")
           if bad:
               print("ARCHIVE GUARD FAILED:"); [print(" -", b) for b in sorted(set(bad))]; sys.exit(1)
