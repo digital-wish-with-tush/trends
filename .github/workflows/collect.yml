@@ -39,5 +39,5 @@ jobs:
         run: |
           git add -- routine/collected.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "Nothing to save"; exit 0; fi
-          git -c core.hooksPath=/dev/null -c user.name="Tushar Chhabra" -c user.email="213567181+Tushar-Chabra@users.noreply.github.com" commit -q -m "Morning data $(TZ=Asia/Kolkata date +%F)"
+          git -c core.hooksPath=/dev/null -c user.name="Tushar Chhabra" -c user.email="213567181+digital-wish-with-tush@users.noreply.github.com" commit -q -m "Morning data $(TZ=Asia/Kolkata date +%F)"
           git push -q origin HEAD:claude/data

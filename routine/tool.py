@@ -25,9 +25,9 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from decimal import ROUND_HALF_UP, Decimal
 
-PAGE_URL = "https://tushar-chabra.github.io/trends/"
+PAGE_URL = "https://digital-wish-with-tush.github.io/trends/"
 AUTHOR_NAME = "Tushar Chhabra"
-AUTHOR_EMAIL = "213567181+Tushar-Chabra@users.noreply.github.com"
+AUTHOR_EMAIL = "213567181+digital-wish-with-tush@users.noreply.github.com"
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WORK = os.environ.get("TRENDS_WORK") or os.path.join(os.path.dirname(ROOT), "work")

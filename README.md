@@ -2,11 +2,11 @@
 
 **The top trending GitHub projects, explained in simple words: what they do, how safe they are, and who they are for.**
 
-[**Open the live page**](https://tushar-chabra.github.io/trends/) · [Past trends](https://tushar-chabra.github.io/trends/archive/) · [LinkedIn](https://www.linkedin.com/in/tusharchhabraofficial/)
+[**Open the live page**](https://digital-wish-with-tush.github.io/trends/) · [Past trends](https://digital-wish-with-tush.github.io/trends/archive/) · [LinkedIn](https://www.linkedin.com/in/tusharchhabraofficial/)
 
 Read this in: [English](#english) · [Hinglish](#hinglish)
 
-[![GitHub Trends home page with today's top project cards](docs/img/home-desktop.png)](https://tushar-chabra.github.io/trends/)
+[![GitHub Trends home page with today's top project cards](docs/img/home-desktop.png)](https://digital-wish-with-tush.github.io/trends/)
 
 ---
 

@@ -30,7 +30,7 @@ jobs:
           fetch-depth: 1
       - name: Get the data (read only, no login)
         run: |
-          git -c core.symlinks=false -c core.hooksPath=/dev/null clone -q --depth 1 --single-branch --branch claude/data --no-recurse-submodules https://github.com/Tushar-Chabra/trends "$RUNNER_TEMP/data"
+          git -c core.symlinks=false -c core.hooksPath=/dev/null clone -q --depth 1 --single-branch --branch claude/data --no-recurse-submodules https://github.com/digital-wish-with-tush/trends "$RUNNER_TEMP/data"
       - name: Check the data and write it into the page
         run: |
           python3 -I routine/pull_daily.py "$RUNNER_TEMP/data" | tee "$RUNNER_TEMP/out.txt"
@@ -42,7 +42,7 @@ jobs:
           DAY="$(sed -n 's/^READY \([0-9-]\{10\}\)$/\1/p' "$RUNNER_TEMP/out.txt")"
           if [ -z "$DAY" ]; then echo "Nothing to publish"; exit 0; fi
           git add -- index.html archive/index.html archive/data.json "archive/$DAY.html"
-          git -c user.name="Tushar Chhabra" -c user.email="213567181+Tushar-Chabra@users.noreply.github.com" commit -q -m "Daily update $DAY"
+          git -c user.name="Tushar Chhabra" -c user.email="213567181+digital-wish-with-tush@users.noreply.github.com" commit -q -m "Daily update $DAY"
           if [ -n "$(git status --porcelain)" ]; then echo "Unexpected files"; git status --porcelain; exit 1; fi
           git push -q origin HEAD:main
           gh workflow run page-guard.yml --ref main
