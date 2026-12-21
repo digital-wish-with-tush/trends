@@ -730,6 +730,93 @@
   },
   "archived": "2026-12-07"
  },
+ "HiveForensics-AI/knolo-core": {
+  "EN": {
+   "and": [
+    "On an Android phone or tablet, open Termux with Node.js configured.",
+    "Install the global CLI package: `npm install -g @knolo/cli`",
+    "Search for knowledge packages: `knolo search \"refund policy\"`",
+    "Check metadata for a package: `knolo info acme/refund-policy`",
+    "Add a package to your workspace: `knolo add acme/refund-policy@1.2.0`",
+    "Ask a query using a local model: `knolo ask \"what is the refund window?\" --model llama3.2`"
+   ],
+   "bani": "AI information is often locked inside specific applications as opaque context that cannot be easily inspected or transferred. The project was created to structure knowledge into portable, verifiable files that can be audited and safely shared across different agents.",
+   "job": "developers, AI engineers, automation builders, researchers",
+   "kahan": "Enterprise AI software, customer support automation, legal technology, data verification services",
+   "kya": "Knolo is an open framework that lets AI agents share knowledge with each other. It packages data into a portable Knowledge Image, pins it with a cryptographic digest fingerprint, and mounts it locally using MCP (Model Context Protocol - a standard protocol connecting tools to LLMs). It relies on deterministic local retrieval rather than requiring a vector database (a specialized AI search database).",
+   "need": "This framework is useful if you are building multi-agent AI applications where agents need to share identical, verifiable data packages without running a vector database. For instance, a customer support agent can bundle return policies and pass them to a billing agent while recording a verifiable trace of the exact text retrieved.",
+   "plat": [
+    "Node.js",
+    "CLI",
+    "MCP"
+   ],
+   "rn": "Low risk. The framework operates local-first on your machine and does not require third-party vector databases. Note that passing evidence verification indicates required query constraints were met, not that the overall claim is guaranteed to be true.",
+   "type": "Open framework and CLI tool for AI agents to share verifiable knowledge",
+   "win": [
+    "First ensure Node.js 18+ is installed on your computer.",
+    "Create a new starter project by running: `npx create-knolo-app my-knowledge-app`",
+    "Navigate into the workspace folder: `cd my-knowledge-app`",
+    "Install project dependencies: `npm install`",
+    "Start the development environment: `npm run dev`",
+    "Install the global CLI tool: `npm install -g @knolo/cli`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phone ya tablet par Termux terminal mein Node.js environment setup karein.",
+    "Knolo CLI tool install karein: `npm install -g @knolo/cli`",
+    "Knowledge pack search karne ke liye run karein: `knolo search \"refund policy\"`",
+    "Pack information dekhne ke liye: `knolo info acme/refund-policy`",
+    "Pack local setup mein add karein: `knolo add acme/refund-policy@1.2.0`",
+    "Local model se answer puchein: `knolo ask \"what is the refund window?\" --model llama3.2`"
+   ],
+   "bani": "AI apps mein aksar data background context ke roop mein trap ho jata hai jise inspect ya verify karna mushkil hota hai. Creators ne Knolo isliye banaya taaki knowledge ko structured, signed aur verifiable context packages (V5 images aur KAR framework) ke roop mein store aur share kiya ja sake.",
+   "job": "developers, AI engineers, automation builders, researchers",
+   "kahan": "Enterprise AI systems, customer support automation, legal research tech, data verification services",
+   "kya": "Knolo ek aisa open framework hai jisse AI agents ek dusre ke sath knowledge share kar sakte hain. Isme aap data ko ek portable Knowledge Image (verifiable file) mein pack karte hain, jisko cryptographic digest fingerprint se lock karke MCP (Model Context Protocol - LLMs ko tools se connect karne ka tarika) ke zariye local machine par mount kiya jata hai. Ye system deterministic local search par kaam karta hai aur iske liye kisi external vector database (AI vector store) ki zarurat nahi hoti.",
+   "lang": [
+    [
+     "JavaScript",
+     54.5
+    ],
+    [
+     "TypeScript",
+     32.8
+    ],
+    [
+     "Rust",
+     8.9
+    ],
+    [
+     "Python",
+     3.6
+    ],
+    [
+     "Other",
+     0.2
+    ]
+   ],
+   "need": "Agar aap multi-agent AI workflows bana rahe hain jahan agents ko exact aur verifiable data set share karne ki zarurat hai, to ye project kaafi useful hai. Example ke liye, ek compliance agent legal policy pack karke doosre audit agent ko bhej sakta hai aur ye mathematically prove kar sakta hai ki kaunsa exact text version search mein use hua tha.",
+   "plat": [
+    "Node.js",
+    "CLI",
+    "MCP"
+   ],
+   "r": "low",
+   "rn": "Low risk. Ye software local-first tarike se chalta hai aur external cloud database par depend nahi karta. Dhyan rakhein ki requirement satisfaction check hone ka matlab sirf evidence matches milna hai, iska ye matlab nahi ki final factual claim complete truth hai.",
+   "t": "agent",
+   "type": "AI agents ke liye open knowledge-sharing framework aur CLI tool",
+   "win": [
+    "Pehle Node.js 18+ apne computer par setup karein.",
+    "Naya application template banane ke liye chalaein: `npx create-knolo-app my-knowledge-app`",
+    "App folder mein jayein: `cd my-knowledge-app`",
+    "Dependencies install karein: `npm install`",
+    "Development server run karein: `npm run dev`",
+    "Knolo global CLI tool install karein: `npm install -g @knolo/cli`"
+   ]
+  },
+  "archived": "2026-12-22"
+ },
  "Infisical/infisical": {
   "EN": {
    "and": [
@@ -1490,6 +1577,67 @@
   },
   "archived": "2026-12-17"
  },
+ "SnailSploit/Claude-Red": {
+  "EN": {
+   "and": [
+    "Please see the official README: No direct mobile installer provided, but you can use Git in a terminal app (like Termux)."
+   ],
+   "bani": "Setting up specialized security prompts manually during penetration testing can be time-consuming. The creators built this library to drop pre-defined expert knowledge straight into Claude. It unifies security research workflows across teams.",
+   "job": "security researchers, QA testers, DevOps, AI engineers",
+   "kahan": "Cybersecurity firms, penetration testing teams, IT auditing labs, security research groups",
+   "kya": "This project provides a curated set of structured SKILL.md files for the Claude skills system. It equips Claude with specialized methodology for technical security evaluation. Skills load dynamically based on conversational context.",
+   "need": "Authorized red team operators and security analysts need this to streamline vulnerability research workflows. It helps run systematic security assessments step by step. Example: running structured web application testing during a bug bounty audit.",
+   "plat": [
+    "Claude Code",
+    "Claude.ai",
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "rn": "High risk because this is an offensive security tool and attack methodology library (question 1). It carries dual-use risks and should only be used for authorized penetration testing and security research.",
+   "type": "A collection of offensive security methodology prompts in Claude skills format",
+   "win": [
+    "Install Git for Claude Skills setup",
+    "Run command in terminal: `git clone https://github.com/SnailSploit/claude-red ~/.claude/skills/claude-red`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Mobile environment ke liye direct step nahi hai, terminal app (jaise Termux) mein Git install karke clone kar sakte hain."
+   ],
+   "bani": "Security testing karte time manual prompt likhna aur workflows manage karna mushkil hota hai. Is problem ko solve karne ke liye yeh system banaya gaya hai jo structured skills drop-in kar deta hai. Yeh testing workflows ko standardise karta hai.",
+   "job": "security researchers, QA testers, DevOps, AI engineers",
+   "kahan": "Cybersecurity firms, penetration testing teams, IT auditing, educational lab environments",
+   "kya": "Yeh project Claude AI ke liye tayar kiye gaye pre-formatted SKILL.md files ka set hai. Iska main kaam AI model ko security testing aur ethical hacking methodologies sikhana hai. Jab aap specific topic mention karte hain, to relevant skill file automatically load ho jati hai.",
+   "lang": [
+    [
+     "Python",
+     84.6
+    ],
+    [
+     "Shell",
+     15.4
+    ]
+   ],
+   "need": "Iski zaroorat authorized red teams aur security researchers ko apne audit workflow ko fast karne ke liye padti hai. Isse users system flaws aur vulnerabilities check kar sakte hain. Example: bug bounty setup mein web vulnerabilities test karna.",
+   "plat": [
+    "Claude Code",
+    "Claude.ai",
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki yeh ek offensive security tool aur attack prompts ki library hai (sawaal 1). Dual-use risk hai isliye isko sirf ethical pen-testing aur authorized security research ke liye hi use karna chahiye.",
+   "t": "sec",
+   "type": "Claude skills format mein offensive security methodology prompts ka collection",
+   "win": [
+    "Claude Skills setup ke liye Git install karein",
+    "Terminal mein Command chalayein: `git clone https://github.com/SnailSploit/claude-red ~/.claude/skills/claude-red`"
+   ]
+  },
+  "archived": "2026-12-22"
+ },
  "Tencent/LoopForge": {
   "EN": {
    "and": [
@@ -1612,55 +1760,6 @@
   },
   "archived": "2026-12-06"
  },
- "VoltAgent/awesome-design-md": {
-  "EN": {
-   "and": [
-    "Please see the official README"
-   ],
-   "bani": "AI-built pages often look different every time. A DESIGN.md is a plain text file with colors, fonts and rules, so the AI keeps one consistent style.",
-   "job": "designers, web developers, freelancers, founders",
-   "kahan": "Web design agencies, startups, solo builders",
-   "kya": "A collection of DESIGN.md files that describe the design style of well-known websites.",
-   "need": "If you ask AI to build screens, drop the file into your project. Example: a freelancer can give a client's landing page the look of a site they like.",
-   "plat": [
-    "Web app",
-    "Claude Code"
-   ],
-   "rn": "Low risk because these are only text files (questions 1-5 all no); just respect a brand's rules when copying its style.",
-   "type": "Design reference files for AI agents",
-   "win": [
-    "Please see the official README"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein"
-   ],
-   "bani": "AI se page banwaane par look aksar alag-alag aata hai. DESIGN.md ek simple text file hai jisme colors, fonts aur rules likhe hote hain, taaki AI wahi style follow kare.",
-   "job": "designers, web developers, freelancers, founders",
-   "kahan": "Web design agencies, startups, solo builders",
-   "kya": "Mashhoor websites ke design style ko DESIGN.md files mein likhkar diya gaya collection.",
-   "lang": [
-    [
-     "Markdown (sirf text)",
-     100
-    ]
-   ],
-   "need": "Agar aap AI se UI banwate hain to file project mein daal dein. Example: ek freelancer client ke landing page ko kisi pasand ki site jaisa look dilwa sakta hai.",
-   "plat": [
-    "Web app",
-    "Claude Code"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki ye sirf markdown text files hain (sawaal 1-5 sab no); bas kisi brand ka design copy karte time unke rules ka dhyan rakhein.",
-   "t": "life",
-   "type": "Design reference files for AI agents",
-   "win": [
-    "Official README dekhein"
-   ]
-  },
-  "archived": "2026-12-13"
- },
  "XiaomingX/ai-money-maker-handbook": {
   "EN": {
    "and": [
@@ -1768,6 +1867,146 @@
    ]
   },
   "archived": "2026-12-19"
+ },
+ "abhinavxd/libredesk": {
+  "EN": {
+   "and": [
+    "Please see the official README: this is server software and does not install directly on a phone. You can open your own server's page in a phone browser."
+   ],
+   "bani": "Small companies get customer messages in many places, and paid tools like Intercom or Zendesk cost a lot. This project, made by abhinavxd, does the same job on your own server for free.",
+   "job": "small business owners, founders, developers, DevOps, support teams",
+   "kahan": "Online shops, startups, software companies and agencies with a customer support team.",
+   "kya": "A free support desk. Customer messages from email, website chat and WhatsApp land in one shared inbox. It runs as a single binary (one program file).",
+   "need": "If your customers write by email, chat and WhatsApp, every message should be in one place. Example: three people in an online clothes shop answer from one inbox, and no message is missed or answered twice.",
+   "plat": [
+    "Web app",
+    "Docker",
+    "Linux",
+    "Windows"
+   ],
+   "rn": "Low risk because the install uses the official Docker files or a release download, and no internet script runs. You run the server yourself, so passwords and updates are your job.",
+   "type": "Customer support desk (self-hosted web app)",
+   "win": [
+    "Install Docker Desktop, then run the README steps: `docker compose up -d`",
+    "Set the password: `docker exec -it libredesk_app ./libredesk --set-system-user-password`",
+    "Open `http://localhost:9000` and log in as `System`."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: ye server software hai, phone par seedha install nahi hota. Phone ke browser se aap apne server ka page khol sakte hain."
+   ],
+   "bani": "Chhoti companies ko customer messages alag-alag jagah milte hain, aur Intercom ya Zendesk jaise paid tools mehnge padte hain. Made by abhinavxd: ye wahi kaam apne server par free mein karta hai.",
+   "job": "small business owners, founders, developers, DevOps, support teams",
+   "kahan": "E-commerce stores, startups, SaaS companies, agencies, jahan customer support team ho.",
+   "kya": "Ek free support desk jahan email, website live chat aur WhatsApp ke customer messages ek hi inbox mein aate hain. Sirf ek binary (ek single program file) se chal jata hai.",
+   "lang": [
+    [
+     "Vue",
+     40.6
+    ],
+    [
+     "JavaScript",
+     29.9
+    ],
+    [
+     "Go",
+     26.7
+    ],
+    [
+     "Other",
+     2.8
+    ]
+   ],
+   "need": "Agar aapki dukaan ya startup ke customers email, chat aur WhatsApp par likhte hain, to har message ek jagah dikhna zaroori hai. Example: ek online kapde ki dukaan mein teen log ek hi inbox se reply karte hain, aur koi message do baar ya miss nahi hota.",
+   "plat": [
+    "Web app",
+    "Docker",
+    "Linux",
+    "Windows"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki install official Docker ya release file se hota hai aur koi internet-script nahi chalti. Server aap khud chalate hain, isliye password aur updates ka dhyan aapko rakhna hoga.",
+   "t": "life",
+   "type": "Customer support desk (self-hosted web app)",
+   "win": [
+    "Docker Desktop install karke README ke steps chalayein: `docker compose up -d`",
+    "Password set karein: `docker exec -it libredesk_app ./libredesk --set-system-user-password`",
+    "Phir `http://localhost:9000` kholein aur `System` user se login karein."
+   ]
+  },
+  "archived": "2026-12-22"
+ },
+ "ag-ui-protocol/ag-ui": {
+  "EN": {
+   "and": [
+    "Please see the official README: this is a developer tool, and the README gives no separate steps for an Android tablet."
+   ],
+   "bani": "Every agent framework spoke its own language, so each app had to be wired up again. AG-UI set about 16 standard event types (message, tool call, state change and so on), so you build the app once and connect many agents.",
+   "job": "AI app developers, agent builders, frontend developers, startup founders",
+   "kahan": "Chatbots, copilots (an AI helper inside an app), customer support, internal tools.",
+   "kya": "A simple common way (a protocol) for an AI agent and a user's app to talk to each other. The agent sends events (small messages) and the app shows them on screen.",
+   "need": "If you are building a chat-like AI app where the agent streams its answer live and sometimes asks you a question, AG-UI gives you that pipeline ready-made. Example: your support chatbot shows the reply as it is typed and stops to ask 'Should I cancel the order?'",
+   "plat": [
+    "Web app",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Low risk: this is an open protocol and developer kit under the MIT license. It needs no account control and runs no script straight from the internet (it is set up through npm).",
+   "type": "Open protocol + SDKs (a common set of rules for how an AI agent talks to an app)",
+   "win": [
+    "Install Node.js, then run: `npx create-ag-ui-app my-agent-app`",
+    "The next setup steps are in the Quickstart of the official docs."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: ye developer tool hai, Android tablet par Termux jaisa setup chahiye, README mein alag steps nahi hain."
+   ],
+   "bani": "Har agent framework apni alag bhasha mein baat karta tha, isliye har app mein naya jodna padta tha. AG-UI ne lagbhag 16 standard event types (message, tool call, state change jaise) tay kar diye, taaki ek baar app banao aur kai agents chalao.",
+   "job": "AI app developers, agent builders, frontend developers, startup founders",
+   "kahan": "Chatbots, copilots (app ke andar AI helper), customer support, internal tools.",
+   "kya": "AI agent aur user ki app ke beech baat karne ka ek simple common tareeka (protocol). Agent events bhejta hai aur app unhe screen par dikhati hai.",
+   "lang": [
+    [
+     "TypeScript",
+     37.9
+    ],
+    [
+     "Python",
+     19.2
+    ],
+    [
+     "C#",
+     11.3
+    ],
+    [
+     "Swift",
+     8.1
+    ],
+    [
+     "Other",
+     23.5
+    ]
+   ],
+   "need": "Agar aap chat jaisi AI app bana rahe hain jisme agent live jawab stream kare aur beech mein aapse poochhe, to AG-UI ye pipeline ready deta hai. Example: aapka customer support chatbot typing jaisa jawab dikhaye aur beech mein 'kya order cancel karun?' puchhe.",
+   "plat": [
+    "Web app",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk: ye open protocol aur developer kit hai, MIT license ke saath. Koi account control ya internet se seedhi script nahi chalti (npm se scaffold hota hai).",
+   "t": "infra",
+   "type": "Open protocol + SDKs (AI agent aur app ke beech baat karne ka common rule)",
+   "win": [
+    "Node.js install karein, phir: `npx create-ag-ui-app my-agent-app`",
+    "Aage ka setup official docs ke Quickstart mein hai."
+   ]
+  },
+  "archived": "2026-12-22"
  },
  "alibaba/open-code-review": {
   "EN": {
@@ -1965,6 +2204,81 @@
    ]
   },
   "archived": "2026-12-10"
+ },
+ "antirez/ds4": {
+  "EN": {
+   "and": [
+    "Android phones and tablets are not officially supported by this native inference engine.",
+    "This application targets desktop and workstation platforms using Metal, CUDA, or ROCm."
+   ],
+   "bani": "Running large language models locally often requires massive video memory and expensive enterprise hardware. DwarfStar addresses this challenge by providing a lightweight C/C++ inference engine optimized for Metal, CUDA, and ROCm backends, while supporting SSD streaming and multi-GPU setups.",
+   "job": "AI engineers, developers, DevOps, AI learners, researchers",
+   "kahan": "Local AI development workstations, enterprise private servers, developer labs, data privacy focused teams",
+   "kya": "DwarfStar (ds4) is a lightweight and high-performance native inference engine (software that runs AI models locally). It is tailored to execute top models like DeepSeek V4 Flash, GLM 5.3, and Mistral 5 directly on consumer workstations and laptops.",
+   "need": "This tool is for AI engineers and developers who want to run powerful LLMs completely offline without relying on cloud service APIs. For instance, a developer can run DeepSeek V4 Flash on a Mac Studio to generate code and run prompt tool calls securely.",
+   "plat": [
+    "macOS",
+    "Linux",
+    "NVIDIA CUDA",
+    "ROCm",
+    "Metal"
+   ],
+   "rn": "Low risk because it is an open-source inference engine designed to execute local models safely on your own computer hardware without external data transmission.",
+   "type": "Native local inference engine for large language models",
+   "win": [
+    "Please see the official README for complete build instructions and engine flags.",
+    "Hardware recommendation: systems with 64 GB to 96 GB+ RAM, CUDA multi-GPU setups, or fast SSDs for model streaming."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phones aur tablets par is tool ka support mentioned nahi hai.",
+    "Yeh software primary macOS (Metal) aur Linux (CUDA/ROCm) platforms ke liye optimized hai."
+   ],
+   "bani": "Bade AI models ko normal consumer hardware par run karna mushkil hota hai kyunki unhe bohot zyada system memory (RAM) ki zaroorat hoti hai. Is problem ko solve karne ke liye DwarfStar ko custom GGUF format aur specialized code ke sath banaya gaya hai. Yeh Metal, CUDA aur ROCm hardware par optimized speed ke sath local inference chalata hai.",
+   "job": "AI engineers, developers, DevOps, AI learners, researchers",
+   "kahan": "Local AI development setups, private data research labs, high-performance workstation environments, multi-GPU server clusters",
+   "kya": "DwarfStar (ds4) ek fast aur chhota native inference engine (AI model ko local computer par chalane wala software) hai. Yeh heavy open-weights AI models jaise DeepSeek V4 Flash, GLM 5.3 aur Mistral 5 ko aapke apne hardware par efficiently run karne ke liye banaya gaya hai. Yeh SSD streaming aur multi-GPU parallel processing support karta hai.",
+   "lang": [
+    [
+     "C",
+     46.3
+    ],
+    [
+     "Cuda",
+     24.0
+    ],
+    [
+     "Objective-C",
+     12.9
+    ],
+    [
+     "Metal",
+     7.7
+    ],
+    [
+     "Other",
+     9.1
+    ]
+   ],
+   "need": "Agar aap cloud APIs ke subscription cost ke bina apne Mac ya Linux PC par DeepSeek ya GLM models locally chalana chahte hain, to yeh tool aapke kaam ka hai. Example ke liye, 96 GB RAM wale Mac ya SSD streaming setup wale computer par aap DeepSeek V4 Flash model se coding assistance aur prompt processing offline kar sakte hain.",
+   "plat": [
+    "macOS",
+    "Linux",
+    "NVIDIA CUDA",
+    "ROCm",
+    "Metal"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki yeh ek open-source inference engine hai jo aapke apne hardware par chalta hai aur kisi third-party remote server par sensitive data nahi bhejta. Heavy models run karte time bas high RAM aur GPU resources ki requirement hoti hai.",
+   "t": "infra",
+   "type": "Native local inference engine for large language models",
+   "win": [
+    "Official README dekhein: project build aur execution steps ke liye official repository padhein.",
+    "System requirements: 64 GB se 96 GB+ RAM, multi-GPU Ada Lovelace cards, ya SSD streaming setup recommended hai."
+   ]
+  },
+  "archived": "2026-12-22"
  },
  "aquasecurity/trivy": {
   "EN": {
@@ -2835,6 +3149,142 @@
    ]
   },
   "archived": "2026-12-19"
+ },
+ "google-labs-code/stitch-skills": {
+  "EN": {
+   "and": [
+    "Does not run directly on a tablet; coding agents run on a computer."
+   ],
+   "bani": "Design and coding used to live in different tools, and it was hard to teach an agent how to use Stitch. This repo has ready skills that teach the agent how to make designs in Stitch and turn them into code. They follow the open Agent Skills standard.",
+   "job": "Designers, app developers, Claude Code users, people learning AI automation.",
+   "kahan": "App and website design agencies, startups, freelancers who build UI (how a screen looks).",
+   "kya": "A collection of skills for Google Stitch (an AI tool that designs apps), made to run inside coding agents.",
+   "need": "If you ask AI to design an app or website, you must explain everything again each time. Skills work like a ready guide. For example: you say 'design this screen', and the agent follows the Stitch steps by itself.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Gemini CLI",
+    "OpenCode"
+   ],
+   "rn": "Low risk. The skills come from npm (a store for code packages) and you set up the Google Stitch MCP (a connector that links the agent to a tool) separately; share your login details only as the official docs say.",
+   "type": "Agent skills and plugins (add-ons for a coding agent)",
+   "win": [
+    "First install Node.js and finish the Stitch MCP setup (see the official docs).",
+    "Run this in your Claude Code project: `npx plugins add google-labs-code/stitch-skills --scope project --target claude-code`",
+    "If you want only some skills: `npx skills add google-labs-code/stitch-skills`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Tablet par seedha nahi chalta; coding agents computer par chalte hain."
+   ],
+   "bani": "Design aur coding alag alag tools mein hoti thi, aur agent ko Stitch ka use samjhana mushkil tha. Is repo mein ready skills hain jo agent ko sikha dete hain ki Stitch se design kaise banana aur use code mein kaise badalna. Ye Agent Skills ke open standard par bane hain.",
+   "job": "Designers, app developers, Claude Code users, AI automation seekhne wale.",
+   "kahan": "App aur website design agencies, startups, freelancers jo UI (screen ka look) banate hain.",
+   "kya": "Google Stitch (AI se app design banane wala tool) ke liye skills ka collection, jo coding agents ke andar chalte hain.",
+   "lang": [
+    [
+     "TypeScript",
+     63.2
+    ],
+    [
+     "Shell",
+     21.1
+    ],
+    [
+     "JavaScript",
+     10.5
+    ],
+    [
+     "Python",
+     5.3
+    ]
+   ],
+   "need": "Agar aap AI se app ya website ka design banwate hain, to har baar agent ko sab samjhana padta hai. Skills ek ready-made guide ki tarah kaam karti hain. Jaise: aap bolein 'ye screen design karo', aur agent Stitch ke steps khud follow kare.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Gemini CLI",
+    "OpenCode"
+   ],
+   "r": "low",
+   "rn": "Low risk. Skills npm se aate hain aur Google Stitch ka MCP (agent ko tool se jodne wala connector) alag se setup karna padta hai; apne credentials sirf official docs ke hisaab se dein.",
+   "t": "agent",
+   "type": "Agent skills aur plugins (coding agent ke liye add-ons)",
+   "win": [
+    "Pehle Node.js install karein aur Stitch MCP setup (official docs) poora karein.",
+    "Claude Code ke project mein chalayein: `npx plugins add google-labs-code/stitch-skills --scope project --target claude-code`",
+    "Sirf kuch skills chahiye to: `npx skills add google-labs-code/stitch-skills`"
+   ]
+  },
+  "archived": "2026-12-22"
+ },
+ "google-research/harness2": {
+  "EN": {
+   "and": [
+    "Please see the official README: running on Android requires a Linux environment and Python 3.12."
+   ],
+   "bani": "When AI agents face completely new tasks, their static setups (harnesses) often fail. Built by Google Research, Harness2 was created to solve this issue by allowing agents to self-improve and update their setups on every task.",
+   "job": "AI engineers, developers, researchers, AI learners",
+   "kahan": "This can be used in AI research labs, software development companies, and automated test platforms (quality assurance environments) that build and manage complex AI workflows.",
+   "kya": "Harness2 is a plug-and-play framework designed to automatically refine and optimize how AI agents work (their harness). An agent harness includes prompts, tools, memory, and steps to manage tasks. Without changing the underlying model weights, it uses three steps (Propose–Probe–Compose) to craft the best setup for any new task.",
+   "need": "If you build or research AI agents and want them to automatically perform better on complex tasks, this framework helps you. For example, if an AI assistant gets a new document sorting task, Harness2 tests different prompts and tools (probes) to compose an improved workflow automatically.",
+   "plat": [
+    "Linux",
+    "Python 3.12",
+    "Docker",
+    "Node.js"
+   ],
+   "rn": "Low risk because it is an official research repository running on a local setup. Using it requires Linux, Python 3.12, Node.js 20+, and Docker. Running complete benchmarks requires configuring model API keys and Google Cloud credentials properly.",
+   "type": "A Python framework that automatically improves AI agent setups (harnesses)",
+   "win": [
+    "`uv venv --python 3.12 .venv`",
+    "`source .venv/bin/activate`",
+    "`uv pip install -e '.[render]'`",
+    "`harness2-demo --output runs/demo --k 2`",
+    "`cp .env.example .env`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Android par run karne ke liye Linux environment aur Python 3.12 ki requirement pad sakti hai."
+   ],
+   "bani": "Jab AI agents ke samne bilkul naye tasks aate hain, to unka static setup (harness) fail ho sakta hai. Made by Google Research, Harness2 ko is problem ko solve karne ke liye banaya gaya hai taaki agents har task ke sath apne harness ko self-improve aur update kar sakein.",
+   "job": "AI engineers, developers, researchers, AI learners",
+   "kahan": "Iska use AI research labs, software development companies, aur automated testing platforms (QA environments) mein ho sakta hai jahan complex AI pipelines ko manage aur optimize karna padta hai.",
+   "kya": "Harness2 ek plug-and-play framework hai jo AI agents ke kaam karne ke setup (harness) ko automatically refine aur optimize karta hai. Agent harness mein prompts, tools, memory, aur orchestration steps shamil hote hain. Ye system bina model weights ko change kiye teen main steps (Propose–Probe–Compose) ke zariye har task ke liye sabse best harness set ready karta hai.",
+   "lang": [
+    [
+     "Python",
+     99.2
+    ],
+    [
+     "Other",
+     0.8
+    ]
+   ],
+   "need": "Agar aap AI agents par research kar rahe hain aur unki performance ko automatic improve karna chahte hain, to ye tool aapke kaam aayega. For example, ek AI assistant ko document processing ka naya task milta hai, to Harness2 alag-alag tool edits aur prompts ko probe karke ek behtar workflow ready kar deta hai.",
+   "plat": [
+    "Linux",
+    "Python 3.12",
+    "Docker",
+    "Node.js"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye ek research repository hai jo local Python setup par chalti hai. Isko chalane ke liye Linux OS, Python 3.12, Node.js 20+, aur Docker ki zarurat hoti hai. Full benchmarks chalane ke liye cloud credentials aur API keys sahi se set karna zaroori hai.",
+   "t": "agent",
+   "type": "AI agents ke system (harness) ko automatic improve karne wala Python framework",
+   "win": [
+    "`uv venv --python 3.12 .venv`",
+    "`source .venv/bin/activate`",
+    "`uv pip install -e '.[render]'`",
+    "`harness2-demo --output runs/demo --k 2`",
+    "`cp .env.example .env`"
+   ]
+  },
+  "archived": "2026-12-22"
  },
  "helm/helm": {
   "EN": {
@@ -3878,6 +4328,75 @@
   },
   "archived": "2026-12-07"
  },
+ "mksglu/context-mode": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "When a coding agent reads files or runs commands, every result fills its limited memory. This plugin runs that work in a sandbox, keeps the full output in a local SQLite (small database) on your machine, and hands the agent only the part it asks for.",
+   "job": "developers, Claude Code users, AI engineers, automation builders",
+   "kahan": "Software teams, freelancers and people learning AI coding. The README says it supports 11 coding agents.",
+   "kya": "A free local plugin that keeps tool output out of a coding agent's context window (its short-term memory).",
+   "need": "In long coding sessions the agent's memory fills up and it starts forgetting. Example: instead of pasting a huge error log, the agent gets just the 10 useful lines, so the session lasts longer.",
+   "plat": [
+    "Claude Code",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "Low risk because it installs with official plugin commands and keeps data on your machine. Note: the licence is ELv2 (source-available), and the Gateway is a separate paid hosted service.",
+   "type": "Coding agent plugin",
+   "win": [
+    "Needs Node 24.15.0 or newer; on Windows also Git for Windows",
+    "`claude plugin marketplace add mksglu/context-mode`",
+    "`claude plugin install context-mode@context-mode`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Coding agent jab files padhta ya commands chalata hai, to har result uski limited yaad (context window) mein bhar jata hai. Yeh plugin wo kaam sandbox mein chalata hai, poora output apne computer par SQLite (chhota local database) mein rakhta hai, aur agent ko sirf zaroori hissa deta hai.",
+   "job": "developers, Claude Code users, AI engineers, automation builders",
+   "kahan": "Software teams, freelancers aur AI-coding seekhne wale. README ke hisaab se 11 coding agents ke liye hai.",
+   "kya": "Free local plugin jo coding agent ke tool output ko context window se bahar rakhta hai.",
+   "lang": [
+    [
+     "JavaScript",
+     55.6
+    ],
+    [
+     "TypeScript",
+     39.0
+    ],
+    [
+     "HTML",
+     4.8
+    ],
+    [
+     "Other",
+     0.6
+    ]
+   ],
+   "need": "Lambe coding session mein agent ki yaad jaldi bhar jati hai aur wo purani baatein bhoolne lagta hai. Example: ek bade project ka error log agent ko pura dene ke bajay sirf kaam ki 10 lines milti hain, to session der tak chalta hai.",
+   "plat": [
+    "Claude Code",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki install official plugin commands se hota hai aur data aapki machine par rehta hai. Dhyan rahe: license ELv2 hai (source-available), aur Gateway alag paid hosted service hai.",
+   "t": "agent",
+   "type": "Coding agent plugin",
+   "win": [
+    "Node 24.15.0 ya naya chahiye; Windows par Git for Windows bhi",
+    "`claude plugin marketplace add mksglu/context-mode`",
+    "`claude plugin install context-mode@context-mode`"
+   ]
+  },
+  "archived": "2026-12-22"
+ },
  "n8n-io/nod": {
   "EN": {
    "and": [
@@ -4864,6 +5383,85 @@
    ]
   },
   "archived": "2026-12-21"
+ },
+ "sickn33/agentic-awesome-skills": {
+  "EN": {
+   "and": [
+    "Direct CLI skill installation on Android phones or tablets is not detailed in the README; check instructions.",
+    "Please see the official README to check GitHub CLI setup and command line configuration."
+   ],
+   "bani": "AI coding agents need structured guidance to perform specialized programming and testing tasks consistently. Created by sickn33, this library organizes reusable agent skills into standard files that can be previewed and installed via GitHub CLI or MCP plugins.",
+   "job": "developers, AI engineers, Claude Code users, automation builders, DevOps",
+   "kahan": "Software engineering teams, AI startup studios, automated code refactoring pipelines, developer tooling platforms.",
+   "kya": "This repository provides a collection of over 3,823 installable skills (SKILL.md files) for AI coding assistants such as Claude Code, Codex, Cursor, and Gemini CLI. It includes AAS Core for local catalog discovery, agent selection, and previewing execution plans.",
+   "need": "This collection is helpful for software developers and prompt engineers who build agent workflows. For example, a developer can run a simple gh skill command to add a specialized brainstorming workflow directly into their coding agent environment.",
+   "plat": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "Low risk because it consists of markdown-based skill definitions and standard CLI commands. Always preview skills using gh skill preview before installing to verify the instructions being given to your agent.",
+   "type": "AI Agent Skills Library & Catalog",
+   "win": [
+    "`gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v22.8.0`",
+    "`gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v22.8.0`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phone ya tablet par direct CLI skills install missing hai; instructions check karein.",
+    "Official README dekhein: GitHub CLI setup aur command line configuration browse karein."
+   ],
+   "bani": "AI coding agents ko specialized tasks handle karne ke liye structured instructions ki zaroorat hoti hai. Made by sickn33, yeh project SKILL.md files ka ek standard library deta hai jisse agents direct GitHub CLI ya MCP plugins ke zariye setup ho kar coding workflows execute kar sakein.",
+   "job": "developers, AI engineers, Claude Code users, automation builders, DevOps",
+   "kahan": "Software engineering teams, AI app development studios, automated coding workflows, dev tools platforms.",
+   "kya": "Yeh repository 3,823 se zyada AI agent skills ka ek bada collection hai jo Claude Code, Codex, Cursor aur Gemini CLI ke sath kaam karta hai. Isme AAS Core shamil hai jo local catalog discovery, agent-owned selection aur preview plans ko support karta hai.",
+   "lang": [
+    [
+     "Python",
+     43.8
+    ],
+    [
+     "JavaScript",
+     29.6
+    ],
+    [
+     "TypeScript",
+     16.0
+    ],
+    [
+     "HTML",
+     5.7
+    ],
+    [
+     "Other",
+     4.9
+    ]
+   ],
+   "need": "Agar aap AI agents se automated coding, code review, ya brainstorming karvana chahte hain, toh yeh library useful hai. For example, ek developer gh skill install command chalakar apne AI assistant ko specific brainstorming workflow sikhata hai.",
+   "plat": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki yeh markdown skill definitions aur standard CLI helpers ka system hai. Install karne se pehle commands preview check karein aur agent permissions check kar lein.",
+   "t": "agent",
+   "type": "AI Agent Skills Library & Catalog",
+   "win": [
+    "`gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v22.8.0`",
+    "`gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v22.8.0`"
+   ]
+  },
+  "archived": "2026-12-22"
  },
  "thedotmack/claude-mem": {
   "EN": {
