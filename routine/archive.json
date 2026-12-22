@@ -60,6 +60,65 @@
   },
   "archived": "2026-12-21"
  },
+ "1jehuang/jcode": {
+  "EN": {
+   "and": [
+    "This repo does not provide installation steps for Android phones or tablets."
+   ],
+   "bani": "When developers run several AI coding agents simultaneously, heavy background tasks consume excessive memory and slow down the machine. To solve this, `jcode` was built in Rust to manage multiple agents in parallel on a single lightweight engine.",
+   "job": "developers, AI engineers, DevOps, automation builders, QA testers",
+   "kahan": "software development companies, tech startups, open-source software teams, enterprise automation projects",
+   "kya": "`jcode` is a high-performance tool written in the Rust programming language. It is built to run multiple AI coding agents at the same time using a single shared background process (daemon process).",
+   "need": "This tool is useful for software developers and AI engineers running complex multi-agent workflows. For example, you can have one agent write new code while another agent automatically runs test cases in the background.",
+   "plat": [
+    "macOS",
+    "Linux",
+    "Windows"
+   ],
+   "rn": "Medium risk because the install runs a script from the internet (question 3). Running scripts directly from a URL without inspecting them first can pose a security risk, so it is safer to review the code before executing.",
+   "type": "Rust-based coding agent harness",
+   "win": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Is repo mein Android phone ya tablet ke liye install steps nahi hain."
+   ],
+   "bani": "Jab developers ek se zyada AI coding agents ek saath chalate hain, to heavy background processes system ki memory fill kar dete hain aur computer freeze hone lagta hai. Is problem ko solve karne ke liye `jcode` ko Rust mein banaya gaya hai taaki ek shared background engine par multiple agents fast speed se execute ho sakein.",
+   "job": "developers, AI engineers, DevOps, automation builders, QA testers",
+   "kahan": "software development companies, tech startups, open-source project management, enterprise automation teams",
+   "kya": "`jcode` ek high-performance tool hai jo Rust language mein likha gaya hai. Ye multiple AI coding agents ko ek saath chalane (multi-agent workflows) ke liye design kiya gaya hai. Iska main background process (daemon) alag-alag agents ko parallel mein run karta hai bina system ko slow kiye.",
+   "lang": [
+    [
+     "Rust",
+     92.7
+    ],
+    [
+     "Python",
+     4.5
+    ],
+    [
+     "Other",
+     2.8
+    ]
+   ],
+   "need": "Ye un software developers aur AI engineers ke liye useful hai jo heavy multi-agent workflows use karte hain. For example, aap ek agent se code likhwa sakte hain aur doosre agent se same time par unit testing karwa sakte hain bina computer slow kiye.",
+   "plat": [
+    "macOS",
+    "Linux",
+    "Windows"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki install internet se seedhi script chalata hai (sawaal 3). Remote scripts bina check kiye run karna risk ho sakta hai, isliye script download karke review karna achha practice hai.",
+   "t": "agent",
+   "type": "Rust-based coding agent harness",
+   "win": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2026-12-23"
+ },
  "AgriciDaniel/claude-seo": {
   "EN": {
    "and": [
@@ -666,6 +725,67 @@
    ]
   },
   "archived": "2026-12-05"
+ },
+ "HKUDS/CLI-Anything": {
+  "EN": {
+   "and": [
+    "Please see the official README: this is mainly for desktop software, and full phone steps are not given in the README."
+   ],
+   "bani": "AI agents often have to click around a screen to use software, which is slow and fragile. This project shows how to build a command-line tool (a text interface you type into) for each app, and it also offers a hub of ready-made ones.",
+   "job": "AI developers, automation builders, Claude Code users, power users",
+   "kahan": "Design studios (image and 3D work), video and subtitle editing, CAD drawing, and companies that want agents to run older software.",
+   "kya": "It turns everyday software (like GIMP or Blender) into command-line tools that AI agents can run easily.",
+   "need": "If you want your AI assistant to edit an image or build a 3D scene, it needs clear commands, not buttons. Example: you say \"make this photo smaller\", and the agent runs GIMP with a command, without anyone clicking.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because an agent can run real software on your computer (question 2), and the hub's tools are made by the community, not the official page (question 4). Try a small test first.",
+   "type": "AI agent toolkit (works from the command line, where you type commands)",
+   "win": [
+    "`pip install cli-anything-hub`",
+    "`cli-hub install gimp`",
+    "`cli-hub launch gimp`",
+    "If a tool needs GIMP, Blender or LibreOffice, you must install that app separately."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: ye mainly desktop software ke liye hai, phone par poora setup README mein nahi diya gaya."
+   ],
+   "bani": "AI agents ko aksar screen par click karke software chalana padta hai, jo slow aur kamzor hota hai. Is project mein har software ke liye ek alag CLI (command-line, yaani type karke chalane wala interface) banane ka tareeka diya gaya hai, aur ek hub bhi hai jahan taiyaar CLIs milte hain.",
+   "job": "AI developers, automation builders, Claude Code users, power users",
+   "kahan": "Design studios (image/3D kaam), video aur subtitle editing, CAD drawing, aur wo companies jo agents se purane software chalana chahti hain.",
+   "kya": "Aam software (jaise GIMP ya Blender) ko AI agent ke chalane layak command-line tool bana deta hai.",
+   "lang": [
+    [
+     "Python",
+     96.3
+    ],
+    [
+     "Other",
+     3.7
+    ]
+   ],
+   "need": "Agar aap chahte hain ki aapka AI assistant image edit kare ya 3D scene banaye, to use un apps ke \"buttons\" nahi, saaf commands chahiye. Example: aap kahein \"is photo ka size chhota karo\", aur agent GIMP ko command se chala de, bina aapke click kiye.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki agent aapke computer ke asli software ko chala sakta hai (sawaal 2), aur hub ke CLIs community ne banaye hain, official page se bahar ke (sawaal 4). Pehle chhote test se dekhein.",
+   "t": "agent",
+   "type": "AI agent toolkit (command-line)",
+   "win": [
+    "`pip install cli-anything-hub`",
+    "`cli-hub install gimp`",
+    "`cli-hub launch gimp`",
+    "Agar CLI ko GIMP, Blender ya LibreOffice chahiye, to wo app alag se install karni padegi."
+   ]
+  },
+  "archived": "2026-12-23"
  },
  "HKUDS/DeepTutor": {
   "EN": {
@@ -2008,75 +2128,6 @@
   },
   "archived": "2026-12-22"
  },
- "alibaba/open-code-review": {
-  "EN": {
-   "and": [
-    "`npm install -g @alibaba-group/open-code-review`"
-   ],
-   "bani": "Developers must review a lot of code and it is slow. Alibaba built a command-line tool (a text-based program) that works with AI agents such as Claude Code to check code.",
-   "job": "Developers, software teams, AI coding agent users",
-   "kahan": "Software companies, startups, online shops, freelance developers.",
-   "kya": "An AI tool that checks code and finds bugs and mistakes.",
-   "need": "To catch bugs before they reach production (the live app). Example: you changed the payment code of a shop website; this tool can warn you about a mistake.",
-   "plat": [
-    "Windows",
-    "macOS",
-    "Linux",
-    "Claude Code"
-   ],
-   "rn": "Low risk because it installs only from the official npm package (a public software store). The tool may send your code to an AI, so be careful with private code.",
-   "type": "Code review tool",
-   "win": [
-    "`npm install -g @alibaba-group/open-code-review`"
-   ]
-  },
-  "R": {
-   "and": [
-    "`npm install -g @alibaba-group/open-code-review`"
-   ],
-   "bani": "Developers ko roz bahut code review karna padta hai, jo slow hota hai. Alibaba ne ek command-line tool banaya jo AI agents (jaise Claude Code) ke saath mil kar code check karta hai.",
-   "job": "Developers, software teams, AI coding agent users",
-   "kahan": "Software companies, startups, e-commerce teams, freelance developers.",
-   "kya": "AI se code ka check (review) karne wala tool jo bugs aur galtiyan dhundhta hai.",
-   "lang": [
-    [
-     "Go",
-     69.5
-    ],
-    [
-     "TypeScript",
-     15.6
-    ],
-    [
-     "Kotlin",
-     6.8
-    ],
-    [
-     "JavaScript",
-     4.1
-    ],
-    [
-     "Other",
-     4.0
-    ]
-   ],
-   "need": "Bug production (live app) tak pohonchne se pehle pakadne ke liye. Example: aapne shop ki website mein payment ka code badla; ye tool bata sakta hai ki kahin galti to nahi.",
-   "plat": [
-    "Windows",
-    "macOS",
-    "Linux",
-    "Claude Code"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki install sirf official npm package se hota hai. Tool aapka code AI ko bhej sakta hai, isliye private code par check karke chalayein.",
-   "t": "agent",
-   "type": "Code review tool",
-   "win": [
-    "`npm install -g @alibaba-group/open-code-review`"
-   ]
-  },
-  "archived": "2026-12-05"
- },
  "andrewyng/openworker": {
   "EN": {
    "and": [
@@ -2642,62 +2693,76 @@
   },
   "archived": "2026-12-21"
  },
- "danieldaeschle/rusty-teams": {
+ "debpalash/VoiceStudio": {
   "EN": {
    "and": [
-    "This app is not available for Android phones or tablets (only Windows, macOS, and Linux are supported)."
+    "Check the official GitHub releases page for mobile application builds."
    ],
-   "bani": "Official Teams desktop apps can be slow and use high computer memory (RAM). This project was created in Rust using GPUI to provide a lightweight, responsive client with minimal resource usage. It features offline message search, scheduled sending, and local data caching.",
-   "job": "developers, DevOps, remote workers, team members, Microsoft Teams users",
-   "kahan": "Corporate offices, IT companies, remote work teams, and software organizations using Microsoft Teams for daily collaboration.",
-   "kya": "An unofficial Microsoft Teams desktop app built in Rust using the GPUI user interface framework for fast performance. It lets you sign in with your work account to manage chats, channels, video calls, screen sharing, and Outlook calendar integration.",
-   "need": "If you use Microsoft Teams daily and want a fast, lightweight desktop experience that opens quickly, this app is useful. For example, you can join meetings, share your screen, send scheduled messages, or search past messages offline using keyboard shortcuts like `Ctrl+K`.",
+   "bani": "Cloud-based voice AI tools often require recurring payments and sending sensitive audio recordings to third-party servers. Made by debpalash, VoiceStudio was created to provide a complete voice audio suite that runs entirely on personal laptops, desktops, servers, and mobile devices without sending data to external APIs.",
+   "job": "content creators, AI engineers, marketers, podcasters, automation builders",
+   "kahan": "Content creation, podcasting, media localization, audiobook publishing",
+   "kya": "VoiceStudio is an open-source, fully-local AI voice processing platform designed as an alternative to cloud voice services. It allows voice cloning (creating a synthetic voice model), voice design, video dubbing, live dictation, speech-to-text transcription, and audiobook creation across 646 languages directly on your device.",
+   "need": "Ideal for video creators, localization teams, and developers who want private voice generation and transcription without ongoing API fees. Everyday example: If you need to dub a video into multiple languages, you can generate speech-to-text transcripts and localized synthetic voice tracks locally on your machine.",
    "plat": [
-    "Windows",
-    "macOS",
-    "Linux"
+    "Laptop",
+    "Desktop",
+    "Servers",
+    "Phone",
+    "Tablets"
    ],
-   "rn": "High risk because this is an unofficial app built on internal Microsoft Teams web APIs that Microsoft could change without notice (question 1). Downloads are provided as unsigned binaries on GitHub releases. Verify that your organization's IT security policy permits third-party Teams apps before using it.",
-   "type": "Unofficial Microsoft Teams desktop app",
+   "rn": "Low risk because it runs locally on your hardware without sending audio data to third-party servers. Always download application files directly from official GitHub releases.",
+   "type": "Local AI Voice Studio & Audio Processing App",
    "win": [
-    "Check the official README and download the Windows build from the Releases page.",
-    "Run the downloaded binary and sign in with your work account."
+    "Download the release package from the official GitHub repository releases section."
    ]
   },
   "R": {
    "and": [
-    "Yeh app Android phones ya tablets ke liye available nahi hai (sirf Windows, macOS aur Linux support hai)."
+    "Official GitHub releases section se mobile application packages check karein."
    ],
-   "bani": "Official Teams app bohot heavy hoti hai aur computer ki memory (RAM) zyada leti hai. Is problem ko solve karne ke liye is project ko Rust aur GPUI se banaya gaya hai taaki fast load time aur low memory usage mile. Isme offline message search, scheduled messages aur local cache features shamil hain.",
-   "job": "developers, DevOps, remote workers, team members, Microsoft Teams users",
-   "kahan": "Corporate offices, IT companies, remote teams aur software development teams jahan daily Microsoft Teams par communication hota hai.",
-   "kya": "Rust mein likha gaya ek unofficial Microsoft Teams desktop client jo fast performance ke liye GPUI interface use karta hai. Isme aap apne work account se sign in karke chats, channels, video calls, meeting screen sharing, aur Outlook calendar features use kar sakte hain.",
+   "bani": "Many cloud-based voice AI systems demand high subscription fees aur user ka private audio external servers par process hota hai. Made by debpalash, is application ko completely on-device run hone ke liye create kiya gaya hai taaki user apne computer, phone ya server par hi private tarike se audio processing work kar sakein.",
+   "job": "content creators, AI engineers, marketers, podcasters, automation builders",
+   "kahan": "Content creation, podcasting, media localization, audiobook publishing",
+   "kya": "VoiceStudio ek open-source aur fully-local AI voice studio tool hai jo paid cloud voice services ka alternative hai. Isme aap voice cloning (apni ya kisi custom aawaz ki copy generate karna), voice design, video dubbing, live dictation, transcription (audio se text banana) aur audiobook creation kar sakte hain 646 languages mein.",
    "lang": [
     [
-     "Rust",
-     98.2
+     "Python",
+     53.6
+    ],
+    [
+     "TypeScript",
+     28.6
+    ],
+    [
+     "Kotlin",
+     5.4
+    ],
+    [
+     "Swift",
+     5.4
     ],
     [
      "Other",
-     1.8
+     7.0
     ]
    ],
-   "need": "Agar aap daily Microsoft Teams use karte hain aur ek light, fast desktop client chahte hain, to yeh aapke kaam ka hai. Example ke liye, aap meeting join karke screen share kar sakte hain, `:thumbsup:` type karke emojis bhej sakte hain, ya bina internet ke purani chats mein keywords search kar sakte hain.",
+   "need": "Un users ke liye helpful hai jo videos, audiobooks aur podcasts ko alag-alag languages mein translate aur dub karna chahte hain bina internet API to pay kiye. Everyday example: Agar aap apne Hindi video ke liye English voice dubbing generate karna chahte hain, to aap local transcription aur local synthetic voice cloning tools se complete audio line generate kar sakte hain.",
    "plat": [
-    "Windows",
-    "macOS",
-    "Linux"
+    "Laptop",
+    "Desktop",
+    "Servers",
+    "Phone",
+    "Tablets"
    ],
-   "r": "high",
-   "rn": "High risk kyunki yeh Microsoft ka official app nahi hai aur internal web APIs ka use karta hai jo Microsoft bina kisi warning ke badal sakta hai (sawaal 1). Iske alawa is app ko Releases page se binary ki tarah download karna hota hai. Hamesha check karein ki aapke workplace ki IT policy third-party clients allow karti hai.",
-   "t": "life",
-   "type": "Unofficial Microsoft Teams desktop client",
+   "r": "low",
+   "rn": "Low risk kyunki ye project full local processing allow karta hai aur sensitive voice data device se bahar nahi bhejta. Secure setup ke liye repository ke official release section se hi files download karein.",
+   "t": "media",
+   "type": "Local AI Voice Studio & Audio Processing App",
    "win": [
-    "Official README dekhein aur Releases page se Windows binary download karein.",
-    "Downloaded file ko run karke apne work account se sign in karein."
+    "Official GitHub release page se apne platform ki binary download karein."
    ]
   },
-  "archived": "2026-12-19"
+  "archived": "2026-12-23"
  },
  "elastic/elasticsearch": {
   "EN": {
@@ -3217,71 +3282,6 @@
     "Pehle Node.js install karein aur Stitch MCP setup (official docs) poora karein.",
     "Claude Code ke project mein chalayein: `npx plugins add google-labs-code/stitch-skills --scope project --target claude-code`",
     "Sirf kuch skills chahiye to: `npx skills add google-labs-code/stitch-skills`"
-   ]
-  },
-  "archived": "2026-12-22"
- },
- "google-research/harness2": {
-  "EN": {
-   "and": [
-    "Please see the official README: running on Android requires a Linux environment and Python 3.12."
-   ],
-   "bani": "When AI agents face completely new tasks, their static setups (harnesses) often fail. Built by Google Research, Harness2 was created to solve this issue by allowing agents to self-improve and update their setups on every task.",
-   "job": "AI engineers, developers, researchers, AI learners",
-   "kahan": "This can be used in AI research labs, software development companies, and automated test platforms (quality assurance environments) that build and manage complex AI workflows.",
-   "kya": "Harness2 is a plug-and-play framework designed to automatically refine and optimize how AI agents work (their harness). An agent harness includes prompts, tools, memory, and steps to manage tasks. Without changing the underlying model weights, it uses three steps (Propose–Probe–Compose) to craft the best setup for any new task.",
-   "need": "If you build or research AI agents and want them to automatically perform better on complex tasks, this framework helps you. For example, if an AI assistant gets a new document sorting task, Harness2 tests different prompts and tools (probes) to compose an improved workflow automatically.",
-   "plat": [
-    "Linux",
-    "Python 3.12",
-    "Docker",
-    "Node.js"
-   ],
-   "rn": "Low risk because it is an official research repository running on a local setup. Using it requires Linux, Python 3.12, Node.js 20+, and Docker. Running complete benchmarks requires configuring model API keys and Google Cloud credentials properly.",
-   "type": "A Python framework that automatically improves AI agent setups (harnesses)",
-   "win": [
-    "`uv venv --python 3.12 .venv`",
-    "`source .venv/bin/activate`",
-    "`uv pip install -e '.[render]'`",
-    "`harness2-demo --output runs/demo --k 2`",
-    "`cp .env.example .env`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: Android par run karne ke liye Linux environment aur Python 3.12 ki requirement pad sakti hai."
-   ],
-   "bani": "Jab AI agents ke samne bilkul naye tasks aate hain, to unka static setup (harness) fail ho sakta hai. Made by Google Research, Harness2 ko is problem ko solve karne ke liye banaya gaya hai taaki agents har task ke sath apne harness ko self-improve aur update kar sakein.",
-   "job": "AI engineers, developers, researchers, AI learners",
-   "kahan": "Iska use AI research labs, software development companies, aur automated testing platforms (QA environments) mein ho sakta hai jahan complex AI pipelines ko manage aur optimize karna padta hai.",
-   "kya": "Harness2 ek plug-and-play framework hai jo AI agents ke kaam karne ke setup (harness) ko automatically refine aur optimize karta hai. Agent harness mein prompts, tools, memory, aur orchestration steps shamil hote hain. Ye system bina model weights ko change kiye teen main steps (Propose–Probe–Compose) ke zariye har task ke liye sabse best harness set ready karta hai.",
-   "lang": [
-    [
-     "Python",
-     99.2
-    ],
-    [
-     "Other",
-     0.8
-    ]
-   ],
-   "need": "Agar aap AI agents par research kar rahe hain aur unki performance ko automatic improve karna chahte hain, to ye tool aapke kaam aayega. For example, ek AI assistant ko document processing ka naya task milta hai, to Harness2 alag-alag tool edits aur prompts ko probe karke ek behtar workflow ready kar deta hai.",
-   "plat": [
-    "Linux",
-    "Python 3.12",
-    "Docker",
-    "Node.js"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki ye ek research repository hai jo local Python setup par chalti hai. Isko chalane ke liye Linux OS, Python 3.12, Node.js 20+, aur Docker ki zarurat hoti hai. Full benchmarks chalane ke liye cloud credentials aur API keys sahi se set karna zaroori hai.",
-   "t": "agent",
-   "type": "AI agents ke system (harness) ko automatic improve karne wala Python framework",
-   "win": [
-    "`uv venv --python 3.12 .venv`",
-    "`source .venv/bin/activate`",
-    "`uv pip install -e '.[render]'`",
-    "`harness2-demo --output runs/demo --k 2`",
-    "`cp .env.example .env`"
    ]
   },
   "archived": "2026-12-22"
@@ -4208,6 +4208,77 @@
   },
   "archived": "2026-12-09"
  },
+ "magnitudedev/magnitude": {
+  "EN": {
+   "and": [
+    "Please see the official README",
+    "The README gives no steps for Android."
+   ],
+   "bani": "Large AI models often do not fit in one graphics card's memory, so normal computers cannot run them. This project spreads the model over GPU, RAM and SSD so one ordinary machine can still do the job.",
+   "job": "developers, AI engineers, AI learners, researchers, founders",
+   "kahan": "Small software teams, research labs and freelancers who want to run AI on their own hardware (inference means getting answers out of a model).",
+   "kya": "A program that runs big open AI models on your own Mac or PC. It splits the model's work across the graphics card (GPU), memory (RAM) and the SSD drive.",
+   "need": "Some people want AI on their own computer to save cloud costs or keep data private. Example: a small shop owner wants customer notes summarized without sending them to another company. The README says it works on Apple Silicon, NVIDIA, AMD, Intel or only a CPU.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk because the command-line install runs a script from the internet (question 3). The installers come from the official magnitude.dev site, so download only from there.",
+   "type": "Open source inference engine (desktop app + CLI)",
+   "win": [
+    "The README links a Windows x64 installer on magnitude.dev; use only that official page.",
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein",
+    "Android ke liye README mein koi step nahi diya gaya."
+   ],
+   "bani": "Bade AI models ko normal computer par chalana mushkil hota hai kyunki ek jagah (GPU memory) kam padti hai. Is project ne model ko GPU, RAM aur SSD mein bhaag-bhaag karke rakhne ka tareeka banaya, taaki ek hi machine par kaam chal jaye.",
+   "job": "developers, AI engineers, AI learners, researchers, founders",
+   "kahan": "Chhoti software teams, research labs aur freelancers jo apne hardware par AI chalana chahte hain (inference = model se jawab nikalna).",
+   "kya": "Bade open AI models ko aapke apne Mac ya PC par chalane wala engine. Model ka kaam GPU, RAM aur SSD mein baant deta hai.",
+   "lang": [
+    [
+     "TypeScript",
+     44.3
+    ],
+    [
+     "Rust",
+     37.1
+    ],
+    [
+     "Python",
+     6.3
+    ],
+    [
+     "CUDA",
+     5.5
+    ],
+    [
+     "Other",
+     6.8
+    ]
+   ],
+   "need": "Jo log cloud ka kharcha ya privacy ki chinta nahi chahte, wo apne laptop par model chalana chahte hain. Jaise ek chhota business apne customer notes ko bahar bheje bina AI se summarize karwana chahta hai. README mein likha hai ki yeh Apple Silicon, NVIDIA, AMD, Intel ya sirf CPU par chalta hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki CLI install ki command internet se seedhi script chalati hai (sawaal 3). Installer files official magnitude.dev se aati hain; wahi se download karein.",
+   "t": "infra",
+   "type": "Open source inference engine (desktop app + CLI)",
+   "win": [
+    "README mein Windows x64 installer ka download link magnitude.dev par hai; wahi official page use karein.",
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2026-12-23"
+ },
  "meta/astryx": {
   "EN": {
    "and": [
@@ -4327,75 +4398,6 @@
    ]
   },
   "archived": "2026-12-07"
- },
- "mksglu/context-mode": {
-  "EN": {
-   "and": [
-    "Please see the official README"
-   ],
-   "bani": "When a coding agent reads files or runs commands, every result fills its limited memory. This plugin runs that work in a sandbox, keeps the full output in a local SQLite (small database) on your machine, and hands the agent only the part it asks for.",
-   "job": "developers, Claude Code users, AI engineers, automation builders",
-   "kahan": "Software teams, freelancers and people learning AI coding. The README says it supports 11 coding agents.",
-   "kya": "A free local plugin that keeps tool output out of a coding agent's context window (its short-term memory).",
-   "need": "In long coding sessions the agent's memory fills up and it starts forgetting. Example: instead of pasting a huge error log, the agent gets just the 10 useful lines, so the session lasts longer.",
-   "plat": [
-    "Claude Code",
-    "Windows",
-    "macOS",
-    "Linux"
-   ],
-   "rn": "Low risk because it installs with official plugin commands and keeps data on your machine. Note: the licence is ELv2 (source-available), and the Gateway is a separate paid hosted service.",
-   "type": "Coding agent plugin",
-   "win": [
-    "Needs Node 24.15.0 or newer; on Windows also Git for Windows",
-    "`claude plugin marketplace add mksglu/context-mode`",
-    "`claude plugin install context-mode@context-mode`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein"
-   ],
-   "bani": "Coding agent jab files padhta ya commands chalata hai, to har result uski limited yaad (context window) mein bhar jata hai. Yeh plugin wo kaam sandbox mein chalata hai, poora output apne computer par SQLite (chhota local database) mein rakhta hai, aur agent ko sirf zaroori hissa deta hai.",
-   "job": "developers, Claude Code users, AI engineers, automation builders",
-   "kahan": "Software teams, freelancers aur AI-coding seekhne wale. README ke hisaab se 11 coding agents ke liye hai.",
-   "kya": "Free local plugin jo coding agent ke tool output ko context window se bahar rakhta hai.",
-   "lang": [
-    [
-     "JavaScript",
-     55.6
-    ],
-    [
-     "TypeScript",
-     39.0
-    ],
-    [
-     "HTML",
-     4.8
-    ],
-    [
-     "Other",
-     0.6
-    ]
-   ],
-   "need": "Lambe coding session mein agent ki yaad jaldi bhar jati hai aur wo purani baatein bhoolne lagta hai. Example: ek bade project ka error log agent ko pura dene ke bajay sirf kaam ki 10 lines milti hain, to session der tak chalta hai.",
-   "plat": [
-    "Claude Code",
-    "Windows",
-    "macOS",
-    "Linux"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki install official plugin commands se hota hai aur data aapki machine par rehta hai. Dhyan rahe: license ELv2 hai (source-available), aur Gateway alag paid hosted service hai.",
-   "t": "agent",
-   "type": "Coding agent plugin",
-   "win": [
-    "Node 24.15.0 ya naya chahiye; Windows par Git for Windows bhi",
-    "`claude plugin marketplace add mksglu/context-mode`",
-    "`claude plugin install context-mode@context-mode`"
-   ]
-  },
-  "archived": "2026-12-22"
  },
  "n8n-io/nod": {
   "EN": {
@@ -5259,6 +5261,93 @@
    ]
   },
   "archived": "2026-12-11"
+ },
+ "scenario-labs/skills": {
+  "EN": {
+   "and": [
+    "Please see the official README: This project is designed for desktop AI agents and professional creative software; mobile support is not specified."
+   ],
+   "bani": "Created by Scenario Labs to expand what AI agents can do beyond just writing code. It provides a structured way for agents to understand creative tasks, check prices before generating, and maintain consistent styles across different assets. It bridges the gap between AI reasoning and professional creative production tools (DCC) by distilling expert knowledge into agent-readable skills.",
+   "job": "AI engineers, game developers, artists, designers, automation builders, Claude Code users, content creators, Scenario users",
+   "kahan": "Game development studios, advertising agencies, independent creative projects, software companies building AI-integrated tools",
+   "kya": "A collection of skills that teach AI coding agents (like Claude Code or Cursor) how to create professional-grade images, videos, audio, and 3D assets. It uses the Model Context Protocol (MCP) to connect agents to Scenario's creative models and can even drive local design software like Blender or Unreal Engine. It ensures that generated assets maintain consistent character styles and brand identities.",
+   "need": "Ideal for developers and creators who want their AI assistants to handle asset generation directly. For example, you can ask your AI agent to 'create a set of consistent character textures for my RPG' and the agent will use these skills to generate, price, and organize the files for you within your development environment.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "MCP",
+    "Windows",
+    "macOS",
+    "Linux",
+    "Blender",
+    "Unity",
+    "Unreal Engine"
+   ],
+   "rn": "Medium risk because the installation command runs a script directly from the internet (`npx skills add`) and it connects your AI agents to external APIs and local design software. Always review the specific skills you are enabling and the permissions they require.",
+   "type": "AI Agent Skills for Creative Content",
+   "win": [
+    "Install Node.js",
+    "Have your Scenario API key ready",
+    "Open Terminal or Command Prompt",
+    "Run: `npx skills add scenario-labs/skills`",
+    "Select the desired skills from the interactive menu"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Ye tool mainly desktop AI agents aur professional design software ke liye hai, mobile support mention nahi hai."
+   ],
+   "bani": "Scenario Labs ne ise isliye banaya hai taaki AI agents sirf code likhne tak limited na rahein. Ye ek bridge hai jo AI ki reasoning power ko professional design tools se jodta hai. Isse developers aur artists ka workflow fast hota hai kyunki AI ab direct assets generate kar sakta hai, unka price check kar sakta hai, aur unhe project mein sahi jagah set kar sakta hai. Ye expert tutorials aur documentation se seekh kar banaya gaya hai taaki results production-ready hon.",
+   "job": "AI engineers, game developers, artists, designers, automation builders, Claude Code users, content creators, Scenario users",
+   "kahan": "Game development studios, creative agencies, indie game projects, marketing teams, architectural visualization companies",
+   "kya": "Ye ek skills collection hai jo AI coding agents (jaise Claude Code ya Cursor) ko professional creative assets banana sikhata hai. Isme images, video, audio, textures, aur 3D models banane ki capability hai. Ye Model Context Protocol (MCP) use karta hai taaki agents Scenario ke models se connect ho sakein aur characters ya brand style ko consistent rakh sakein. Iske alawa, isme 'expert teams' hain jo aapke computer par install professional software jaise Blender, Maya, ya Unreal Engine ko control kar sakti hain.",
+   "lang": [
+    [
+     "Python",
+     62.1
+    ],
+    [
+     "C#",
+     15.1
+    ],
+    [
+     "JavaScript",
+     8.1
+    ],
+    [
+     "GDScript",
+     5.3
+    ],
+    [
+     "Other",
+     9.4
+    ]
+   ],
+   "need": "Agar aap AI agents use karte hain aur chahte hain ki wo aapke liye game assets, textures, ya 3D models design karein, to ye aapke liye hai. Example: Aap apne AI agent se keh sakte hain 'Ek futuristic sword ka 3D model banao jo mere game ke style se match kare' aur ye skill use karke agent use generate aur download kar lega, bina aapke manual kaam kiye.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "MCP",
+    "Windows",
+    "macOS",
+    "Linux",
+    "Blender",
+    "Unity",
+    "Unreal Engine"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki iska install command internet se seedha script chalata hai (`npx skills add`) aur ye aapke AI agents ko external services aur local software se connect karta hai. Ye aapke computer ke design tools ko drive kar sakta hai, isliye permissions ka dhyan rakhein.",
+   "t": "agent",
+   "type": "AI Agent ke liye Creative Skills",
+   "win": [
+    "Node.js install karein",
+    "Scenario API key ready rakhein",
+    "Command Prompt ya Terminal kholein",
+    "Run: `npx skills add scenario-labs/skills`",
+    "Menu se apne pasand ke skills select karein"
+   ]
+  },
+  "archived": "2026-12-23"
  },
  "sherlock-project/sherlock": {
   "EN": {
