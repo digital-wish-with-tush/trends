@@ -119,69 +119,6 @@
   },
   "archived": "2026-12-23"
  },
- "AgriciDaniel/claude-seo": {
-  "EN": {
-   "and": [
-    "Does not run on a tablet; Claude Code runs on a computer."
-   ],
-   "bani": "SEO consultants are costly and you must run many tools separately. This plugin has 29 skills and 20 agents that check technical SEO, content, schema (structured data for search engines) and AI search together.",
-   "job": "Marketers, SEO freelancers, small business owners, website owners.",
-   "kahan": "Digital marketing agencies, e-commerce stores, local businesses, blogs.",
-   "kya": "A free plugin that audits any website for SEO in 10 to 15 minutes and gives an action plan sorted by priority.",
-   "need": "Your small shop's website ranks low on Google. Running the plugin shows what is wrong with speed, sitemap or schema.",
-   "plat": [
-    "Claude Code"
-   ],
-   "rn": "Low risk. It installs through the official plugin system; `/seo setup` adds its own Python environment and a headless browser (a browser with no screen). Check only your own sites or sites you have permission for.",
-   "type": "Claude Code plugin (SEO audit)",
-   "win": [
-    "In Claude Code (version 1.0.33 or newer) run: `/plugin marketplace add AgriciDaniel/claude-seo`",
-    "`/plugin install claude-seo@agricidaniel-claude-seo`",
-    "`/seo setup`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Tablet par nahi chalta; Claude Code computer par chalta hai."
-   ],
-   "bani": "SEO ke liye consultant mehnge hote hain aur kai tools alag alag chalane padte hain. Is plugin mein 29 skills aur 20 agents technical SEO, content, schema (search engines ke liye structured data) aur AI search ko ek saath check karte hain.",
-   "job": "Marketers, SEO freelancers, small business owners, website owners.",
-   "kahan": "Digital marketing agencies, e-commerce stores, local businesses, blogs.",
-   "kya": "Free plugin jo kisi bhi website ka SEO audit 10-15 minute mein karke priority ke saath action plan deta hai.",
-   "lang": [
-    [
-     "Python",
-     85.0
-    ],
-    [
-     "Shell",
-     8.8
-    ],
-    [
-     "PowerShell",
-     5.1
-    ],
-    [
-     "Other",
-     1.1
-    ]
-   ],
-   "need": "Aapki chhoti dukaan ki website Google par neeche aati hai. Plugin chalakar pata chalta hai ki speed, sitemap ya schema mein kya galat hai.",
-   "plat": [
-    "Claude Code"
-   ],
-   "r": "low",
-   "rn": "Low risk. Install official plugin se hota hai; `/seo setup` apna Python environment aur headless browser (bina screen ka browser) laga leta hai. Sirf apni ya permission wali websites check karein.",
-   "t": "agent",
-   "type": "Claude Code plugin (SEO audit)",
-   "win": [
-    "Claude Code (1.0.33 ya naya) mein chalayein: `/plugin marketplace add AgriciDaniel/claude-seo`",
-    "`/plugin install claude-seo@agricidaniel-claude-seo`",
-    "`/seo setup`"
-   ]
-  },
-  "archived": "2026-11-23"
- },
  "AlexsJones/llmfit": {
   "EN": {
    "and": [
@@ -3859,6 +3796,75 @@
   },
   "archived": "2026-12-16"
  },
+ "kalil0321/reverse-api-engineer": {
+  "EN": {
+   "and": [
+    "Please see the official README: Android phone and tablet platforms do not directly support desktop browser automation tools."
+   ],
+   "bani": "When developers need to pull data from a site without an official public API, they typically open browser DevTools, copy network requests manually, and write glue scripts by hand. This process takes a lot of effort and easily breaks when sites change. Made by kalil0321, Reverse API Engineer solves this by capturing network traffic into HAR files (HTTP archive recordings) and letting AI models generate ready-to-use API code automatically.",
+   "job": "developers, AI engineers, web developers, automation builders, researchers",
+   "kahan": "Web scraping firms, data analytics teams, workflow automation setups, and custom software engineering projects.",
+   "kya": "This tool records background network traffic (data sent between a browser and a web server) while browsing a website and uses an AI model to write a clean, typed API (application programming interface) client in languages like Python, TypeScript, Go, Java, or C#. You can either navigate the browser manually to log requests or let an AI agent browse automatically to collect data. It outputs organized code files along with runnable usage scripts.",
+   "need": "Great for developers and automation builders who prefer clean API wrappers over fragile web scraping code. Everyday example: If you need to grab hotel prices from a rental website, you can enter a simple command like 'fetch all stays in NYC'. The tool captures the underlying network calls and creates a Python file (`api_client.py`) that reliably fetches structured prices and ratings.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Claude Code",
+    "Cursor"
+   ],
+   "rn": "High risk because this tool performs reverse engineering (question 1) on website network traffic. Additionally, agent mode can connect to local browser sessions, stored cookies, and remote debugging ports. Always review target site terms of service and handle credentials carefully.",
+   "type": "An AI tool that captures website network traffic to automatically generate typed API client code",
+   "win": [
+    "Ensure Python 3.11+ and `uv` package manager are available on your 64-bit Windows laptop.",
+    "Open your terminal and run: `uv tool install reverse-api-engineer`",
+    "Alternatively, install using pip by running: `pip install reverse-api-engineer`",
+    "To start the application, type in your terminal: `reverse-api-engineer`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Android phone aur tablet par desktop browser automation tools directly supported nahi hain."
+   ],
+   "bani": "Jab developers ko kisi website se data fetch karna hota hai jahan koi official public API nahi milti, to unhe browser DevTools kholkar network requests manually copy karni padti hain aur custom code likhna padta hai. Is kaam mein bahut time lagta hai aur mistake hone ke me chances rehte hain. Made by kalil0321, Reverse API Engineer ne is process ko simplify karne ke liye ek CLI tool banaya hai jo network traffic (HAR files) ko inspect karta hai aur LLM ki madad se direct API client code create karta hai.",
+   "job": "developers, AI engineers, web developers, automation builders, researchers",
+   "kahan": "Web scraping companies, data analytics teams, workflow automation setups, aur software development projects mein.",
+   "kya": "Yeh project kisi bhi website ki internal network traffic ko capture karta hai aur AI model ki madad se readable code banata hai jo Python, TypeScript, Go, Java ya baaki languages mein ek clean typed API (application programming interface) client code generate karta hai. Isme aap manual browser chalakar request record kar sakte hain ya AI agent ko website par bhejkar automatic data collect karwa sakte hain. Output mein aapko complete code files aur example usage script milti hai.",
+   "lang": [
+    [
+     "Python",
+     91.2
+    ],
+    [
+     "TypeScript",
+     4.6
+    ],
+    [
+     "Other",
+     4.2
+    ]
+   ],
+   "need": "Un developers aur automation builders ke liye useful hai jo web scraping scripts ki jagah structured API code use karna chahte hain. Everyday example: Agar aap kisi rental site jaise Airbnb se listings fetch karna chahte hain, to aap command terminal mein write kar sakte hain 'fetch all stays in NYC'. Yeh tool browser ki network requests ko scan karke Python script `api_client.py` generate kar dega jo pricing aur ratings ke sath clean structured data return karti hai.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Claude Code",
+    "Cursor"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki yeh tool website traffic ki reverse engineering (Q1) karta hai aur unpolished private endpoints ko inspect karta hai. Iske alawa agent mode browser sessions aur remote debugging access use karta hai. Hamesha target website ki terms of service check karein aur login cookie data ko carefully handle karein.",
+   "t": "agent",
+   "type": "Website network traffic ko scan karke automatic typed API client code banane wala AI tool",
+   "win": [
+    "64-bit Windows laptop par Python 3.11+ aur `uv` package manager check karein.",
+    "Terminal open karke command chalayein: `uv tool install reverse-api-engineer`",
+    "Ya pip use karke install karein: `pip install reverse-api-engineer`",
+    "Tool start karne ke liye terminal mein type karein: `reverse-api-engineer`"
+   ]
+  },
+  "archived": "2026-12-24"
+ },
  "koala73/worldmonitor": {
   "EN": {
    "and": [
@@ -5348,67 +5354,6 @@
    ]
   },
   "archived": "2026-12-23"
- },
- "sherlock-project/sherlock": {
-  "EN": {
-   "and": [
-    "Not available on Android."
-   ],
-   "bani": "Finding one person's or brand's accounts across many sites takes a long time. This project automates it, so one command checks all the sites.",
-   "job": "Security researchers, OSINT analysts (people who research using public information), journalists, brand teams.",
-   "kahan": "Security research, investigations, brand protection, digital safety training.",
-   "kya": "Sherlock takes a username and checks 400+ social networks to see where an account with that name exists. The accounts it finds are saved in a text file.",
-   "need": "If you want to protect your brand name or do research, you need to see where a username is used. For example, you start a new business and check whether the name is free on Instagram, X and GitHub.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Docker"
-   ],
-   "rn": "Medium risk because it automatically checks many sites (question 5), and some sites' rules may not allow that. It can affect someone's privacy, so use it only on your own names or with permission. It can also include 18+ sites (this is controlled by an option).",
-   "type": "Tool that finds social media accounts from a username",
-   "win": [
-    "You need Python. In the terminal: `pipx install sherlock-project`",
-    "Or with Docker: `docker run -it --rm sherlock/sherlock`",
-    "To run it: `sherlock user123` (replace user123 with the username)"
-   ]
-  },
-  "R": {
-   "and": [
-    "Android par nahi."
-   ],
-   "bani": "Kisi ek person ya brand ke accounts alag alag sites par dhundna bahut time leta hai. Is project ne ye kaam automatic kar diya, taaki ek command se saari sites check ho jayein.",
-   "job": "Security researchers, OSINT analysts (public jaankari se research karne wale), journalists, brand teams.",
-   "kahan": "Security research, investigations, brand protection, digital safety training.",
-   "kya": "Sherlock ek username leta hai aur 400 se zyada social networks par check karta hai ki us naam ka account kahan bana hua hai. Mile hue accounts ki list ek text file mein save ho jati hai.",
-   "lang": [
-    [
-     "Python",
-     94
-    ],
-    [
-     "Shell",
-     6
-    ]
-   ],
-   "need": "Agar aap apna brand naam bachana chahte hain ya research karte hain, to dekhna hota hai ki wo username kahan lagaa hua hai. Jaise aap naya business shuru kar rahe hain aur check karte hain ki wo naam Instagram, X aur GitHub par free hai ya nahi.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Docker"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki ye bahut sari sites par automatic check karta hai (sawaal 5), kuch sites ke rules ise rok sakte hain. Ye kisi ki privacy par effect daal sakta hai, isliye sirf apne ya permission wale naam par use karein. Isme 18+ sites bhi ho sakti hain (option se control hota hai).",
-   "t": "sec",
-   "type": "Username se social media accounts dhundne ka tool",
-   "win": [
-    "Python chahiye. Terminal mein: `pipx install sherlock-project`",
-    "Ya Docker se: `docker run -it --rm sherlock/sherlock`",
-    "Chalane ke liye: `sherlock user123` (user123 ki jagah wo username likhein)"
-   ]
-  },
-  "archived": "2026-11-23"
  },
  "shiyu-coder/Kronos": {
   "EN": {
