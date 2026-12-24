@@ -247,6 +247,69 @@
   },
   "archived": "2026-12-16"
  },
+ "BitterSecurity/Decepticon": {
+  "EN": {
+   "and": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ],
+   "bani": "Red-team work involves a lot of manual effort. Decepticon automates these steps with an AI agent; a cloud version is also mentioned.",
+   "job": "security researchers, DevOps",
+   "kahan": "Security teams, penetration-test firms",
+   "kya": "Decepticon is an autonomous red-team agent that runs attack-style security tests on its own.",
+   "need": "For authorized security testing only. Example: a company's security team tests its own servers with permission. Using it without permission can be illegal.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "rn": "High risk because it is a hacking tool (question 1) and its installer runs a script straight from the internet (question 3). Use it only on your own or authorized systems.",
+   "type": "Autonomous red-team (hacking) agent",
+   "win": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ],
+   "bani": "Red team engagements mein bahut manual kaam hota hai. Decepticon AI agent se ye steps automate karta hai; ek cloud version bhi bataya gaya hai.",
+   "job": "security researchers, DevOps",
+   "kahan": "Security teams, pentest firms",
+   "kya": "Decepticon ek autonomous red-team agent hai jo security testing ke liye attack jaisa kaam khud chalata hai.",
+   "lang": [
+    [
+     "Python",
+     74.7
+    ],
+    [
+     "TypeScript",
+     12.6
+    ],
+    [
+     "Go",
+     11.4
+    ],
+    [
+     "Other",
+     1.3
+    ]
+   ],
+   "need": "Sirf authorized security testing ke liye. Example: ek company ki security team apne hi servers par permission ke saath test chalati hai. Bina permission kisi par use karna legal issue hai.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki ye hacking tool hai (sawaal 1), aur installer internet se seedhi script chalata hai (sawaal 3). Sirf apne ya authorized systems par use karein.",
+   "t": "sec",
+   "type": "Autonomous red-team (hacking) agent",
+   "win": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2026-12-25"
+ },
  "ChromeDevTools/chrome-devtools-mcp": {
   "EN": {
    "and": [
@@ -1257,6 +1320,69 @@
    ]
   },
   "archived": "2026-12-19"
+ },
+ "NVIDIA/garak": {
+  "EN": {
+   "and": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ],
+   "bani": "Problem: LLM apps can produce harmful or incorrect output, which is a security and trust risk. Garak provides over 190 probes that use static, dynamic, and adaptive methods to provoke these failures so you can catch them early.",
+   "job": "security researchers, AI engineers, developers, data analysts, founders",
+   "kahan": "AI security startups, fintech companies, healthcare AI platforms, SaaS providers, government AI labs",
+   "kya": "garak is an LLM vulnerability scanner that tests your LLM‑backed applications and shows how they can fail with hallucinations, data leakage, prompt injection, misinformation, toxicity, jailbreaks, and other weaknesses.",
+   "need": "It is for developers and security researchers who want to check the safety of their LLM models. To start, load a model from Hugging Face and run `garak --target_type huggingface --target_name \"RWKV/rwkv-4-169m-pile\"` to see which probes fail.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "rn": "Medium risk because some generators require an API key (question 2) and the pip install fetches packages from the internet (question 3).",
+   "type": "LLM vulnerability scanner (security testing tool for generative AI)",
+   "win": [
+    "`python -m pip install -U garak`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ],
+   "bani": "Problem: LLM apps galat ya harmful output de sakte hain, jo security aur trust ke liye khatra hai. Garak ne 190+ probes banaye hain jo static, dynamic, aur adaptive tarike se in weaknesses ko provoke karte hain, taaki aap unhe pehle hi pakad saken.",
+   "job": "security researchers, AI engineers, developers, data analysts, founders",
+   "kahan": "AI security startups, fintech companies, healthcare AI platforms, SaaS providers, government AI labs",
+   "kya": "garak ek LLM vulnerability scanner hai jo aapke LLM‑backed applications ko test karta hai aur dekhata hai ki wo hallucination, data leakage, prompt injection, misinformation, toxicity, jailbreak jaise problems se kitna vulnerable hai.",
+   "lang": [
+    [
+     "Python",
+     55.8
+    ],
+    [
+     "HTML",
+     33.5
+    ],
+    [
+     "TypeScript",
+     10.5
+    ],
+    [
+     "Other",
+     0.2
+    ]
+   ],
+   "need": "Yeh tool un developers aur security researchers ke liye hai jo apne LLM models ki safety check karna chahte hain. Ek simple shuruat ke liye, Hugging Face se koi model load karke `garak --target_type huggingface --target_name \"RWKV/rwkv-4-169m-pile\"` chalayein aur dekhein kaunse probes fail hote hain.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki kuch generators ko use karne ke liye API key ki zaroorat hoti hai (question 2) aur install pip se hota hai jo internet se package fetch karta hai (question 3).",
+   "t": "sec",
+   "type": "LLM vulnerability scanner (security testing tool for generative AI)",
+   "win": [
+    "`python -m pip install -U garak`"
+   ]
+  },
+  "archived": "2026-12-25"
  },
  "NVIDIA/physicsnemo": {
   "EN": {
@@ -2630,6 +2756,122 @@
   },
   "archived": "2026-12-21"
  },
+ "cursor/plugins": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "It gives Cursor's AI agents ready-made workflows in one place, so teams do not have to write their own rules from nothing. Each plugin has its own manifest (a small settings file), which keeps installing them one by one simple.",
+   "job": "developers, Cursor users, AI engineers, automation builders",
+   "kahan": "Software companies, startup dev teams, and freelancers who use Cursor for code review and CI (automatic testing).",
+   "kya": "A big folder of official plugins (add-ons) for Cursor, an AI code editor. Each plugin does one job, like reviewing code, showing docs as a canvas, or splitting a large task across many cloud agents.",
+   "need": "If you use AI in Cursor every day, repeating the same instructions gets tiring. Example: it is like having a spice box ready in the kitchen, so you do not run to the shop each time; here the review and testing steps are already prepared.",
+   "plat": [
+    "Cursor editor"
+   ],
+   "rn": "Low risk because this is Cursor's own official repo and no install-from-internet script was seen (questions 1 to 5 all answered no). Still, check what permissions each plugin asks for before you install it.",
+   "type": "A set of official plugins for the Cursor editor",
+   "win": [
+    "Please see the official README"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Cursor mein AI agents ke paas ek hi jagah par ready workflows hon, isliye har team ko apne rules zero se nahi likhne padte. Har plugin ka apna manifest (chhoti settings file) hota hai, to alag alag install karna aasan rehta hai.",
+   "job": "developers, Cursor users, AI engineers, automation builders",
+   "kahan": "Software companies, startup dev teams, freelancers jo Cursor mein code review aur CI (automatic testing) ka kaam karte hain.",
+   "kya": "Cursor (AI code editor) ke liye official plugins ka ek bada folder. Har plugin ek alag kaam karta hai, jaise code review, docs ko canvas mein dikhana, ya bade kaam ko kai cloud agents mein baantna.",
+   "lang": [
+    [
+     "TypeScript",
+     81.2
+    ],
+    [
+     "JavaScript",
+     11.2
+    ],
+    [
+     "Shell",
+     5.6
+    ],
+    [
+     "Other",
+     2.0
+    ]
+   ],
+   "need": "Agar aap Cursor mein roz AI se code likhwate hain, to har baar wahi instructions dohrana thaka deta hai. Example: jaise kitchen mein masala dabba ready ho to har baar dukaan nahi jana padta, waise yahan review aur testing ke steps pehle se taiyaar milte hain.",
+   "plat": [
+    "Cursor editor"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye Cursor ki official repo hai aur install mein koi internet-script nahi dikhi (sawaal 1-5 sab no). Phir bhi har plugin ko kitni permission chahiye wo install se pehle check kar lein.",
+   "t": "agent",
+   "type": "Cursor editor ke official plugins ka collection",
+   "win": [
+    "Official README dekhein"
+   ]
+  },
+  "archived": "2026-12-25"
+ },
+ "danieldaeschle/rusty-teams": {
+  "EN": {
+   "and": [
+    "This app is not available for Android phones or tablets (only Windows, macOS, and Linux are supported)."
+   ],
+   "bani": "Official Teams desktop apps can be slow and use high computer memory (RAM). This project was created in Rust using GPUI to provide a lightweight, responsive client with minimal resource usage. It features offline message search, scheduled sending, and local data caching.",
+   "job": "developers, DevOps, remote workers, team members, Microsoft Teams users",
+   "kahan": "Corporate offices, IT companies, remote work teams, and software organizations using Microsoft Teams for daily collaboration.",
+   "kya": "An unofficial Microsoft Teams desktop app built in Rust using the GPUI user interface framework for fast performance. It lets you sign in with your work account to manage chats, channels, video calls, screen sharing, and Outlook calendar integration.",
+   "need": "If you use Microsoft Teams daily and want a fast, lightweight desktop experience that opens quickly, this app is useful. For example, you can join meetings, share your screen, send scheduled messages, or search past messages offline using keyboard shortcuts like `Ctrl+K`.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "High risk because this is an unofficial app built on internal Microsoft Teams web APIs that Microsoft could change without notice (question 1). Downloads are provided as unsigned binaries on GitHub releases. Verify that your organization's IT security policy permits third-party Teams apps before using it.",
+   "type": "Unofficial Microsoft Teams desktop app",
+   "win": [
+    "Check the official README and download the Windows build from the Releases page.",
+    "Run the downloaded binary and sign in with your work account."
+   ]
+  },
+  "R": {
+   "and": [
+    "Yeh app Android phones ya tablets ke liye available nahi hai (sirf Windows, macOS aur Linux support hai)."
+   ],
+   "bani": "Official Teams app bohot heavy hoti hai aur computer ki memory (RAM) zyada leti hai. Is problem ko solve karne ke liye is project ko Rust aur GPUI se banaya gaya hai taaki fast load time aur low memory usage mile. Isme offline message search, scheduled messages aur local cache features shamil hain.",
+   "job": "developers, DevOps, remote workers, team members, Microsoft Teams users",
+   "kahan": "Corporate offices, IT companies, remote teams aur software development teams jahan daily Microsoft Teams par communication hota hai.",
+   "kya": "Rust mein likha gaya ek unofficial Microsoft Teams desktop client jo fast performance ke liye GPUI interface use karta hai. Isme aap apne work account se sign in karke chats, channels, video calls, meeting screen sharing, aur Outlook calendar features use kar sakte hain.",
+   "lang": [
+    [
+     "Rust",
+     98.2
+    ],
+    [
+     "Other",
+     1.8
+    ]
+   ],
+   "need": "Agar aap daily Microsoft Teams use karte hain aur ek light, fast desktop client chahte hain, to yeh aapke kaam ka hai. Example ke liye, aap meeting join karke screen share kar sakte hain, `:thumbsup:` type karke emojis bhej sakte hain, ya bina internet ke purani chats mein keywords search kar sakte hain.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki yeh Microsoft ka official app nahi hai aur internal web APIs ka use karta hai jo Microsoft bina kisi warning ke badal sakta hai (sawaal 1). Iske alawa is app ko Releases page se binary ki tarah download karna hota hai. Hamesha check karein ki aapke workplace ki IT policy third-party clients allow karti hai.",
+   "t": "life",
+   "type": "Unofficial Microsoft Teams desktop client",
+   "win": [
+    "Official README dekhein aur Releases page se Windows binary download karein.",
+    "Downloaded file ko run karke apne work account se sign in karein."
+   ]
+  },
+  "archived": "2026-12-25"
+ },
  "debpalash/VoiceStudio": {
   "EN": {
    "and": [
@@ -3223,6 +3465,134 @@
   },
   "archived": "2026-12-22"
  },
+ "google-research/harness2": {
+  "EN": {
+   "and": [
+    "Please see the official README: running on Android requires a Linux environment and Python 3.12."
+   ],
+   "bani": "When AI agents face completely new tasks, their static setups (harnesses) often fail. Built by Google Research, Harness2 was created to solve this issue by allowing agents to self-improve and update their setups on every task.",
+   "job": "AI engineers, developers, researchers, AI learners",
+   "kahan": "This can be used in AI research labs, software development companies, and automated test platforms (quality assurance environments) that build and manage complex AI workflows.",
+   "kya": "Harness2 is a plug-and-play framework designed to automatically refine and optimize how AI agents work (their harness). An agent harness includes prompts, tools, memory, and steps to manage tasks. Without changing the underlying model weights, it uses three steps (Propose–Probe–Compose) to craft the best setup for any new task.",
+   "need": "If you build or research AI agents and want them to automatically perform better on complex tasks, this framework helps you. For example, if an AI assistant gets a new document sorting task, Harness2 tests different prompts and tools (probes) to compose an improved workflow automatically.",
+   "plat": [
+    "Linux",
+    "Python 3.12",
+    "Docker",
+    "Node.js"
+   ],
+   "rn": "Low risk because it is an official research repository running on a local setup. Using it requires Linux, Python 3.12, Node.js 20+, and Docker. Running complete benchmarks requires configuring model API keys and Google Cloud credentials properly.",
+   "type": "A Python framework that automatically improves AI agent setups (harnesses)",
+   "win": [
+    "`uv venv --python 3.12 .venv`",
+    "`source .venv/bin/activate`",
+    "`uv pip install -e '.[render]'`",
+    "`harness2-demo --output runs/demo --k 2`",
+    "`cp .env.example .env`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Android par run karne ke liye Linux environment aur Python 3.12 ki requirement pad sakti hai."
+   ],
+   "bani": "Jab AI agents ke samne bilkul naye tasks aate hain, to unka static setup (harness) fail ho sakta hai. Made by Google Research, Harness2 ko is problem ko solve karne ke liye banaya gaya hai taaki agents har task ke sath apne harness ko self-improve aur update kar sakein.",
+   "job": "AI engineers, developers, researchers, AI learners",
+   "kahan": "Iska use AI research labs, software development companies, aur automated testing platforms (QA environments) mein ho sakta hai jahan complex AI pipelines ko manage aur optimize karna padta hai.",
+   "kya": "Harness2 ek plug-and-play framework hai jo AI agents ke kaam karne ke setup (harness) ko automatically refine aur optimize karta hai. Agent harness mein prompts, tools, memory, aur orchestration steps shamil hote hain. Ye system bina model weights ko change kiye teen main steps (Propose–Probe–Compose) ke zariye har task ke liye sabse best harness set ready karta hai.",
+   "lang": [
+    [
+     "Python",
+     99.2
+    ],
+    [
+     "Other",
+     0.8
+    ]
+   ],
+   "need": "Agar aap AI agents par research kar rahe hain aur unki performance ko automatic improve karna chahte hain, to ye tool aapke kaam aayega. For example, ek AI assistant ko document processing ka naya task milta hai, to Harness2 alag-alag tool edits aur prompts ko probe karke ek behtar workflow ready kar deta hai.",
+   "plat": [
+    "Linux",
+    "Python 3.12",
+    "Docker",
+    "Node.js"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye ek research repository hai jo local Python setup par chalti hai. Isko chalane ke liye Linux OS, Python 3.12, Node.js 20+, aur Docker ki zarurat hoti hai. Full benchmarks chalane ke liye cloud credentials aur API keys sahi se set karna zaroori hai.",
+   "t": "agent",
+   "type": "AI agents ke system (harness) ko automatic improve karne wala Python framework",
+   "win": [
+    "`uv venv --python 3.12 .venv`",
+    "`source .venv/bin/activate`",
+    "`uv pip install -e '.[render]'`",
+    "`harness2-demo --output runs/demo --k 2`",
+    "`cp .env.example .env`"
+   ]
+  },
+  "archived": "2026-12-25"
+ },
+ "google/GNM": {
+  "EN": {
+   "and": [
+    "Android environment support is not detailed in the official repository. Please see the official README."
+   ],
+   "bani": "Accurately representing 3D human heads and expressions in computer graphics and AI requires complex modeling. Google created GNM as an open-source ecosystem under the Apache 2.0 license to provide high-fidelity 3D human head models and vision perception tools for researchers and creators.",
+   "job": "AI engineers, researchers, content creators, 3D vision developers",
+   "kahan": "VFX animation studios, gaming studios, AI research labs, augmented reality (AR) applications",
+   "kya": "GNM (Generative aNthropometric Model) is an open-source 3D human head model and computer vision framework by Google. It provides detailed statistical 3D geometry of human heads, offering fine-grained control over identity, facial expressions, and head pose. The model includes internal features such as eyeballs, teeth, and tongue, supporting backends like NumPy, JAX, PyTorch, and TensorFlow for 3D face fitting and monocular mesh prediction.",
+   "need": "3D animators, AI researchers, and computer vision developers who need to reconstruct 3D head meshes from single images should try this repository. Everyday example: turning a standard portrait photo into an editable 3D head mesh with custom expression controls.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Python"
+   ],
+   "rn": "Low risk because it is an open-source library from Google under the Apache 2.0 permissive license. Note that it requires Python 3.12+ and system dependencies like LLVM for Mitsuba 3D rendering and ffmpeg for video I/O.",
+   "type": "3D parametric human head model and computer vision prediction toolkit",
+   "win": [
+    "Create a Python 3.12+ virtual environment: `mamba create -n gnm python=3.12`",
+    "Activate the environment: `mamba activate gnm`",
+    "Install the Windows LLVM prerequisite: `mamba install -n gnm -c conda-forge libllvm-c19`",
+    "Or run the Windows LLVM installer: `winget install -e --id LLVM.LLVM`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android mobile environment support official README mein detailed nahi hai. Official README dekhein."
+   ],
+   "bani": "Computer vision aur graphics mein realistic human head representation complex hoti hai, kyunki identity, expression, aur internal anatomical features ko accurately align karna mushkil hota hai. Google ne GNM ecosystem ko open-source Apache 2.0 license par build kiya hai taaki researchers aur developers high-quality 3D face models ko apne AI applications mein integrate kar sakein.",
+   "job": "AI engineers, researchers, content creators, 3D vision developers",
+   "kahan": "VFX animation studios, game development, AI research labs, augmented reality (AR) apps",
+   "kya": "GNM (Generative aNthropometric Model) Google ka open-source 3D human head model aur perception framework hai. Yeh tool human head aur face ki high-fidelity statistical 3D geometry represent karta hai, jisme identity, facial expressions, aur head pose ko alag-alag control kiya ja sakta hai. Isme internal anatomy jaise eyeballs, teeth, aur tongue bhi built-in hai. Developers NumPy, JAX, PyTorch, aur TensorFlow backends ke sath single image se 3D head prediction aur fitting perform kar sakte hain.",
+   "lang": [
+    [
+     "Python",
+     96.1
+    ],
+    [
+     "Jupyter Notebook",
+     3.9
+    ]
+   ],
+   "need": "AI engineers, 3D animators, aur vision researchers ke liye yeh tool helpful hai jo 2D images se realistic 3D face mesh reconstruct karna chahte hain. Everyday example: kisi single photo se precise 3D head avatar generate karna aur uske expression modify karna.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Python"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki yeh Google ka official permissive Apache 2.0 open-source code release hai. System requirement ke tor par Python 3.12+ ki zaroorat hai. Mitsuba renderer aur video generation features ke liye LLVM aur ffmpeg system environment mein properly set hona chahiye.",
+   "t": "media",
+   "type": "3D parametric human head model aur computer vision prediction toolkit",
+   "win": [
+    "Python 3.12+ virtual environment banayein: `mamba create -n gnm python=3.12`",
+    "Environment activate karein: `mamba activate gnm`",
+    "Windows LLVM prerequisite install karein: `mamba install -n gnm -c conda-forge libllvm-c19`",
+    "Ya Windows LLVM installer execute karein: `winget install -e --id LLVM.LLVM`"
+   ]
+  },
+  "archived": "2026-12-25"
+ },
  "helm/helm": {
   "EN": {
    "and": [
@@ -3796,75 +4166,6 @@
   },
   "archived": "2026-12-16"
  },
- "kalil0321/reverse-api-engineer": {
-  "EN": {
-   "and": [
-    "Please see the official README: Android phone and tablet platforms do not directly support desktop browser automation tools."
-   ],
-   "bani": "When developers need to pull data from a site without an official public API, they typically open browser DevTools, copy network requests manually, and write glue scripts by hand. This process takes a lot of effort and easily breaks when sites change. Made by kalil0321, Reverse API Engineer solves this by capturing network traffic into HAR files (HTTP archive recordings) and letting AI models generate ready-to-use API code automatically.",
-   "job": "developers, AI engineers, web developers, automation builders, researchers",
-   "kahan": "Web scraping firms, data analytics teams, workflow automation setups, and custom software engineering projects.",
-   "kya": "This tool records background network traffic (data sent between a browser and a web server) while browsing a website and uses an AI model to write a clean, typed API (application programming interface) client in languages like Python, TypeScript, Go, Java, or C#. You can either navigate the browser manually to log requests or let an AI agent browse automatically to collect data. It outputs organized code files along with runnable usage scripts.",
-   "need": "Great for developers and automation builders who prefer clean API wrappers over fragile web scraping code. Everyday example: If you need to grab hotel prices from a rental website, you can enter a simple command like 'fetch all stays in NYC'. The tool captures the underlying network calls and creates a Python file (`api_client.py`) that reliably fetches structured prices and ratings.",
-   "plat": [
-    "Linux",
-    "macOS",
-    "Windows",
-    "Claude Code",
-    "Cursor"
-   ],
-   "rn": "High risk because this tool performs reverse engineering (question 1) on website network traffic. Additionally, agent mode can connect to local browser sessions, stored cookies, and remote debugging ports. Always review target site terms of service and handle credentials carefully.",
-   "type": "An AI tool that captures website network traffic to automatically generate typed API client code",
-   "win": [
-    "Ensure Python 3.11+ and `uv` package manager are available on your 64-bit Windows laptop.",
-    "Open your terminal and run: `uv tool install reverse-api-engineer`",
-    "Alternatively, install using pip by running: `pip install reverse-api-engineer`",
-    "To start the application, type in your terminal: `reverse-api-engineer`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: Android phone aur tablet par desktop browser automation tools directly supported nahi hain."
-   ],
-   "bani": "Jab developers ko kisi website se data fetch karna hota hai jahan koi official public API nahi milti, to unhe browser DevTools kholkar network requests manually copy karni padti hain aur custom code likhna padta hai. Is kaam mein bahut time lagta hai aur mistake hone ke me chances rehte hain. Made by kalil0321, Reverse API Engineer ne is process ko simplify karne ke liye ek CLI tool banaya hai jo network traffic (HAR files) ko inspect karta hai aur LLM ki madad se direct API client code create karta hai.",
-   "job": "developers, AI engineers, web developers, automation builders, researchers",
-   "kahan": "Web scraping companies, data analytics teams, workflow automation setups, aur software development projects mein.",
-   "kya": "Yeh project kisi bhi website ki internal network traffic ko capture karta hai aur AI model ki madad se readable code banata hai jo Python, TypeScript, Go, Java ya baaki languages mein ek clean typed API (application programming interface) client code generate karta hai. Isme aap manual browser chalakar request record kar sakte hain ya AI agent ko website par bhejkar automatic data collect karwa sakte hain. Output mein aapko complete code files aur example usage script milti hai.",
-   "lang": [
-    [
-     "Python",
-     91.2
-    ],
-    [
-     "TypeScript",
-     4.6
-    ],
-    [
-     "Other",
-     4.2
-    ]
-   ],
-   "need": "Un developers aur automation builders ke liye useful hai jo web scraping scripts ki jagah structured API code use karna chahte hain. Everyday example: Agar aap kisi rental site jaise Airbnb se listings fetch karna chahte hain, to aap command terminal mein write kar sakte hain 'fetch all stays in NYC'. Yeh tool browser ki network requests ko scan karke Python script `api_client.py` generate kar dega jo pricing aur ratings ke sath clean structured data return karti hai.",
-   "plat": [
-    "Linux",
-    "macOS",
-    "Windows",
-    "Claude Code",
-    "Cursor"
-   ],
-   "r": "high",
-   "rn": "High risk kyunki yeh tool website traffic ki reverse engineering (Q1) karta hai aur unpolished private endpoints ko inspect karta hai. Iske alawa agent mode browser sessions aur remote debugging access use karta hai. Hamesha target website ki terms of service check karein aur login cookie data ko carefully handle karein.",
-   "t": "agent",
-   "type": "Website network traffic ko scan karke automatic typed API client code banane wala AI tool",
-   "win": [
-    "64-bit Windows laptop par Python 3.11+ aur `uv` package manager check karein.",
-    "Terminal open karke command chalayein: `uv tool install reverse-api-engineer`",
-    "Ya pip use karke install karein: `pip install reverse-api-engineer`",
-    "Tool start karne ke liye terminal mein type karein: `reverse-api-engineer`"
-   ]
-  },
-  "archived": "2026-12-24"
- },
  "koala73/worldmonitor": {
   "EN": {
    "and": [
@@ -4014,83 +4315,6 @@
    ]
   },
   "archived": "2026-12-09"
- },
- "langbot-app/LangBot": {
-  "EN": {
-   "and": [
-    "Please see the official README"
-   ],
-   "bani": "Connecting LLMs (large AI models) to many chat apps is hard. LangBot gives one dashboard with workflows, models, plugins and a live debug chat.",
-   "job": "developers, automation builders, small business owners, AI engineers",
-   "kahan": "Customer support, community moderation, online stores and small businesses.",
-   "kya": "An open-source platform for building AI bots for chat apps like Slack, Discord, Telegram and WeChat.",
-   "need": "If you want an AI helper for your customers inside chat apps, you would write separate code for each app. Example: a shop owner can run one bot on both Telegram and Discord.",
-   "plat": [
-    "Docker",
-    "Windows",
-    "macOS",
-    "Linux",
-    "Web app"
-   ],
-   "rn": "Medium risk because the README's default installer runs a script straight from the internet (question 3), so the command is not shown. A Docker Compose way is given too.",
-   "type": "Chatbot platform",
-   "win": [
-    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run).",
-    "With Docker: `git clone https://github.com/langbot-app/LangBot`",
-    "`cd LangBot/docker`",
-    "`docker compose --profile all up -d`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein"
-   ],
-   "bani": "LLM (bade AI models) ko alag-alag chat apps se jodna mushkil hota hai. LangBot ek jagah dashboard deta hai jahan workflow, models, plugins aur live debug chat mil jate hain.",
-   "job": "developers, automation builders, small business owners, AI engineers",
-   "kahan": "Customer support, community moderation, online stores aur chhote businesses.",
-   "kya": "Slack, Discord, Telegram, WeChat jaise chat apps ke liye AI bots banane ka open-source platform.",
-   "lang": [
-    [
-     "Python",
-     63.7
-    ],
-    [
-     "MDX",
-     17.6
-    ],
-    [
-     "TypeScript",
-     14.7
-    ],
-    [
-     "JavaScript",
-     3.2
-    ],
-    [
-     "Other",
-     0.8
-    ]
-   ],
-   "need": "Agar aapko apne customers ke liye chat app par AI helper chahiye, to har app ka alag code likhna padta hai. Example: ek dukan ka owner ek hi bot Telegram aur Discord dono par laga sakta hai.",
-   "plat": [
-    "Docker",
-    "Windows",
-    "macOS",
-    "Linux",
-    "Web app"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki README ka default installer internet se seedhi script chalata hai (sawaal 3), isliye command yahan nahi di. Docker Compose ka tareeka bhi diya hai.",
-   "t": "agent",
-   "type": "Chatbot platform",
-   "win": [
-    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai).",
-    "Docker ke saath: `git clone https://github.com/langbot-app/LangBot`",
-    "`cd LangBot/docker`",
-    "`docker compose --profile all up -d`"
-   ]
-  },
-  "archived": "2026-12-21"
  },
  "lemomo-ai/lemo-opuscar": {
   "EN": {
@@ -4405,6 +4629,75 @@
   },
   "archived": "2026-12-07"
  },
+ "mksglu/context-mode": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "When a coding agent reads files or runs commands, every result fills its limited memory. This plugin runs that work in a sandbox, keeps the full output in a local SQLite (small database) on your machine, and hands the agent only the part it asks for.",
+   "job": "developers, Claude Code users, AI engineers, automation builders",
+   "kahan": "Software teams, freelancers and people learning AI coding. The README says it supports 11 coding agents.",
+   "kya": "A free local plugin that keeps tool output out of a coding agent's context window (its short-term memory).",
+   "need": "In long coding sessions the agent's memory fills up and it starts forgetting. Example: instead of pasting a huge error log, the agent gets just the 10 useful lines, so the session lasts longer.",
+   "plat": [
+    "Claude Code",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "Low risk because it installs with official plugin commands and keeps data on your machine. Note: the licence is ELv2 (source-available), and the Gateway is a separate paid hosted service.",
+   "type": "Coding agent plugin",
+   "win": [
+    "Needs Node 24.15.0 or newer; on Windows also Git for Windows",
+    "`claude plugin marketplace add mksglu/context-mode`",
+    "`claude plugin install context-mode@context-mode`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Coding agent jab files padhta ya commands chalata hai, to har result uski limited yaad (context window) mein bhar jata hai. Yeh plugin wo kaam sandbox mein chalata hai, poora output apne computer par SQLite (chhota local database) mein rakhta hai, aur agent ko sirf zaroori hissa deta hai.",
+   "job": "developers, Claude Code users, AI engineers, automation builders",
+   "kahan": "Software teams, freelancers aur AI-coding seekhne wale. README ke hisaab se 11 coding agents ke liye hai.",
+   "kya": "Free local plugin jo coding agent ke tool output ko context window se bahar rakhta hai.",
+   "lang": [
+    [
+     "JavaScript",
+     55.6
+    ],
+    [
+     "TypeScript",
+     39.0
+    ],
+    [
+     "HTML",
+     4.8
+    ],
+    [
+     "Other",
+     0.6
+    ]
+   ],
+   "need": "Lambe coding session mein agent ki yaad jaldi bhar jati hai aur wo purani baatein bhoolne lagta hai. Example: ek bade project ka error log agent ko pura dene ke bajay sirf kaam ki 10 lines milti hain, to session der tak chalta hai.",
+   "plat": [
+    "Claude Code",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki install official plugin commands se hota hai aur data aapki machine par rehta hai. Dhyan rahe: license ELv2 hai (source-available), aur Gateway alag paid hosted service hai.",
+   "t": "agent",
+   "type": "Coding agent plugin",
+   "win": [
+    "Node 24.15.0 ya naya chahiye; Windows par Git for Windows bhi",
+    "`claude plugin marketplace add mksglu/context-mode`",
+    "`claude plugin install context-mode@context-mode`"
+   ]
+  },
+  "archived": "2026-12-25"
+ },
  "n8n-io/nod": {
   "EN": {
    "and": [
@@ -4657,6 +4950,75 @@
   },
   "archived": "2026-12-16"
  },
+ "openhackai/OpenHack": {
+  "EN": {
+   "and": [
+    "Android support is not currently available."
+   ],
+   "bani": "A system built for developers and security teams to automate manual security reviews using AI agents. It performs source code mapping to find flaws and tests live web apps inside a Docker sandbox (a safe, isolated environment) to simulate real attacks and verify security without risking your main system.",
+   "job": "security researchers, developers, AI engineers, DevOps, QA testers, pentesting specialists",
+   "kahan": "Software development companies, cybersecurity agencies, open-source communities, corporate IT departments",
+   "kya": "OpenHack is a local AI security scanner that reviews your source code and performs penetration tests (security checks) on web applications. It uses AI to find vulnerabilities (security weaknesses) and generates proof-of-concept (PoC) scripts to confirm them. All findings and history are stored locally on your machine without needing an account. You can manage everything through a browser dashboard or your terminal.",
+   "need": "If you are a developer wanting to secure your code before release or a security researcher looking to automate testing, this tool is useful. You can try running it on a local project to see if the AI identifies any security flaws (errors) that were previously overlooked by manual review.",
+   "plat": [
+    "macOS",
+    "Linux",
+    "Docker",
+    "Web browser",
+    "Terminal"
+   ],
+   "rn": "High risk because it is a security penetration testing tool and the installation runs a script directly from the internet (questions 1 and 3). The tool reads your source code and sends excerpts to AI providers for analysis. It includes telemetry that tracks installations, which can be disabled by setting `OPENHACK_TELEMETRY=0`.",
+   "type": "AI-powered security scanner and penetration testing tool",
+   "win": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run).",
+    "Windows version is not yet available while waiting for publisher signing."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android support abhi available nahi hai."
+   ],
+   "bani": "Developers aur security teams ke liye ek aisa system banaya gaya hai jo manually code check karne ke bajaye AI agents ka use karta hai. Ye tool do bade kaam karta hai: pehla, aapke code ko scan karke security issues nikalna, aur doosra, ek running web app ko Docker sandbox (ek safe isolated area) mein test karna taaki real-world attacks se bacha ja sake.",
+   "job": "security researchers, developers, AI engineers, DevOps, QA testers, pentesting specialists",
+   "kahan": "Software companies, cybersecurity firms, open-source projects, internal IT audits",
+   "kya": "OpenHack ek local AI security scanner hai jo aapke source code ko review karta hai aur web apps ki security test (pentest) karta hai. Ye tool AI ka use karke code mein vulnerabilities (security flaws) dhundta hai aur unhe confirm karne ke liye proof-of-concept (PoC) bhi banata hai. Iska saara data aapke local computer par hi rehta hai aur kisi account ki zaroorat nahi hoti. Aap ise browser dashboard ya terminal se control kar sakte hain.",
+   "lang": [
+    [
+     "TypeScript",
+     65.4
+    ],
+    [
+     "Python",
+     26.9
+    ],
+    [
+     "CSS",
+     7.1
+    ],
+    [
+     "Other",
+     0.6
+    ]
+   ],
+   "need": "Agar aap ek developer hain jo apne code ko deploy karne se pehle secure karna chahte hain, ya ek security researcher hain jo pentesting ko automate karna chahte hain, to ye tool aapke liye hai. Aap ise apne kisi purane project par chala kar dekh sakte hain ki AI koi aisi security flaw dhund pata hai jo aapne pehle miss kar di ho.",
+   "plat": [
+    "macOS",
+    "Linux",
+    "Docker",
+    "Web browser",
+    "Terminal"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki ye ek security pentesting tool hai aur iska install internet se seedhi script chalata hai (sawaal 1 aur 3). Ye tool aapke source code ko read karta hai aur AI providers ko data bhejta hai review ke liye. Ismein telemetry bhi hai jo install data bhejti hai, par aap ise `OPENHACK_TELEMETRY=0` set karke band kar sakte hain.",
+   "t": "sec",
+   "type": "AI-powered security scanner aur pentesting tool",
+   "win": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai).",
+    "Windows version abhi ready nahi hai, publisher signing ka wait ho raha hai."
+   ]
+  },
+  "archived": "2026-12-25"
+ },
  "openvinotoolkit/openvino": {
   "EN": {
    "and": [
@@ -4869,6 +5231,77 @@
    ]
   },
   "archived": "2026-12-20"
+ },
+ "pingdotgg/t3code": {
+  "EN": {
+   "and": [
+    "There is a T3 Code app on Google Play (link in the README); it connects to the server (the program) running on your computer."
+   ],
+   "bani": "The makers wanted a better way to work with agents that is fast, works from far away and is fully open. The apps they found (Codex app, Conductor and others) did not meet their standard, so they built this one.",
+   "job": "Developers, freelancers who use Claude Code / Codex, and people learning AI automation.",
+   "kahan": "Software development, agencies, freelance coding.",
+   "kya": "An app that lets you control the AI coding agents running on your computer (Claude Code, Codex, Cursor, OpenCode and others) from one place, even from your phone. It uses your own subscriptions.",
+   "need": "If you use many agents, handling a separate terminal (text window for commands) for each one is tiring. For example, a freelancer can leave the computer at home and still check from the phone how far the agent's work has gone.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android"
+   ],
+   "rn": "Medium risk. Be careful because the install uses commands like `curl ... | sh` and `irm ... | iex`, which run a script (a small program) straight from the internet; it is better to read the script before running it. The app controls your agents and your computer, so install it only from the official source.",
+   "type": "Agent control app (desktop, web and mobile app)",
+   "win": [
+    "First install one agent (like Claude Code) and log in.",
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run).",
+    "Or: `winget install T3Tools.T3Code`",
+    "To try it without installing: `npx t3@latest`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Google Play par T3 Code app hai (README ka link); wo aapke computer wale server se judti hai."
+   ],
+   "bani": "Makers ko agents ke saath kaam karne ka behtar tareeka chahiye tha jo tez ho, door se bhi chale aur poori tarah open ho. Jo apps mile (Codex app, Conductor waghera) wo unke standard par fit nahi hue, to unhone ye banayi.",
+   "job": "Developers, freelancers jo Claude Code / Codex use karte hain, AI automation seekhne wale.",
+   "kahan": "Software development, agencies, freelance coding.",
+   "kya": "Ek app jisse aap apne computer par chal rahe AI coding agents (Claude Code, Codex, Cursor, OpenCode waghera) ko ek hi jagah se control kar sakte hain, phone se bhi. Aapki apni subscriptions hi use hoti hain.",
+   "lang": [
+    [
+     "TypeScript",
+     95.0
+    ],
+    [
+     "C",
+     2.3
+    ],
+    [
+     "MDX",
+     1.8
+    ],
+    [
+     "Other",
+     0.9
+    ]
+   ],
+   "need": "Agar aap kai agents use karte hain to har ek ka alag terminal handle karna thaka deta hai. Jaise ek freelancer computer ghar chhod kar bhi phone se dekh sakta hai ki agent ka kaam kahan tak pahuncha.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android"
+   ],
+   "r": "med",
+   "rn": "Medium risk. Install ke liye `curl ... | sh` aur `irm ... | iex` jaise internet se seedha script chalane wale commands hain; unhe chalane se pehle script padhna behtar hai. App aapke agents aur computer ko control karti hai, isliye sirf official source se install karein.",
+   "t": "agent",
+   "type": "Agent control app (desktop, web aur mobile app)",
+   "win": [
+    "Pehle koi ek agent (jaise Claude Code) install karke login karein.",
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai).",
+    "Ya: `winget install T3Tools.T3Code`",
+    "Bina install try karne ke liye: `npx t3@latest`"
+   ]
+  },
+  "archived": "2026-12-25"
  },
  "pookjw/HermesEnabler": {
   "EN": {
@@ -5418,85 +5851,6 @@
   },
   "archived": "2026-12-21"
  },
- "sickn33/agentic-awesome-skills": {
-  "EN": {
-   "and": [
-    "Direct CLI skill installation on Android phones or tablets is not detailed in the README; check instructions.",
-    "Please see the official README to check GitHub CLI setup and command line configuration."
-   ],
-   "bani": "AI coding agents need structured guidance to perform specialized programming and testing tasks consistently. Created by sickn33, this library organizes reusable agent skills into standard files that can be previewed and installed via GitHub CLI or MCP plugins.",
-   "job": "developers, AI engineers, Claude Code users, automation builders, DevOps",
-   "kahan": "Software engineering teams, AI startup studios, automated code refactoring pipelines, developer tooling platforms.",
-   "kya": "This repository provides a collection of over 3,823 installable skills (SKILL.md files) for AI coding assistants such as Claude Code, Codex, Cursor, and Gemini CLI. It includes AAS Core for local catalog discovery, agent selection, and previewing execution plans.",
-   "need": "This collection is helpful for software developers and prompt engineers who build agent workflows. For example, a developer can run a simple gh skill command to add a specialized brainstorming workflow directly into their coding agent environment.",
-   "plat": [
-    "Claude Code",
-    "Codex",
-    "Cursor",
-    "Gemini CLI",
-    "Windows",
-    "macOS",
-    "Linux"
-   ],
-   "rn": "Low risk because it consists of markdown-based skill definitions and standard CLI commands. Always preview skills using gh skill preview before installing to verify the instructions being given to your agent.",
-   "type": "AI Agent Skills Library & Catalog",
-   "win": [
-    "`gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v22.8.0`",
-    "`gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v22.8.0`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Android phone ya tablet par direct CLI skills install missing hai; instructions check karein.",
-    "Official README dekhein: GitHub CLI setup aur command line configuration browse karein."
-   ],
-   "bani": "AI coding agents ko specialized tasks handle karne ke liye structured instructions ki zaroorat hoti hai. Made by sickn33, yeh project SKILL.md files ka ek standard library deta hai jisse agents direct GitHub CLI ya MCP plugins ke zariye setup ho kar coding workflows execute kar sakein.",
-   "job": "developers, AI engineers, Claude Code users, automation builders, DevOps",
-   "kahan": "Software engineering teams, AI app development studios, automated coding workflows, dev tools platforms.",
-   "kya": "Yeh repository 3,823 se zyada AI agent skills ka ek bada collection hai jo Claude Code, Codex, Cursor aur Gemini CLI ke sath kaam karta hai. Isme AAS Core shamil hai jo local catalog discovery, agent-owned selection aur preview plans ko support karta hai.",
-   "lang": [
-    [
-     "Python",
-     43.8
-    ],
-    [
-     "JavaScript",
-     29.6
-    ],
-    [
-     "TypeScript",
-     16.0
-    ],
-    [
-     "HTML",
-     5.7
-    ],
-    [
-     "Other",
-     4.9
-    ]
-   ],
-   "need": "Agar aap AI agents se automated coding, code review, ya brainstorming karvana chahte hain, toh yeh library useful hai. For example, ek developer gh skill install command chalakar apne AI assistant ko specific brainstorming workflow sikhata hai.",
-   "plat": [
-    "Claude Code",
-    "Codex",
-    "Cursor",
-    "Gemini CLI",
-    "Windows",
-    "macOS",
-    "Linux"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki yeh markdown skill definitions aur standard CLI helpers ka system hai. Install karne se pehle commands preview check karein aur agent permissions check kar lein.",
-   "t": "agent",
-   "type": "AI Agent Skills Library & Catalog",
-   "win": [
-    "`gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v22.8.0`",
-    "`gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v22.8.0`"
-   ]
-  },
-  "archived": "2026-12-22"
- },
  "thedotmack/claude-mem": {
   "EN": {
    "and": [
@@ -5681,6 +6035,75 @@
    ]
   },
   "archived": "2026-12-11"
+ },
+ "twobirdsfly/Hentai-Park": {
+  "EN": {
+   "and": [
+    "Download the Android 7.0+ APK from the official releases page: github.com/twobirdsfly/Hentai-Park/releases/latest (most devices need arm64-v8a).",
+    "You must allow 'unknown apps' on the phone, so take the file only from that official page."
+   ],
+   "bani": "Adult content is spread over many sites, each with its own layout and login. This app joins them into one search, one favorites list and one reader. It does not host the content itself; it comes from the original sites.",
+   "job": "adult (18+) users, app testers, developers studying multi-source apps",
+   "kahan": "Personal entertainment; also a study example of an app that merges many sources. Use only where local law allows it.",
+   "kya": "An app for adults only that pulls adult images, videos, audio, novels and games from other websites into one place for search and reading.",
+   "need": "For an adult who is tired of hopping between sites, it offers one search box, offline downloads and a 'continue' shelf. Think of reading manga in one app instead of ten browser tabs.",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "rn": "High risk because this is an 18+ adult app (question 5) and its content comes from third-party sites, which can raise copyright and local law problems (question 1). The README says only the Android phone version is recommended for daily use; other platforms are still being tested. Get files only from the official releases page.",
+   "type": "18+ content aggregator app (Android, Windows)",
+   "win": [
+    "The README lists a Windows installer (x64 or ARM64) or a portable ZIP at github.com/twobirdsfly/Hentai-Park/releases/latest (no command given).",
+    "Use only if you are 18+ and the law in your country allows it."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official releases page se Android 7.0+ APK download karein: github.com/twobirdsfly/Hentai-Park/releases/latest (zyadatar devices ke liye arm64-v8a).",
+    "Phone par 'unknown apps' install allow karna padega, isliye file sirf official page se hi lein."
+   ],
+   "bani": "Adult content bahut sari sites par bikhra hota hai, har site ka alag layout aur alag login. Is app ne un sab ko ek search, ek favourites list aur ek reader mein jod diya. Content apne server par nahi rakha jata, original sites se aata hai.",
+   "job": "adults 18+ users, app testers, developers studying multi-source clients",
+   "kahan": "Personal entertainment use; developers ke liye multi-site client ka example. Local laws allow karein tabhi use karein.",
+   "kya": "Ek 18+ app jo alag-alag third-party sites ka adult content (images, videos, audio, novels, games) ek jagah search aur read karne deti hai. Sirf adults ke liye.",
+   "lang": [
+    [
+     "TypeScript",
+     22.5
+    ],
+    [
+     "Rust",
+     21.1
+    ],
+    [
+     "JavaScript",
+     18.2
+    ],
+    [
+     "Kotlin",
+     14.4
+    ],
+    [
+     "Other",
+     23.8
+    ]
+   ],
+   "need": "Jo adult user alag-alag sites par bar-bar jaakar thak jata hai, uske liye ek hi app mein search, offline download aur 'continue reading' milta hai. Jaise aap manga ek app mein padhte ho, waise yahan sab ek jagah.",
+   "plat": [
+    "Android",
+    "Windows"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki ye 18+ adult content app hai (sawaal 5) aur content third-party sites se aata hai jahan copyright aur local legal issue ho sakta hai (sawaal 1). README ke hisab se Android phone version hi roz ke use ke liye recommended hai; baaki platforms abhi testing mein hain. Apps aur APK sirf official releases page se lein.",
+   "t": "media",
+   "type": "18+ content aggregator app (Android, Windows)",
+   "win": [
+    "README ke hisab se Windows ke liye x64 ya ARM64 installer ya portable ZIP hai: github.com/twobirdsfly/Hentai-Park/releases/latest se download karein (command nahi di gayi).",
+    "Sirf 18+ aur apne desh ke law ke andar use karein."
+   ]
+  },
+  "archived": "2026-12-25"
  },
  "unitycatalog/unitycatalog": {
   "EN": {
