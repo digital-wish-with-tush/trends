@@ -657,6 +657,83 @@
   },
   "archived": "2026-12-07"
  },
+ "Gamer92000/echo-dot-assist": {
+  "EN": {
+   "and": [
+    "Please see the official README: hardware connection (USB cable or solder wires) depends on your specific Echo model.",
+    "Prerequisite: Linux PC (or live USB stick) with `adb`, `fastboot`, `python3`, `make`, `unzip`, and `debugfs` installed.",
+    "On Windows, if the Echo is already unlocked, you need Git Bash, `adb`, and `python3`."
+   ],
+   "bani": "People wanted private voice control in their homes without buying expensive new smart microphone hardware, while old Amazon Echo speakers were going unused. Made by Gamer92000 with AI assistance, this tool keeps the Echo's built-in microphone processing while replacing Alexa with a local Home Assistant connection.",
+   "job": "automation builders, smart home enthusiasts, Home Assistant users, hardware hackers, developers",
+   "kahan": "Used in smart home setups, home automation systems, IoT hardware experiments, and private voice assistant installations.",
+   "kya": "This project turns old Amazon Echo smart speakers (like Echo Dot 2, Echo Dot 3, and Echo 2) into local voice assistants for Home Assistant. It keeps Amazon's microphone hardware and wake-word processing so it can still hear you across a room, but replaces the Alexa cloud software with a small program called hassmic. This program talks directly to your Home Assistant server using ESPHome or Wyoming protocols, keeping all your voice data completely private and local without sending anything to Amazon servers.",
+   "need": "If you have an old Amazon Echo speaker and want to build a private smart home without relying on cloud services, this tool is for you. Example: you can turn an unused Echo Dot 3 into a local voice controller to turn off your room lights using Home Assistant without sending any audio to Amazon.",
+   "plat": [
+    "Amazon Echo",
+    "Home Assistant",
+    "Linux",
+    "Windows"
+   ],
+   "rn": "High risk because this tool unlocks the Amazon Echo bootloader and modifies the system partition (question 1 and question 2). Any mistake during the unlock process can permanently brick your Echo device. Additionally, the code is unaudited and generated with AI support.",
+   "type": "Firmware tool to convert Amazon Echo devices into local Home Assistant voice satellites",
+   "win": [
+    "Official README dekhein: Echo model ke hisab se USB cable ya wires ki zaroorat hoti hai.",
+    "Prerequisite: Linux PC (ya live USB stick) par `adb`, `fastboot`, `python3`, `make`, `unzip`, `debugfs` tools hone chahiye.",
+    "Windows PC par agar Echo pehle se unlocked hai toh Git Bash, `adb` aur `python3` ki zaroorat hoti hai."
+   ]
+  },
+  "R": {
+   "and": [
+    "Please see the official README: hardware connection (USB cable or solder wires) depends on your specific Echo model.",
+    "Prerequisite: Linux PC (or live USB stick) with `adb`, `fastboot`, `python3`, `make`, `unzip`, and `debugfs` installed.",
+    "On Windows, if the Echo is already unlocked, you need Git Bash, `adb`, and `python3`."
+   ],
+   "bani": "Log apne ghar mein privacy-friendly voice control chahte the, lekin naye smart mic hardware khareedna mehenga padta tha aur purane Amazon Echo devices discard ho rahe the. Made by Gamer92000 with AI assistance, yeh tool banaya gaya jo Echo ke microphone system ko retain karta hai par Alexa software ko completely bypass karke local Home Assistant integration chalu kar deta hai.",
+   "job": "automation builders, smart home enthusiasts, Home Assistant users, hardware hackers, developers",
+   "kahan": "Smart home setups, home automation systems, IoT hardware experiments, aur private smart speaker installations mein iska istemal hota hai.",
+   "kya": "Yeh project purane Amazon Echo devices (jaise Echo Dot 2, Echo Dot 3, Echo 2) ko Home Assistant ke local voice assistant mein badal deta hai. Isme Amazon ka microphone hardware aur wake-word engine chalta rehta hai taaki woh door se aawaz sun sake, lekin Alexa ka cloud software hata diya jata hai. Uski jagah ek chota program (hassmic daemon) install hota hai jo ESPHome ya Wyoming protocol ke zariye Home Assistant se baat karta hai. Isse aapka voice audio Amazon ke cloud servers par nahi jata aur sab kuch aapke apne local network par chalta hai.",
+   "lang": [
+    [
+     "C",
+     59.4
+    ],
+    [
+     "Python",
+     28.1
+    ],
+    [
+     "Shell",
+     6.8
+    ],
+    [
+     "JavaScript",
+     3.3
+    ],
+    [
+     "Other",
+     2.4
+    ]
+   ],
+   "need": "Agar aapke paas purana Amazon Echo speaker hai aur aap privacy wala smart home banana chahte hain, toh yeh aapke kaam ka hai. Example: aap apne kamre mein rakhe purane Echo Dot 3 ko reset karke Home Assistant se connect kar sakte hain, aur bina Amazon cloud ke sirf bol kar light turn off kar sakte hain.",
+   "plat": [
+    "Amazon Echo",
+    "Home Assistant",
+    "Linux",
+    "Windows"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki yeh tool Amazon Echo ka bootloader unlock karta hai aur system partition overwrite karta hai (sawaal 1 aur sawaal 2). Agar unlock process mein koi mistake hui ya power cut hua toh Echo permanent brick (kharab) ho sakta hai. Iske alawa code unaudited hai aur AI se generated hai.",
+   "t": "device",
+   "type": "Amazon Echo ko Home Assistant ke local voice satellite mein badalne ka firmware tool",
+   "win": [
+    "Official README dekhein: Echo model ke hisab se USB cable ya wires ki zaroorat hoti hai.",
+    "Prerequisite: Linux PC (ya live USB stick) par `adb`, `fastboot`, `python3`, `make`, `unzip`, `debugfs` tools hone chahiye.",
+    "Windows PC par agar Echo pehle se unlocked hai toh Git Bash, `adb` aur `python3` ki zaroorat hoti hai."
+   ]
+  },
+  "archived": "2026-12-27"
+ },
  "GoogleChrome/modern-web-guidance-src": {
   "EN": {
    "and": [
@@ -1699,6 +1776,65 @@
   },
   "archived": "2026-12-18"
  },
+ "Ray-lea/Argus": {
+  "EN": {
+   "and": [
+    "Please see the official README: This project is not available for Android."
+   ],
+   "bani": "This project was built to offer Windows users a faster and more visually appealing alternative to the standard system monitoring tools. By leveraging Rust, the developers ensured the app is lightweight and efficient, while GPUI Kit allows for a smooth and modern interface that enhances the overall user experience and data loading speed.",
+   "job": "developers, DevOps, researchers, students, Windows system monitors",
+   "kahan": "On Windows laptops and desktops for checking system performance.",
+   "kya": "Argus is a modern and high-performance Task Manager for Windows, developed using the Rust programming language and the GPUI Kit. It provides a comprehensive view of all active processes, CPU performance, and memory usage within a sleek and highly responsive user interface. It is designed to be faster and more informative than the standard system tools.",
+   "need": "You should try this if you are looking for a more responsive way to monitor your computer's health or if you prefer modern software designs over the classic Windows look. Example: Use it to quickly identify and close a background application that is causing your laptop to lag during an important online meeting or gaming session.",
+   "plat": [
+    "Windows"
+   ],
+   "rn": "Medium risk because it is a system monitoring tool that tracks all active processes and resource usage on your computer (question 2).",
+   "type": "Modern Windows Task Manager alternative",
+   "win": [
+    "Please see the official README: Installation steps are not provided in the current excerpt."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Ye project Android ke liye nahi hai."
+   ],
+   "bani": "Is project ko banane ka reason ye tha ki Windows users ko ek aisa system monitor mile jo fast ho aur dekhne mein bhi modern lage. Rust ka use karne se ye kaafi efficient banta hai aur GPUI Kit isse ek smooth user experience provide karta hai, jo default Task Manager mein kabhi-kabhi slow feel hota hai. Made by Ray-lea, ye tool performance aur design ka ek balance hai.",
+   "job": "developers, DevOps, researchers, students, Windows system monitors",
+   "kahan": "Windows laptops aur desktops par system performance check karne ke liye.",
+   "kya": "Argus ek modern aur fast Windows Task Manager hai jise Rust programming language aur GPUI Kit ka use karke banaya gaya hai. Ye tool aapke computer ke saare active processes, CPU ki performance, aur memory usage ko ek bahut hi clean aur responsive interface mein dikhata hai. Iska design traditional Windows tools se kaafi alag aur naya hai jo system information ko jaldi load karta hai.",
+   "lang": [
+    [
+     "Rust",
+     78.3
+    ],
+    [
+     "JavaScript",
+     9.7
+    ],
+    [
+     "TypeScript",
+     8.7
+    ],
+    [
+     "Other",
+     3.3
+    ]
+   ],
+   "need": "Agar aap ek power user hain jo apne system resources par watch rakhna chahte hain ya aapko default Windows UI pasand nahi hai, to ye aapke liye hai. Example: Jab aap koi heavy video editing software chala rahe hon, to Argus se aap quickly dekh sakte hain ki kaunsa process sabse zyada RAM consume kar raha hai aur use handle kar sakte hain.",
+   "plat": [
+    "Windows"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki ye ek system monitoring tool hai jo aapke computer ke saare processes aur resource usage ko track karta hai (sawaal 2).",
+   "t": "device",
+   "type": "Modern Windows Task Manager alternative",
+   "win": [
+    "Official README dekhein: Is project ke installation steps excerpt mein nahi diye gaye hain."
+   ]
+  },
+  "archived": "2026-12-27"
+ },
  "RinDig/icm-architect": {
   "EN": {
    "and": [
@@ -2459,6 +2595,69 @@
   },
   "archived": "2026-12-19"
  },
+ "armanlife/arman-vpn-client": {
+  "EN": {
+   "and": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ],
+   "bani": "Commercial VPN services can be expensive for everyday secure browsing. Made by ArmanLife, this app was created to allow users to utilize their Firefox Account to get 50 GB of free monthly VPN bandwidth. It provides a lightweight client across Android, Windows, macOS, and Linux to route data securely through Mozilla servers.",
+   "job": "developers, DevOps, security researchers, AI learners, automation builders",
+   "kahan": "IT firms, remote development teams, privacy auditing labs, network testing setups, educational institutions.",
+   "kya": "Arman VPN is an unofficial open-source VPN client that routes your internet traffic through Mozilla's servers and Fastly infrastructure using secure HTTP tunnels (HTTP/1.1, HTTP/2, and HTTP/3). It uses a Firefox Account for authentication and offers split tunneling (selective app routing), encrypted DNS (DNS over HTTPS), TLS fragmentation to bypass network blocks, and a web management panel for Linux servers.",
+   "need": "This app is suitable for privacy-focused users and developers testing secure proxy tunnels without paying subscription fees. To use it, log in with a Firefox Account, run the built-in ping test to pick the optimal server location, and configure split tunneling to route specific network traffic through the VPN.",
+   "plat": [
+    "Windows",
+    "Android",
+    "Android TV",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "Medium risk because this is an unofficial third-party project not endorsed by Mozilla, it handles your account login and device network traffic, and its Linux setup script runs directly from the web (questions 2, 3, and 5).",
+   "type": "Unofficial Firefox VPN client",
+   "win": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ],
+   "bani": "Internet privacy aur site restriction bypass ke liye aksar costly VPN subscriptions leni padti hain. Made by ArmanLife, is app ko isliye banaya gaya taaki users apne Firefox Account se 50 GB free monthly VPN traffic receive kar sakein. Yeh app Android, Windows, macOS aur Linux par Mozilla servers ke zariye internet data ko encrypt aur route karta hai.",
+   "job": "developers, DevOps, security researchers, AI learners, automation builders",
+   "kahan": "IT companies, remote work environments, network security testing labs, privacy research setups, educational institutes.",
+   "kya": "Arman VPN ek unofficial aur open-source VPN client hai jo Firefox Account ke zariye Mozilla ke servers aur Fastly infrastructure par secure tunnels (HTTP/1.1, HTTP/2, HTTP/3) ke through internet traffic route karta hai. Isme split tunneling (smart routing), encrypted DNS (DNS over HTTPS), TLS fragmentation, upstream SOCKS5 proxy aur Linux servers ke liye web panel jaise features milte hain.",
+   "lang": [
+    [
+     "Go",
+     49.4
+    ],
+    [
+     "Dart",
+     38.6
+    ],
+    [
+     "Other",
+     12.0
+    ]
+   ],
+   "need": "Yeh tool un logo ke liye hai jo network privacy chahte hain ya test setup mein encrypted proxy routing test karna chahte hain. Isko start karne ke liye Firefox Account ki zaroorat padti hai. Practical step: app install karke login karein, ping test chala kar fast server select karein, aur split tunneling set karke sensitive apps ka traffic tunnel mein bhejein.",
+   "plat": [
+    "Windows",
+    "Android",
+    "Android TV",
+    "macOS",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki yeh ek unofficial client hai jo Mozilla dwara endorsed nahi hai, aapka Firefox account credentials aur full network traffic route karta hai, aur Linux install internet se direct script chalata hai (sawaal 2, 3 aur 5).",
+   "t": "sec",
+   "type": "Unofficial Firefox VPN client",
+   "win": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2026-12-27"
+ },
  "backnotprop/plannotator": {
   "EN": {
    "and": [
@@ -2639,6 +2838,154 @@
    ]
   },
   "archived": "2026-12-09"
+ },
+ "ccch1mneyyy/dsh-Go": {
+  "EN": {
+   "and": [
+    "Requires an Android phone or tablet running Android 8.0 or higher",
+    "Download the `arm64` APK file from GitHub Releases or the official download link and install it",
+    "Launch the app and pick your preferred mode: `This phone`, `Remote host`, or `Tavern only`"
+   ],
+   "bani": "Developers often found it difficult to monitor and run terminal-based AI coding agents when away from their workstation. dsh-Go was built to solve this by providing a unified client that supports both local mobile execution and remote computer management.",
+   "job": "developers, AI engineers, automation builders, DevOps, AI agent users",
+   "kahan": "Software engineering teams, remote development workflows, freelance projects, and mobile software testing labs.",
+   "kya": "dsh-Go is an open-source community client that lets you run DeepSeek Harness, Claude Code, Codex, and other AI coding agents on mobile devices (Android, iOS, HarmonyOS) and desktop computers (Windows, macOS, Linux). It allows running agents locally on your mobile device or controlling your remote computer over a network.",
+   "need": "Anyone who wants to control their development environment from a smartphone while away from their desk will benefit from this tool. For example, you can open the app on your phone while traveling and command your remote desktop agent to review code or fix bugs.",
+   "plat": [
+    "Android",
+    "iOS",
+    "HarmonyOS",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "Medium risk because the app distributes unsigned packages for iOS/HarmonyOS, an unnotarized binary on macOS, and provides remote host control capabilities (question 2 and question 4). Download only from official releases and secure your local network connection.",
+   "type": "Mobile and desktop client for AI coding agents",
+   "win": [
+    "Requires a 64-bit Windows laptop or PC",
+    "Download `dsh-go-windows-x64-*.zip` from GitHub Releases, extract it, and run the main program (bundles Node 22 and VC++ runtime)",
+    "Scan the displayed QR code with your mobile app to pair both devices over your local area network"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android 8.0+ phone ya tablet ki zarurat hai",
+    "GitHub Releases ya official download page se `arm64` APK file download karein aur install karein",
+    "App open karne par `This phone`, `Remote host`, ya `Tavern only` mode select karein"
+   ],
+   "bani": "Developers aur AI users ko apne phone se coding agents ko direct access aur control karne mein dikkat hoti thi, kyunki jyadatar agent tools sirf PC terminal par chalte hain. Is problem ko solve karne ke liye dsh-Go banaya gaya, jisme local phone runtime aur remote PC control dono ka support ek hi app mein milta hai.",
+   "job": "developers, AI engineers, automation builders, DevOps, AI agent users",
+   "kahan": "Software development firms, remote work teams, individual coding projects, aur mobile AI research labs mein.",
+   "kya": "dsh-Go ek open-source community client hai jo DeepSeek Harness, Claude Code, Codex aur dusre AI coding agents ko aapke mobile phone (Android, iOS, HarmonyOS) aur desktop (Windows, macOS, Linux) par chalane ki suvidha deta hai. Isse aap AI agents ko phone par locally chala sakte hain ya apne computer ko remote network ke zariye control kar sakte hain.",
+   "lang": [
+    [
+     "Dart",
+     63.9
+    ],
+    [
+     "JavaScript",
+     15.7
+    ],
+    [
+     "Kotlin",
+     10.3
+    ],
+    [
+     "Python",
+     3.4
+    ],
+    [
+     "Other",
+     6.7
+    ]
+   ],
+   "need": "Jo log travel karte time ya PC se dur reh kar apne computer ke coding tools ko phone se handle karna chahte hain, unhe iski zarurat padti hai. Example ke taur par, aap raste mein apne Android phone par app open karke PC par chal rahe AI agent ko code fix karne ka order de sakte hain.",
+   "plat": [
+    "Android",
+    "iOS",
+    "HarmonyOS",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki yeh tool unsigned binaries (iOS/HarmonyOS ke liye) aur unnotarized desktop apps ka use karta hai, plus remote PC access deta hai (sawaal 2 aur sawaal 4). Humesha official GitHub Releases se download karein aur LAN pairing ke time security ka dhyan rakhein.",
+   "t": "agent",
+   "type": "Mobile aur desktop client AI coding agents ke liye",
+   "win": [
+    "Windows x64 ke liye binary ZIP file ki zarurat hoti hai",
+    "GitHub Releases se `dsh-go-windows-x64-*.zip` download karein aur unzip karke run karein (isne Node 22 aur VC++ runtime include kiya hai)",
+    "Phone se connect karne ke liye app mein dikhaya gaya QR code scan karke LAN par pair karein"
+   ]
+  },
+  "archived": "2026-12-27"
+ },
+ "ccch1mneyyy/dsh-TUI": {
+  "EN": {
+   "and": [
+    "Not available as a native app for Android phones and tablets. It can be run inside terminal apps like Termux with Node.js installed."
+   ],
+   "bani": "Running AI agent workflows in a plain command line can make it hard to view ongoing code edits and agent activities. Developers struggled to manage multi-agent tasks and view diffs clearly. The creators built this tool with a pixel whale header and side panels to organize AI agent outputs inside the terminal.",
+   "job": "developers, AI engineers, DevOps, QA testers, automation builders",
+   "kahan": "Software engineering teams, terminal automation pipelines, AI agent development labs",
+   "kya": "This is a terminal user interface (TUI) tool designed for DeepSeek Harness (DSH). It provides mouse support, side-by-side code diff cards, split workspaces, live AI reasoning output, and a collapsible side panel (Ctrl+B) right in your command window.",
+   "need": "If you interact with AI coding agents via the terminal and want a visual layout, you can try this tool. A practical first test is opening a split diff view to review code modifications generated by the agent side-by-side.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Terminal"
+   ],
+   "rn": "Medium risk because the default Windows profile runs with full system access (`danger-full-access`) and auto-approval. Review and restrict agent permissions before opening untrusted projects or sensitive keys.",
+   "type": "Terminal User Interface (TUI) plugin for DeepSeek Harness AI environment",
+   "win": [
+    "Ensure Node.js (v24.22.3+ or v26.13.1+) is installed.",
+    "Run this command in terminal: `npm install -g @deepseek-ai/dsh @deepseek-harness-tui/dsh-tui`",
+    "Launch the application using: `dsh-tui`",
+    "Alternatively, download and run `dsh-tui-setup-win-x64.exe` from the official Releases page."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phones aur tablets par official app format mein available nahi hai. Terminal environment jaise Termux mein Node.js install karke chala sakte hain."
+   ],
+   "bani": "DeepSeek Harness jaise AI agent environments ko terminal mein chalate time raw text aur plain commands ko track karna mushkil hota tha. Developers ko multi-agent tasks, live performance metrics aur code differences ko ek jagah dekhne mein dikkat hoti thi. Is problem ko solve karne ke liye yeh cute pixel whale header aur multi-panel layout wala dsh-TUI tool banaya gaya hai.",
+   "job": "developers, AI engineers, DevOps, QA testers, automation builders",
+   "kahan": "Software development, AI automation projects, DevOps script monitoring, terminal workspace environments",
+   "kya": "Yeh ek terminal user interface (TUI) tool hai jo DeepSeek Harness (DSH) ke sath kaam karta hai. Isme aapko terminal ke andar mouse interaction, side-by-side code changes (diffs), split workspaces, streaming thinking process, aur customizable side panels (Ctrl+B) milte hain.",
+   "lang": [
+    [
+     "TypeScript",
+     86.8
+    ],
+    [
+     "JavaScript",
+     12.7
+    ],
+    [
+     "Other",
+     0.5
+    ]
+   ],
+   "need": "Agar aap terminal mein AI coding agents ke sath kaam karte hain aur aapko clean interface chahiye, to yeh tool try kar sakte hain. Iska ek simple use case yeh hai ki aap code edit hone par side-by-side diff card dekh sakte hain aur live execution speed (TPS gauge) monitor kar sakte hain.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Terminal"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki default Windows profile `danger-full-access` aur `never` approval ke sath chalta hai, jisse agent bina pooche system commands chala sakta hai. Sensitive keys ya untrusted repos par run karne se pehle permissions boundary config set kar lein.",
+   "t": "agent",
+   "type": "Terminal User Interface (TUI) plugin for DeepSeek Harness AI environment",
+   "win": [
+    "Node.js (v24.22.3+ ya v26.13.1+) install karein.",
+    "Terminal mein yeh command chalayein: `npm install -g @deepseek-ai/dsh @deepseek-harness-tui/dsh-tui`",
+    "Interface start karne ke liye chalayein: `dsh-tui`",
+    "Official Releases page se standalone installer file `dsh-tui-setup-win-x64.exe` bhi download karke chala sakte hain."
+   ]
+  },
+  "archived": "2026-12-27"
  },
  "cloudflare/security-audit-skill": {
   "EN": {
@@ -3717,69 +4064,6 @@
     "`uv pip install -e '.[render]'`",
     "`harness2-demo --output runs/demo --k 2`",
     "`cp .env.example .env`"
-   ]
-  },
-  "archived": "2026-12-25"
- },
- "google/GNM": {
-  "EN": {
-   "and": [
-    "Android environment support is not detailed in the official repository. Please see the official README."
-   ],
-   "bani": "Accurately representing 3D human heads and expressions in computer graphics and AI requires complex modeling. Google created GNM as an open-source ecosystem under the Apache 2.0 license to provide high-fidelity 3D human head models and vision perception tools for researchers and creators.",
-   "job": "AI engineers, researchers, content creators, 3D vision developers",
-   "kahan": "VFX animation studios, gaming studios, AI research labs, augmented reality (AR) applications",
-   "kya": "GNM (Generative aNthropometric Model) is an open-source 3D human head model and computer vision framework by Google. It provides detailed statistical 3D geometry of human heads, offering fine-grained control over identity, facial expressions, and head pose. The model includes internal features such as eyeballs, teeth, and tongue, supporting backends like NumPy, JAX, PyTorch, and TensorFlow for 3D face fitting and monocular mesh prediction.",
-   "need": "3D animators, AI researchers, and computer vision developers who need to reconstruct 3D head meshes from single images should try this repository. Everyday example: turning a standard portrait photo into an editable 3D head mesh with custom expression controls.",
-   "plat": [
-    "Linux",
-    "macOS",
-    "Windows",
-    "Python"
-   ],
-   "rn": "Low risk because it is an open-source library from Google under the Apache 2.0 permissive license. Note that it requires Python 3.12+ and system dependencies like LLVM for Mitsuba 3D rendering and ffmpeg for video I/O.",
-   "type": "3D parametric human head model and computer vision prediction toolkit",
-   "win": [
-    "Create a Python 3.12+ virtual environment: `mamba create -n gnm python=3.12`",
-    "Activate the environment: `mamba activate gnm`",
-    "Install the Windows LLVM prerequisite: `mamba install -n gnm -c conda-forge libllvm-c19`",
-    "Or run the Windows LLVM installer: `winget install -e --id LLVM.LLVM`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Android mobile environment support official README mein detailed nahi hai. Official README dekhein."
-   ],
-   "bani": "Computer vision aur graphics mein realistic human head representation complex hoti hai, kyunki identity, expression, aur internal anatomical features ko accurately align karna mushkil hota hai. Google ne GNM ecosystem ko open-source Apache 2.0 license par build kiya hai taaki researchers aur developers high-quality 3D face models ko apne AI applications mein integrate kar sakein.",
-   "job": "AI engineers, researchers, content creators, 3D vision developers",
-   "kahan": "VFX animation studios, game development, AI research labs, augmented reality (AR) apps",
-   "kya": "GNM (Generative aNthropometric Model) Google ka open-source 3D human head model aur perception framework hai. Yeh tool human head aur face ki high-fidelity statistical 3D geometry represent karta hai, jisme identity, facial expressions, aur head pose ko alag-alag control kiya ja sakta hai. Isme internal anatomy jaise eyeballs, teeth, aur tongue bhi built-in hai. Developers NumPy, JAX, PyTorch, aur TensorFlow backends ke sath single image se 3D head prediction aur fitting perform kar sakte hain.",
-   "lang": [
-    [
-     "Python",
-     96.1
-    ],
-    [
-     "Jupyter Notebook",
-     3.9
-    ]
-   ],
-   "need": "AI engineers, 3D animators, aur vision researchers ke liye yeh tool helpful hai jo 2D images se realistic 3D face mesh reconstruct karna chahte hain. Everyday example: kisi single photo se precise 3D head avatar generate karna aur uske expression modify karna.",
-   "plat": [
-    "Linux",
-    "macOS",
-    "Windows",
-    "Python"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki yeh Google ka official permissive Apache 2.0 open-source code release hai. System requirement ke tor par Python 3.12+ ki zaroorat hai. Mitsuba renderer aur video generation features ke liye LLVM aur ffmpeg system environment mein properly set hona chahiye.",
-   "t": "media",
-   "type": "3D parametric human head model aur computer vision prediction toolkit",
-   "win": [
-    "Python 3.12+ virtual environment banayein: `mamba create -n gnm python=3.12`",
-    "Environment activate karein: `mamba activate gnm`",
-    "Windows LLVM prerequisite install karein: `mamba install -n gnm -c conda-forge libllvm-c19`",
-    "Ya Windows LLVM installer execute karein: `winget install -e --id LLVM.LLVM`"
    ]
   },
   "archived": "2026-12-25"
@@ -4891,6 +5175,79 @@
   },
   "archived": "2026-12-07"
  },
+ "mlflow/mlflow": {
+  "EN": {
+   "and": [
+    "MLflow is typically hosted on a server or cloud computer rather than directly on a mobile device.",
+    "Access your hosted MLflow dashboard from your Android phone's web browser to review logs and traces."
+   ],
+   "bani": "Building AI applications requires keeping track of prompts, evaluating responses, and managing API costs across different models. MLflow was created as a unified platform so engineering teams can handle tracing, model evaluation, and monitoring in one place.",
+   "job": "AI engineers, developers, DevOps, data analysts, AI learners",
+   "kahan": "Software development firms, enterprise IT teams, AI startups, and cloud infrastructure operations handling live AI deployments.",
+   "kya": "MLflow is an open-source platform designed to debug, evaluate, monitor, and optimize AI models, LLMs (Large Language Models), and AI agents. It provides built-in tools for prompt management, prompt optimization, execution tracing, and an AI Gateway for controlling costs and managing access.",
+   "need": "Anyone developing LLM applications or deploying machine learning models to production can use MLflow. For example, if you are building a customer support bot and want to test which prompt version produces better answers while keeping token costs low, MLflow lets you run evaluations and track costs automatically.",
+   "plat": [
+    "Python",
+    "Docker",
+    "Kubernetes",
+    "Web app",
+    "Cloud"
+   ],
+   "rn": "Low risk. This is a popular open-source platform that can be self-hosted on your own infrastructure using Docker or Kubernetes. Ensure you configure proper authentication when exposing the dashboard over a network.",
+   "type": "Open-source AI engineering and LLMOps platform",
+   "win": [
+    "Ensure Python 3.8+ is installed on your Windows laptop.",
+    "Open Command Prompt or PowerShell and run: `pip install mlflow`",
+    "Launch the user interface by running: `mlflow ui` in your terminal and open the local web link."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phone par MLflow server directly chalane ke bajaye cloud ya PC par host kiya jata hai.",
+    "Phone ke web browser (Chrome/Firefox) se apne hosted MLflow dashboard URL ko open karke monitor karein."
+   ],
+   "bani": "AI tools aur LLM apps banate time prompts ko track karna, outputs ko check karna aur server costs control karna mushkil hota hai. MLflow is problem ko solve karne ke liye banaya gaya hai taaki teams ek hi place par tracing, prompt management, evaluation aur monitoring kar sakein.",
+   "job": "AI engineers, developers, DevOps, data analysts, AI learners",
+   "kahan": "Software companies, AI research labs, enterprise IT departments, aur cloud infrastructure teams mein jahan production-grade AI systems run hote hain.",
+   "kya": "MLflow ek open-source platform hai jo AI models, LLMs (Large Language Models), aur AI agents ko build, test aur monitor karne mein help karta hai. Isme aap apne AI workflow ki performance trace kar sakte hain, prompts optimize kar sakte hain, aur AI Gateway ke through cost aur access controls manage kar sakte hain.",
+   "lang": [
+    [
+     "Python",
+     57.7
+    ],
+    [
+     "TypeScript",
+     35.8
+    ],
+    [
+     "JavaScript",
+     5.3
+    ],
+    [
+     "Other",
+     1.2
+    ]
+   ],
+   "need": "Agar aap LLM applications ya machine learning models production mein chala rahe hain, to MLflow aapke kaam aayega. Example ke liye, agar aap ek chatbot app ke alag-alag prompts aur unki API costs compare karna chahte hain, to MLflow tracing aur prompt management se direct detailed reports deta hai.",
+   "plat": [
+    "Python",
+    "Docker",
+    "Kubernetes",
+    "Web app",
+    "Cloud"
+   ],
+   "r": "low",
+   "rn": "Low risk. Ye ek fully open-source tool hai jise aap apne Docker ya Kubernetes server par self-host kar sakte hain. System resources aur API keys handle karte time basic security access control set karke rakhein.",
+   "t": "infra",
+   "type": "Open-source AI engineering and LLMOps platform",
+   "win": [
+    "Python environment (Python 3.8+) apne Windows laptop par ready karein.",
+    "Command Prompt ya PowerShell khol kar pip install command chalayein: `pip install mlflow`",
+    "Server run karne ke liye terminal mein type karein: `mlflow ui` aur browser mein demo dekhein."
+   ]
+  },
+  "archived": "2026-12-27"
+ },
  "mvanhorn/last30days-skill": {
   "EN": {
    "and": [
@@ -5565,71 +5922,6 @@
   },
   "archived": "2026-12-25"
  },
- "pookjw/HermesEnabler": {
-  "EN": {
-   "and": [
-    "It does not run on Android, because an iPhone and Apple Watch are needed."
-   ],
-   "bani": "Apple does not give this feature to normal users. The developer built an app that helps turn it on with Developer Mode.",
-   "job": "iOS developers, Apple Watch testers, tinkerers",
-   "kahan": "Developer testing, hobby experiments.",
-   "kya": "An app installed from an iPhone that switches on a hidden feature (Hermes) on a supported Apple Watch beta.",
-   "need": "Only for curious developers testing beta watchOS. Example: a developer wants to try a new Watch feature on their own Watch.",
-   "plat": [
-    "iPhone",
-    "Apple Watch",
-    "Mac",
-    "Windows"
-   ],
-   "rn": "Medium risk because the app is installed from outside the App Store (question 4) and needs Developer Mode on the Watch. Works only on watchOS 27.0 to 27.3 beta 1.",
-   "type": "Apple Watch hidden-feature app (sideloaded)",
-   "win": [
-    "According to the README, Windows uses the community tool WatchBridge (github.com/AdminZachary/iloader-for-windows). Please see the official README."
-   ]
-  },
-  "R": {
-   "and": [
-    "Android par ye nahi chalta, kyunki iPhone aur Apple Watch chahiye."
-   ],
-   "bani": "Apple ne ye feature normal users ko nahi diya. Developer ne ek app banayi jo Watch par developer mode ke saath ise on karne mein madad karti hai.",
-   "job": "iOS developers, Apple Watch testers, tinkerers.",
-   "kahan": "Developer testing, hobby experiments.",
-   "kya": "Ek app jo supported Apple Watch beta par ek chhupa hua feature (Hermes) chalu karne ke liye iPhone se install hota hai.",
-   "lang": [
-    [
-     "Swift",
-     74.3
-    ],
-    [
-     "C",
-     11.4
-    ],
-    [
-     "Python",
-     5.7
-    ],
-    [
-     "Other",
-     8.6
-    ]
-   ],
-   "need": "Sirf curious developers ke liye, jo beta watchOS par test karte hain. Example: koi developer naye Watch feature ko apni Watch par try karna chahta hai.",
-   "plat": [
-    "iPhone",
-    "Apple Watch",
-    "Mac",
-    "Windows"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki app App Store ke bahar se sideload hoti hai (sawaal 4) aur Watch par Developer Mode chahiye. Sirf watchOS 27.0 se 27.3 beta 1 par chalti hai.",
-   "t": "device",
-   "type": "Apple Watch hidden-feature app (sideloaded)",
-   "win": [
-    "README ke hisaab se Windows par community tool WatchBridge use hota hai (github.com/AdminZachary/iloader-for-windows). Official README dekhein."
-   ]
-  },
-  "archived": "2026-11-26"
- },
  "prettier/prettier": {
   "EN": {
    "and": [
@@ -5700,6 +5992,83 @@
    ]
   },
   "archived": "2026-12-10"
+ },
+ "pydantic/monty": {
+  "EN": {
+   "and": [
+    "Install the Termux terminal application on your Android device.",
+    "After setting up Node.js or Python inside Termux, install the package: `npm install @pydantic/monty`",
+    "Alternatively, add it to your Python environment with: `uv add pydantic-monty`"
+   ],
+   "bani": "Executing AI-generated code directly on host servers poses severe security risks, while traditional Docker containers introduce latency and infrastructure overhead. Pydantic developed Monty to provide a lightweight Python runtime in Rust that runs untrusted scripts quickly without exposing the host operating system.",
+   "job": "developers, AI engineers, Python developers, automation builders, DevOps",
+   "kahan": "AI startup companies, cloud software security platforms, code generation tools, web development studios",
+   "kya": "Monty is a secure Python code execution sandbox (isolated environment) written in Rust. It is designed to safely run untrusted code generated by AI models. By default, the sandbox isolates filesystem, environment variables, and network access, allowing host interaction only through explicitly provided function mounts. It starts in under 1 millisecond from a warm pool.",
+   "need": "Useful for developers building AI agents, code interpreters, or automation workflows that process LLM-generated code. For example, when an AI model outputs Python code to analyze numbers, Monty runs that snippet in memory safely without allowing file deletion or network requests.",
+   "plat": [
+    "Python",
+    "Node.js",
+    "Rust",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "Low risk because the tool is designed to enhance security by sandboxing untrusted execution and installs via standard package managers (PyPI, NPM, Crates.io).",
+   "type": "AI code execution sandbox library",
+   "win": [
+    "To install in a Python project, run the command: `uv add pydantic-monty`",
+    "To install in a JavaScript or TypeScript app, run: `npm install @pydantic/monty`",
+    "To add to a Rust project, run the command: `cargo add monty`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android device par Termux application app install karein.",
+    "Termux terminal mein Node.js ya Python setup ke baad package install karein: `npm install @pydantic/monty`",
+    "Ya Python environment mein package add karein: `uv add pydantic-monty`"
+   ],
+   "bani": "AI systems mein code generate karke execute karte time heavy Docker containers setup karne mein overhead, hosting cost aur startup latency hoti hai. Pydantic team ne Monty ko built-in Rust memory safety aur speed ke sath banaya hai taaki Python 3.15 code ko zero latency aur bina system crash/file loss risk ke instant run kiya ja sake.",
+   "job": "developers, AI engineers, Python developers, automation builders, DevOps",
+   "kahan": "AI startup companies, cloud software security platforms, code generation tools, web development studios",
+   "kya": "Monty ek secure Python code execution sandbox (safe isolated space) hai jise Rust mein banaya gaya hai. Ye AI models dwara generated Python code ko safely run karne ke liye design kiya gaya hai. Sandboxed code ke paas host machine ka filesystem, environment variables ya network access nahi hota jab tak aap explicit functions ya mounts pass na karein. Iska startup time 1ms se kam hai, jo traditional container solutions se kafi fast hai.",
+   "lang": [
+    [
+     "Rust",
+     69.8
+    ],
+    [
+     "Python",
+     25.8
+    ],
+    [
+     "TypeScript",
+     4.2
+    ],
+    [
+     "Other",
+     0.2
+    ]
+   ],
+   "need": "Agar aap AI agents, code generation assistants ya live code evaluation platforms bana rahe hain, to Monty aapke kaam aayega. Real example: jab aapka AI chatbot code generate karke math ya data process karta hai, to aap Python script ko Monty sandbox mein run karke output result zero risk ke sath fetch kar sakte hain.",
+   "plat": [
+    "Python",
+    "Node.js",
+    "Rust",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye project system protection ke liye isolation sandbox serve karta hai aur official package registries (PyPI, NPM, Crates.io) ke through distribution karta hai.",
+   "t": "infra",
+   "type": "AI code execution sandbox library",
+   "win": [
+    "Python project mein install karne ke liye command chalayein: `uv add pydantic-monty`",
+    "JavaScript ya TypeScript app ke liye command chalayein: `npm install @pydantic/monty`",
+    "Rust project mein add karne ke liye command run karein: `cargo add monty`"
+   ]
+  },
+  "archived": "2026-12-27"
  },
  "rancher/rancher": {
   "EN": {
@@ -6050,6 +6419,67 @@
   },
   "archived": "2026-12-23"
  },
+ "shanraisshan/claude-code-best-practice": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "Problem: Developers often lack clear guidance for building structured agents on Claude Code. Solution: This repo offers detailed best‑practice documents for subagents, commands, and skills.",
+   "job": "AI engineers, Claude Code users, developers, automation builders",
+   "kahan": "AI product development, automation startups, research labs, enterprise AI teams",
+   "kya": "This repository provides best‑practice guidelines for subagents, commands, and skills on Claude Code, helping you design better AI agents.",
+   "need": "If you are an AI engineer or Claude Code user, try creating a simple subagent and testing its behavior. This will help you in a real‑world automation scenario.",
+   "plat": [
+    "Claude Code",
+    "Web app"
+   ],
+   "rn": "Low risk because it only provides documentation and has no executable code or installer.",
+   "type": "Claude Code best practice guide",
+   "win": [
+    "Please see the official README"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Problem: Developers ko Claude Code par structured agents banane mein guidance ki kami hoti hai. Solution: Yeh repo subagents, commands, aur skills ke liye detailed best practice documents provide karta hai.",
+   "job": "AI engineers, Claude Code users, developers, automation builders",
+   "kahan": "AI product development, automation startups, research labs, enterprise AI teams",
+   "kya": "Yeh repo Claude Code ke liye subagents, commands, aur skills ke best practice guidelines deta hai, taaki aap apne AI agents ko behtar tarike se design kar saken.",
+   "lang": [
+    [
+     "HTML",
+     90.6
+    ],
+    [
+     "Python",
+     4.4
+    ],
+    [
+     "Smarty",
+     3.1
+    ],
+    [
+     "Other",
+     1.9
+    ]
+   ],
+   "need": "Agar aap AI engineer ya Claude Code user hain, to aapko ek simple example ke roop mein ek subagent create karna chahiye aur uske behavior ko test karna chahiye. Yeh aapko real world automation scenario mein help karega.",
+   "plat": [
+    "Claude Code",
+    "Web app"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki yeh sirf documentation provide karta hai aur koi executable code ya installer nahi hai.",
+   "t": "agent",
+   "type": "Claude Code best practice guide",
+   "win": [
+    "Official README dekhein"
+   ]
+  },
+  "archived": "2026-12-27"
+ },
  "shiyu-coder/Kronos": {
   "EN": {
    "and": [
@@ -6179,71 +6609,6 @@
    ]
   },
   "archived": "2026-12-07"
- },
- "thesysdev/openui": {
-  "EN": {
-   "and": [
-    "Please see the official README"
-   ],
-   "bani": "Chatbots often reply with plain text only. OpenUI Lang is a compact language built for streaming, with ready-made parts for React, Vue, Svelte and Angular.",
-   "job": "web developers, AI engineers, developers, founders",
-   "kahan": "Software products, dashboards, customer support apps",
-   "kya": "OpenUI is a small language that lets an AI model show screen parts such as charts, forms and tables.",
-   "need": "If you build an AI chat app that needs charts or forms next to the text, this helps. Example: a sales assistant that answers a question with a table and a graph.",
-   "plat": [
-    "Web app",
-    "Windows",
-    "macOS",
-    "Linux"
-   ],
-   "rn": "Low risk because it is an MIT-licensed framework and the command comes from npm (questions 1-5 all no). The README also says OpenUI has no official crypto coin.",
-   "type": "Generative UI framework",
-   "win": [
-    "`npx @openuidev/cli@latest create --name genui-chat-app`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein"
-   ],
-   "bani": "Chatbot aksar sirf text deta hai. OpenUI Lang aisi compact language hai jo streaming ke saath chalti hai, aur React, Vue, Svelte, Angular ke liye ready runtimes ke saath aati hai.",
-   "job": "web developers, AI engineers, developers, founders",
-   "kahan": "SaaS products, dashboards, customer support apps",
-   "kya": "OpenUI AI ke liye ek chhoti language hai, jisse model screen ke parts (charts, forms, tables) banakar dikha sakta hai.",
-   "lang": [
-    [
-     "TypeScript",
-     85.6
-    ],
-    [
-     "CSS",
-     8.1
-    ],
-    [
-     "MDX",
-     3.3
-    ],
-    [
-     "Other",
-     3.0
-    ]
-   ],
-   "need": "Agar aap AI chat app banate hain jisme text ke saath charts ya forms chahiye, to ye kaam aayega. Example: ek sales assistant jo sawal ke jawab mein seedha table aur graph dikhaye.",
-   "plat": [
-    "Web app",
-    "Windows",
-    "macOS",
-    "Linux"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki ye MIT licence ka framework hai aur command npm se chalti hai (sawaal 1-5 sab no). README ye bhi kehta hai ki OpenUI ka koi official crypto coin nahi hai.",
-   "t": "agent",
-   "type": "Generative UI framework",
-   "win": [
-    "`npx @openuidev/cli@latest create --name genui-chat-app`"
-   ]
-  },
-  "archived": "2026-12-15"
  },
  "tradermonty/claude-trading-skills": {
   "EN": {
