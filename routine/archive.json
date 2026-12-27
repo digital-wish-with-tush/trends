@@ -1461,6 +1461,69 @@
   },
   "archived": "2026-12-26"
  },
+ "NVIDIA/garak": {
+  "EN": {
+   "and": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ],
+   "bani": "Problem: LLM apps can produce harmful or incorrect output, which is a security and trust risk. Garak provides over 190 probes that use static, dynamic, and adaptive methods to provoke these failures so you can catch them early.",
+   "job": "security researchers, AI engineers, developers, data analysts, founders",
+   "kahan": "AI security startups, fintech companies, healthcare AI platforms, SaaS providers, government AI labs",
+   "kya": "garak is an LLM vulnerability scanner that tests your LLM‑backed applications and shows how they can fail with hallucinations, data leakage, prompt injection, misinformation, toxicity, jailbreaks, and other weaknesses.",
+   "need": "It is for developers and security researchers who want to check the safety of their LLM models. To start, load a model from Hugging Face and run `garak --target_type huggingface --target_name \"RWKV/rwkv-4-169m-pile\"` to see which probes fail.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "rn": "Medium risk because some generators require an API key (question 2) and the pip install fetches packages from the internet (question 3).",
+   "type": "LLM vulnerability scanner (security testing tool for generative AI)",
+   "win": [
+    "`python -m pip install -U garak`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ],
+   "bani": "Problem: LLM apps galat ya harmful output de sakte hain, jo security aur trust ke liye khatra hai. Garak ne 190+ probes banaye hain jo static, dynamic, aur adaptive tarike se in weaknesses ko provoke karte hain, taaki aap unhe pehle hi pakad saken.",
+   "job": "security researchers, AI engineers, developers, data analysts, founders",
+   "kahan": "AI security startups, fintech companies, healthcare AI platforms, SaaS providers, government AI labs",
+   "kya": "garak ek LLM vulnerability scanner hai jo aapke LLM‑backed applications ko test karta hai aur dekhata hai ki wo hallucination, data leakage, prompt injection, misinformation, toxicity, jailbreak jaise problems se kitna vulnerable hai.",
+   "lang": [
+    [
+     "Python",
+     55.8
+    ],
+    [
+     "HTML",
+     33.5
+    ],
+    [
+     "TypeScript",
+     10.5
+    ],
+    [
+     "Other",
+     0.2
+    ]
+   ],
+   "need": "Yeh tool un developers aur security researchers ke liye hai jo apne LLM models ki safety check karna chahte hain. Ek simple shuruat ke liye, Hugging Face se koi model load karke `garak --target_type huggingface --target_name \"RWKV/rwkv-4-169m-pile\"` chalayein aur dekhein kaunse probes fail hote hain.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki kuch generators ko use karne ke liye API key ki zaroorat hoti hai (question 2) aur install pip se hota hai jo internet se package fetch karta hai (question 3).",
+   "t": "sec",
+   "type": "LLM vulnerability scanner (security testing tool for generative AI)",
+   "win": [
+    "`python -m pip install -U garak`"
+   ]
+  },
+  "archived": "2026-12-28"
+ },
  "NVIDIA/physicsnemo": {
   "EN": {
    "and": [
@@ -2327,6 +2390,75 @@
   },
   "archived": "2026-12-22"
  },
+ "alibaba/open-code-review": {
+  "EN": {
+   "and": [
+    "`npm install -g @alibaba-group/open-code-review`"
+   ],
+   "bani": "Developers must review a lot of code and it is slow. Alibaba built a command-line tool (a text-based program) that works with AI agents such as Claude Code to check code.",
+   "job": "Developers, software teams, AI coding agent users",
+   "kahan": "Software companies, startups, online shops, freelance developers.",
+   "kya": "An AI tool that checks code and finds bugs and mistakes.",
+   "need": "To catch bugs before they reach production (the live app). Example: you changed the payment code of a shop website; this tool can warn you about a mistake.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Claude Code"
+   ],
+   "rn": "Low risk because it installs only from the official npm package (a public software store). The tool may send your code to an AI, so be careful with private code.",
+   "type": "Code review tool",
+   "win": [
+    "`npm install -g @alibaba-group/open-code-review`"
+   ]
+  },
+  "R": {
+   "and": [
+    "`npm install -g @alibaba-group/open-code-review`"
+   ],
+   "bani": "Developers ko roz bahut code review karna padta hai, jo slow hota hai. Alibaba ne ek command-line tool banaya jo AI agents (jaise Claude Code) ke saath mil kar code check karta hai.",
+   "job": "Developers, software teams, AI coding agent users",
+   "kahan": "Software companies, startups, e-commerce teams, freelance developers.",
+   "kya": "AI se code ka check (review) karne wala tool jo bugs aur galtiyan dhundhta hai.",
+   "lang": [
+    [
+     "Go",
+     69.5
+    ],
+    [
+     "TypeScript",
+     15.6
+    ],
+    [
+     "Kotlin",
+     6.8
+    ],
+    [
+     "JavaScript",
+     4.1
+    ],
+    [
+     "Other",
+     4.0
+    ]
+   ],
+   "need": "Bug production (live app) tak pohonchne se pehle pakadne ke liye. Example: aapne shop ki website mein payment ka code badla; ye tool bata sakta hai ki kahin galti to nahi.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Claude Code"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki install sirf official npm package se hota hai. Tool aapka code AI ko bhej sakta hai, isliye private code par check karke chalayein.",
+   "t": "agent",
+   "type": "Code review tool",
+   "win": [
+    "`npm install -g @alibaba-group/open-code-review`"
+   ]
+  },
+  "archived": "2026-12-28"
+ },
  "andrewyng/openworker": {
   "EN": {
    "and": [
@@ -2395,6 +2527,65 @@
    ]
   },
   "archived": "2026-12-14"
+ },
+ "anthropics/claude-code-action": {
+  "EN": {
+   "and": [
+    "Android platform is not supported (this runs on GitHub runner infrastructure)."
+   ],
+   "bani": "Manually reviewing every pull request and handling routine repository management takes significant developer time. This tool was built to run AI code reviews and automated implementations inside your own GitHub Actions runners, supporting direct Anthropic API keys as well as AWS Bedrock, Google Vertex AI, and Microsoft Foundry.",
+   "job": "developers, DevOps, AI engineers, QA testers, automation builders, Claude Code users",
+   "kahan": "Software development teams, open source projects, enterprise technology companies, DevOps pipelines",
+   "kya": "This is a GitHub Action that integrates Claude Code directly into your GitHub workflows. It automatically detects execution context when triggered by PR updates, issue assignments, or `@claude` mentions in comments. It can review pull request changes, write simple code fixes, answer architecture questions, and update live progress indicators inside GitHub comments.",
+   "need": "You should try this if you want to automate pull request code reviews, summarize issue reports, or run scheduled repository health checks. Everyday example: When a developer opens a pull request, Claude can review the code changes against your team guidelines and post automated feedback.",
+   "plat": [
+    "GitHub Actions",
+    "GitHub"
+   ],
+   "rn": "Medium risk because it requires access to repository files, GitHub APIs, and API key secrets (question 2). Always set granular permissions for GitHub Actions workflows.",
+   "type": "GitHub Action that connects Claude Code to PR reviews, issue management, and automated coding tasks",
+   "win": [
+    "Please see the official README: set up a workflow YAML file in your repository under `.github/workflows/`.",
+    "Add your required API credentials like `ANTHROPIC_API_KEY` in the repository secrets."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android platform support nahi hai (yeh action GitHub runner infrastructure par chalta hai)."
+   ],
+   "bani": "Developers ko har PR par manual code review karne aur routine issues fix karne mein kafi time lagta hai. Is issue ko solve karne ke liye yeh tool banaya gaya hai, jisse GitHub workflows ke andar AI assistant automated tarike se code analyze kar sake aur PR updates direct push kar sake.",
+   "job": "developers, DevOps, AI engineers, QA testers, automation builders, Claude Code users",
+   "kahan": "Software development teams, open source projects, enterprise tech companies, DevOps pipelines",
+   "kya": "Yeh ek GitHub Action hai jo aapke GitHub repository mein Claude Code ko integrate karta hai. Jab koi PR (pull request) create karta hai, issue assign karta hai ya comment mein `@claude` mention karta hai, to yeh action automatically active ho jata hai. Yeh code review kar sakta hai, bug fix suggest kar sakta hai, simple features implement kar sakta hai aur progress tracking checkboxes ke sath comments update kar sakta hai.",
+   "lang": [
+    [
+     "TypeScript",
+     94.0
+    ],
+    [
+     "Python",
+     4.3
+    ],
+    [
+     "Other",
+     1.7
+    ]
+   ],
+   "need": "Aapko is tool ki zaroorat tab hai jab aap apni team ka code review process automate karna chahte hain ya repository maintenance checks ko automated pipelines mein chalana chahte hain. Everyday example: Jab koi contributor new PR open kare, to `@claude` mention karke basic guidelines aur code safety automatic test karwayi ja sakti hai.",
+   "plat": [
+    "GitHub Actions",
+    "GitHub"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki yeh action aapke GitHub repository files, API tools aur API key secrets ka access mangta hai (sawaal 2). Repository permissions ko carefully configure karein.",
+   "t": "agent",
+   "type": "GitHub Action jo Claude Code ko automated code review, issue handling aur PR updates ke liye use karta hai",
+   "win": [
+    "Official README dekhein: `.github/workflows/` folder mein GitHub Actions YAML workflow file configure karein.",
+    "Repository secrets mein `ANTHROPIC_API_KEY` ya AWS/Google/Microsoft cloud credentials add karein."
+   ]
+  },
+  "archived": "2026-12-28"
  },
  "anthropics/formal-math": {
   "EN": {
@@ -3808,6 +3999,79 @@
   },
   "archived": "2026-12-13"
  },
+ "future-agi/future-agi": {
+  "EN": {
+   "and": [
+    "There is no standalone setup command for Android phones or tablets; this backend tool runs on a server or container."
+   ],
+   "bani": "When developers build AI agents, tracking where an agent gets stuck, how many tokens were spent, or why tool calls failed is difficult. Debugging complex multi-step workflows can be chaotic. Future AGI created a complete open-source and self-hostable infrastructure that visualizes every prompt, latency, cost, and tool step in a trace graph while providing dataset tools to evaluate and improve agent performance over time.",
+   "job": "developers, AI engineers, DevOps, QA testers, automation builders",
+   "kahan": "Used in AI software development companies, enterprise tech teams, automated customer support systems, fintech platforms, and healthcare LLM workflows.",
+   "kya": "Future AGI is an end-to-end platform designed to evaluate (test performance), observe (track live activity), and improve LLM and AI agent applications. It includes OpenTelemetry-based tracing, simulations, custom datasets, an AI gateway, and guardrails (safety filters).",
+   "need": "If you build AI agents in Python or TypeScript and want real-time activity tracking (observability) and quality checks in production, you should try this. For example, if a customer support bot gives an incorrect answer, you can open the trace graph to inspect the exact prompt, token usage, or tool step where the issue occurred.",
+   "plat": [
+    "Docker",
+    "Linux",
+    "macOS",
+    "Windows",
+    "Self-hosted Web app"
+   ],
+   "rn": "Low risk because this is an Apache 2.0 open-source backend tool that runs via Docker or standard package managers (pip, npm). It does not require downloading suspicious scripts from the internet. However, if you use the cloud version or send sensitive trace data, ensure your environment variables and API keys are stored securely.",
+   "type": "AI Agent Observability and Evaluation Infrastructure",
+   "win": [
+    "To start the Docker container, run this command in your terminal: `docker run -d -p 8000:8000 --name futureagi-standalone futureagi/standalone:latest`",
+    "To add tracing to your Node.js or TypeScript app, install the npm package: `npm install \"@traceai/fi-core@^1.4.0\" @traceai/openai openai`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android mobile ya tablet par setup ke liye koi standalone app nahi hai, ise server ya container par run kiya jata hai."
+   ],
+   "bani": "Jab developers AI agents banate hain, to unhe pata nahi chalta ki agent kidhar confuse hua, kitne tokens kharch hue, ya tool calls kyun fail ho gaye. Complex agentic workflows ko debugging aur monitor karna kaafi mushkil hota hai. Future AGI ne ek complete open-source aur self-hostable infrastructure banaya hai jo har prompt, step, cost, aur latency ka graph visualizes karta hai aur system ko auto-improve karne ke liye evaluation data deta hai.",
+   "job": "developers, AI engineers, DevOps, QA testers, automation builders",
+   "kahan": "AI software development companies, enterprise tech teams, customer support bot platforms, financial tech (FinTech) systems, aur healthcare LLM workflows mein use hota hai.",
+   "kya": "Future AGI ek end-to-end platform hai jo LLM aur AI agent applications ko evaluate (performance testing), observe (real-time tracking) aur improve karne mein madad karta hai. Isme OpenTelemetry-based tracing, simulations, datasets, gateway, aur guardrails (safety rules) shaamil hain.",
+   "lang": [
+    [
+     "Python",
+     48.4
+    ],
+    [
+     "JavaScript",
+     32.1
+    ],
+    [
+     "Go",
+     11.5
+    ],
+    [
+     "TypeScript",
+     6.8
+    ],
+    [
+     "Other",
+     1.2
+    ]
+   ],
+   "need": "Agar aap Python ya TypeScript mein AI agents bana rahe hain aur production mein unki performance tracking (observability) aur quality checks chahte hain, to isko zaroor try karein. Jaise ek support bot jab customer ke sawaal ka galat jawab de, to aap tracing graph kholkar check kar sakte hain ki kis prompt ya API tool step par galti hui thi.",
+   "plat": [
+    "Docker",
+    "Linux",
+    "macOS",
+    "Windows",
+    "Self-hosted Web app"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye Apache 2.0 open-source backend tool hai jo Docker ya standard package managers (pip, npm) ke zariye chalta hai. Kisi suspicious script download ki zarurat nahi hai. Par agar aap cloud hosted version use kar rahe hain ya sensitive API keys include kar rahe hain, to environment variables aur trace data access ko secure rakhein.",
+   "t": "infra",
+   "type": "AI Agent Observability aur Evaluation Infrastructure",
+   "win": [
+    "Docker container setup ke liye terminal par command chalayein: `docker run -d -p 8000:8000 --name futureagi-standalone futureagi/standalone:latest`",
+    "Node.js ya TypeScript app mein tracing add karne ke liye npm package install karein: `npm install \"@traceai/fi-core@^1.4.0\" @traceai/openai openai`"
+   ]
+  },
+  "archived": "2026-12-28"
+ },
  "ggml-org/llama.cpp": {
   "EN": {
    "and": [
@@ -4465,6 +4729,71 @@
    ]
   },
   "archived": "2026-12-18"
+ },
+ "immich-app/immich": {
+  "EN": {
+   "and": [
+    "Please see the official README: check docs.immich.app for Android app configuration."
+   ],
+   "bani": "Many people have thousands of personal photos and videos but worry about monthly cloud fees and privacy. Immich was built to solve this problem by giving users a complete media management app that runs on their own hardware with both web and mobile access.",
+   "job": "content creators, freelancers, developers, self-hosters",
+   "kahan": "Home servers, personal photo storage, small creative studios, private family media archives.",
+   "kya": "Immich is a high-performance self-hosted tool to store and organize photos and videos. It gives you a private way to back up and view your media files on your own server instead of paying for public cloud services.",
+   "need": "This is for anyone who wants full control over their personal photos and videos without relying on third-party cloud platforms. You can try it by setting up the server and connecting the mobile app to automatically back up your daily camera photos. An everyday example is backing up your holiday videos directly to your own computer storage.",
+   "plat": [
+    "Web app",
+    "Android",
+    "iOS",
+    "Self-hosted server"
+   ],
+   "rn": "Medium risk because it manages personal files and media storage on your host system. As recommended by the project, always use a proper 3-2-1 backup strategy to avoid losing important photos or videos.",
+   "type": "Self-hosted photo and video management system",
+   "win": [
+    "Please see the official README: check the installation documentation at immich.app for Windows or server setup steps."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Android phone par app sync aur connection set karne ke liye docs.immich.app guide check karein."
+   ],
+   "bani": "Aajkal logo ke paas hazaron photos aur videos hoti hain, lekin public cloud services par privacy concerns aur recurring subscription fees ki dikkat rehti hai. Is problem ko solve karne ke liye Immich banaya gaya hai. Yeh ek full-featured media management system provide karta hai jisse aap apne personal server par photo backups aur media organization complete privacy ke saath chala sakte hain.",
+   "job": "content creators, freelancers, developers, self-hosters",
+   "kahan": "Home labs, personal cloud servers, small media studios, photo backup environments.",
+   "kya": "Immich ek high performance self-hosted photo aur video management platform hai. Yeh aapko cloud storage providers par depend hue bina apne hi server par personal photos aur videos ko upload, organize aur view karne ki suvidha deta hai. Web aur mobile interfaces ke saath yeh aapke media collection ko private aur synchronized rakhta hai.",
+   "lang": [
+    [
+     "TypeScript",
+     56.1
+    ],
+    [
+     "Dart",
+     26.5
+    ],
+    [
+     "Svelte",
+     10.9
+    ],
+    [
+     "Other",
+     6.5
+    ]
+   ],
+   "need": "Yeh un sabhi logon ke liye hai jo apni digital memories ka complete ownership chahte hain aur third-party cloud tools se bachtey hain. Aap isko apne local server ya home lab par setup karke mobile app se daily photos auto-sync karne ke liye try kar sakte hain. Ek real everyday example hai: apni family vacation ki high-resolution photos ko seedhe apne home server par backup karna.",
+   "plat": [
+    "Web app",
+    "Android",
+    "iOS",
+    "Self-hosted server"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki yeh system par personal photos aur files storage ko manage karta hai aur network service ke roop mein chalta hai. Hamesha apna backup strategy (jaise 3-2-1 backup rule) follow karein taaki data loss na ho.",
+   "t": "media",
+   "type": "Self-hosted photo and video management system",
+   "win": [
+    "Official README dekhein: Windows par Docker ya server setup ke liye immich.app par documentation guide check karein."
+   ]
+  },
+  "archived": "2026-12-28"
  },
  "jamwithai/production-agentic-rag-course": {
   "EN": {
@@ -5175,79 +5504,6 @@
   },
   "archived": "2026-12-07"
  },
- "mlflow/mlflow": {
-  "EN": {
-   "and": [
-    "MLflow is typically hosted on a server or cloud computer rather than directly on a mobile device.",
-    "Access your hosted MLflow dashboard from your Android phone's web browser to review logs and traces."
-   ],
-   "bani": "Building AI applications requires keeping track of prompts, evaluating responses, and managing API costs across different models. MLflow was created as a unified platform so engineering teams can handle tracing, model evaluation, and monitoring in one place.",
-   "job": "AI engineers, developers, DevOps, data analysts, AI learners",
-   "kahan": "Software development firms, enterprise IT teams, AI startups, and cloud infrastructure operations handling live AI deployments.",
-   "kya": "MLflow is an open-source platform designed to debug, evaluate, monitor, and optimize AI models, LLMs (Large Language Models), and AI agents. It provides built-in tools for prompt management, prompt optimization, execution tracing, and an AI Gateway for controlling costs and managing access.",
-   "need": "Anyone developing LLM applications or deploying machine learning models to production can use MLflow. For example, if you are building a customer support bot and want to test which prompt version produces better answers while keeping token costs low, MLflow lets you run evaluations and track costs automatically.",
-   "plat": [
-    "Python",
-    "Docker",
-    "Kubernetes",
-    "Web app",
-    "Cloud"
-   ],
-   "rn": "Low risk. This is a popular open-source platform that can be self-hosted on your own infrastructure using Docker or Kubernetes. Ensure you configure proper authentication when exposing the dashboard over a network.",
-   "type": "Open-source AI engineering and LLMOps platform",
-   "win": [
-    "Ensure Python 3.8+ is installed on your Windows laptop.",
-    "Open Command Prompt or PowerShell and run: `pip install mlflow`",
-    "Launch the user interface by running: `mlflow ui` in your terminal and open the local web link."
-   ]
-  },
-  "R": {
-   "and": [
-    "Android phone par MLflow server directly chalane ke bajaye cloud ya PC par host kiya jata hai.",
-    "Phone ke web browser (Chrome/Firefox) se apne hosted MLflow dashboard URL ko open karke monitor karein."
-   ],
-   "bani": "AI tools aur LLM apps banate time prompts ko track karna, outputs ko check karna aur server costs control karna mushkil hota hai. MLflow is problem ko solve karne ke liye banaya gaya hai taaki teams ek hi place par tracing, prompt management, evaluation aur monitoring kar sakein.",
-   "job": "AI engineers, developers, DevOps, data analysts, AI learners",
-   "kahan": "Software companies, AI research labs, enterprise IT departments, aur cloud infrastructure teams mein jahan production-grade AI systems run hote hain.",
-   "kya": "MLflow ek open-source platform hai jo AI models, LLMs (Large Language Models), aur AI agents ko build, test aur monitor karne mein help karta hai. Isme aap apne AI workflow ki performance trace kar sakte hain, prompts optimize kar sakte hain, aur AI Gateway ke through cost aur access controls manage kar sakte hain.",
-   "lang": [
-    [
-     "Python",
-     57.7
-    ],
-    [
-     "TypeScript",
-     35.8
-    ],
-    [
-     "JavaScript",
-     5.3
-    ],
-    [
-     "Other",
-     1.2
-    ]
-   ],
-   "need": "Agar aap LLM applications ya machine learning models production mein chala rahe hain, to MLflow aapke kaam aayega. Example ke liye, agar aap ek chatbot app ke alag-alag prompts aur unki API costs compare karna chahte hain, to MLflow tracing aur prompt management se direct detailed reports deta hai.",
-   "plat": [
-    "Python",
-    "Docker",
-    "Kubernetes",
-    "Web app",
-    "Cloud"
-   ],
-   "r": "low",
-   "rn": "Low risk. Ye ek fully open-source tool hai jise aap apne Docker ya Kubernetes server par self-host kar sakte hain. System resources aur API keys handle karte time basic security access control set karke rakhein.",
-   "t": "infra",
-   "type": "Open-source AI engineering and LLMOps platform",
-   "win": [
-    "Python environment (Python 3.8+) apne Windows laptop par ready karein.",
-    "Command Prompt ya PowerShell khol kar pip install command chalayein: `pip install mlflow`",
-    "Server run karne ke liye terminal mein type karein: `mlflow ui` aur browser mein demo dekhein."
-   ]
-  },
-  "archived": "2026-12-27"
- },
  "mvanhorn/last30days-skill": {
   "EN": {
    "and": [
@@ -5381,6 +5637,79 @@
    ]
   },
   "archived": "2026-12-05"
+ },
+ "nextlevelbuilder/ui-ux-pro-max-skill": {
+  "EN": {
+   "and": [
+    "Please see the official README: this CLI tool is designed for desktop AI coding environments."
+   ],
+   "bani": "AI coding assistants often produce generic or poorly structured UI layouts because they lack specialized design rules.\n\nMade by nextlevelbuilder, this tool gives AI agents a set of 194 design rules and 80 UI styles, ensuring generated code follows proper layout, color contrast, and usability standards.",
+   "job": "developers, web developers, AI engineers, designers, Claude Code users, UI/UX designers",
+   "kahan": "Web development agencies, SaaS app design, frontend component development, indie developer projects.",
+   "kya": "This project is an AI skill and CLI tool that equips AI coding assistants (such as Claude Code, Cursor, and Windsurf) with professional UI/UX design rules. It includes 194 reasoning rules and 80 searchable UI styles so your AI helper creates visually consistent and user-friendly web interfaces. You can easily set it up using npm commands across various supported AI tools.",
+   "need": "Ideal for frontend developers and creators who want their AI code assistants to write professional-looking UI components.\n\nEveryday example: When prompting an AI to generate a pricing card component, this skill ensures the AI applies correct spacing, typography hierarchy, and accessible button designs.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Node.js",
+    "Terminal"
+   ],
+   "rn": "Low risk. The tool is distributed as a standard npm package and editor plugin with no direct remote script downloads or unsafe execution.",
+   "type": "AI design intelligence skill and CLI tool",
+   "win": [
+    "npm install -g ui-ux-pro-max-cli",
+    "uipro init --ai claude"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: yeh CLI tool desktop AI coding environments ke liye design kiya gaya hai."
+   ],
+   "bani": "Jab developers AI se frontend code ya UI screen banwate hain, toh aksar AI plain, inconsistent, ya poor usability wala design generate karta hai.\n\nIs problem ko solve karne ke liye Made by nextlevelbuilder ne yeh project banaya hai. Ismein 194 detailed UI/UX rules aur 80 styles ka collection hai jo aapke AI assistant ko professional design decision lene mein help karta hai.",
+   "job": "developers, web developers, AI engineers, designers, Claude Code users, UI/UX designers",
+   "kahan": "Web development agencies, SaaS product development, frontend design systems, indie hacker projects.",
+   "kya": "Yeh ek AI skill aur CLI tool hai jo AI coding assistants (jaise Claude Code, Cursor, aur Windsurf) ko UI/UX design ki intelligence deta hai. Ismein 194 reasoning rules aur 80 searchable UI styles milte hain, jisse aapka AI assistant behtar frontend interfaces, design systems, aur user-friendly app layouts generate kar sakta hai. Isko CLI command `npm install -g ui-ux-pro-max-cli` se install karke alag-alag AI tools ke saath configure kiya ja sakta hai.",
+   "lang": [
+    [
+     "Python",
+     82.8
+    ],
+    [
+     "TypeScript",
+     7.6
+    ],
+    [
+     "JavaScript",
+     5.9
+    ],
+    [
+     "HTML",
+     3.4
+    ],
+    [
+     "Other",
+     0.3
+    ]
+   ],
+   "need": "Yeh un web developers aur designers ke liye useful hai jo apne AI coding workflow se high-quality UI/UX components banwana chahte hain.\n\nEveryday example: Agar aap apne dashboard ke liye modern dark-mode table banwana chahte hain, toh yeh skill aapke AI assistant ko sahi spacing, contrast, aur color rules suggest karke ek polished React component likhne mein help karega.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Node.js",
+    "Terminal"
+   ],
+   "r": "low",
+   "rn": "Low risk. Yeh ek open-source CLI tool aur skill package hai jo standard npm registry ya editor plugin mechanism se install hota hai. Koi suspicious remote script execution nahi hai.",
+   "t": "agent",
+   "type": "AI design intelligence skill and CLI tool",
+   "win": [
+    "npm install -g ui-ux-pro-max-cli",
+    "uipro init --ai claude"
+   ]
+  },
+  "archived": "2026-12-28"
  },
  "nginx/nginx": {
   "EN": {
@@ -5568,75 +5897,6 @@
    ]
   },
   "archived": "2026-12-16"
- },
- "openhackai/OpenHack": {
-  "EN": {
-   "and": [
-    "Android support is not currently available."
-   ],
-   "bani": "A system built for developers and security teams to automate manual security reviews using AI agents. It performs source code mapping to find flaws and tests live web apps inside a Docker sandbox (a safe, isolated environment) to simulate real attacks and verify security without risking your main system.",
-   "job": "security researchers, developers, AI engineers, DevOps, QA testers, pentesting specialists",
-   "kahan": "Software development companies, cybersecurity agencies, open-source communities, corporate IT departments",
-   "kya": "OpenHack is a local AI security scanner that reviews your source code and performs penetration tests (security checks) on web applications. It uses AI to find vulnerabilities (security weaknesses) and generates proof-of-concept (PoC) scripts to confirm them. All findings and history are stored locally on your machine without needing an account. You can manage everything through a browser dashboard or your terminal.",
-   "need": "If you are a developer wanting to secure your code before release or a security researcher looking to automate testing, this tool is useful. You can try running it on a local project to see if the AI identifies any security flaws (errors) that were previously overlooked by manual review.",
-   "plat": [
-    "macOS",
-    "Linux",
-    "Docker",
-    "Web browser",
-    "Terminal"
-   ],
-   "rn": "High risk because it is a security penetration testing tool and the installation runs a script directly from the internet (questions 1 and 3). The tool reads your source code and sends excerpts to AI providers for analysis. It includes telemetry that tracks installations, which can be disabled by setting `OPENHACK_TELEMETRY=0`.",
-   "type": "AI-powered security scanner and penetration testing tool",
-   "win": [
-    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run).",
-    "Windows version is not yet available while waiting for publisher signing."
-   ]
-  },
-  "R": {
-   "and": [
-    "Android support abhi available nahi hai."
-   ],
-   "bani": "Developers aur security teams ke liye ek aisa system banaya gaya hai jo manually code check karne ke bajaye AI agents ka use karta hai. Ye tool do bade kaam karta hai: pehla, aapke code ko scan karke security issues nikalna, aur doosra, ek running web app ko Docker sandbox (ek safe isolated area) mein test karna taaki real-world attacks se bacha ja sake.",
-   "job": "security researchers, developers, AI engineers, DevOps, QA testers, pentesting specialists",
-   "kahan": "Software companies, cybersecurity firms, open-source projects, internal IT audits",
-   "kya": "OpenHack ek local AI security scanner hai jo aapke source code ko review karta hai aur web apps ki security test (pentest) karta hai. Ye tool AI ka use karke code mein vulnerabilities (security flaws) dhundta hai aur unhe confirm karne ke liye proof-of-concept (PoC) bhi banata hai. Iska saara data aapke local computer par hi rehta hai aur kisi account ki zaroorat nahi hoti. Aap ise browser dashboard ya terminal se control kar sakte hain.",
-   "lang": [
-    [
-     "TypeScript",
-     65.4
-    ],
-    [
-     "Python",
-     26.9
-    ],
-    [
-     "CSS",
-     7.1
-    ],
-    [
-     "Other",
-     0.6
-    ]
-   ],
-   "need": "Agar aap ek developer hain jo apne code ko deploy karne se pehle secure karna chahte hain, ya ek security researcher hain jo pentesting ko automate karna chahte hain, to ye tool aapke liye hai. Aap ise apne kisi purane project par chala kar dekh sakte hain ki AI koi aisi security flaw dhund pata hai jo aapne pehle miss kar di ho.",
-   "plat": [
-    "macOS",
-    "Linux",
-    "Docker",
-    "Web browser",
-    "Terminal"
-   ],
-   "r": "high",
-   "rn": "High risk kyunki ye ek security pentesting tool hai aur iska install internet se seedhi script chalata hai (sawaal 1 aur 3). Ye tool aapke source code ko read karta hai aur AI providers ko data bhejta hai review ke liye. Ismein telemetry bhi hai jo install data bhejti hai, par aap ise `OPENHACK_TELEMETRY=0` set karke band kar sakte hain.",
-   "t": "sec",
-   "type": "AI-powered security scanner aur pentesting tool",
-   "win": [
-    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai).",
-    "Windows version abhi ready nahi hai, publisher signing ka wait ho raha hai."
-   ]
-  },
-  "archived": "2026-12-25"
  },
  "openvinotoolkit/openvino": {
   "EN": {
@@ -6609,6 +6869,71 @@
    ]
   },
   "archived": "2026-12-07"
+ },
+ "thesysdev/openui": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "Chatbots often reply with plain text only. OpenUI Lang is a compact language built for streaming, with ready-made parts for React, Vue, Svelte and Angular.",
+   "job": "web developers, AI engineers, developers, founders",
+   "kahan": "Software products, dashboards, customer support apps",
+   "kya": "OpenUI is a small language that lets an AI model show screen parts such as charts, forms and tables.",
+   "need": "If you build an AI chat app that needs charts or forms next to the text, this helps. Example: a sales assistant that answers a question with a table and a graph.",
+   "plat": [
+    "Web app",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "Low risk because it is an MIT-licensed framework and the command comes from npm (questions 1-5 all no). The README also says OpenUI has no official crypto coin.",
+   "type": "Generative UI framework",
+   "win": [
+    "`npx @openuidev/cli@latest create --name genui-chat-app`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Chatbot aksar sirf text deta hai. OpenUI Lang aisi compact language hai jo streaming ke saath chalti hai, aur React, Vue, Svelte, Angular ke liye ready runtimes ke saath aati hai.",
+   "job": "web developers, AI engineers, developers, founders",
+   "kahan": "SaaS products, dashboards, customer support apps",
+   "kya": "OpenUI AI ke liye ek chhoti language hai, jisse model screen ke parts (charts, forms, tables) banakar dikha sakta hai.",
+   "lang": [
+    [
+     "TypeScript",
+     85.6
+    ],
+    [
+     "CSS",
+     8.1
+    ],
+    [
+     "MDX",
+     3.3
+    ],
+    [
+     "Other",
+     3.0
+    ]
+   ],
+   "need": "Agar aap AI chat app banate hain jisme text ke saath charts ya forms chahiye, to ye kaam aayega. Example: ek sales assistant jo sawal ke jawab mein seedha table aur graph dikhaye.",
+   "plat": [
+    "Web app",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye MIT licence ka framework hai aur command npm se chalti hai (sawaal 1-5 sab no). README ye bhi kehta hai ki OpenUI ka koi official crypto coin nahi hai.",
+   "t": "agent",
+   "type": "Generative UI framework",
+   "win": [
+    "`npx @openuidev/cli@latest create --name genui-chat-app`"
+   ]
+  },
+  "archived": "2026-12-28"
  },
  "tradermonty/claude-trading-skills": {
   "EN": {
