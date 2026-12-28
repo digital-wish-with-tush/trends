@@ -247,69 +247,6 @@
   },
   "archived": "2026-12-16"
  },
- "BitterSecurity/Decepticon": {
-  "EN": {
-   "and": [
-    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
-   ],
-   "bani": "Red-team work involves a lot of manual effort. Decepticon automates these steps with an AI agent; a cloud version is also mentioned.",
-   "job": "security researchers, DevOps",
-   "kahan": "Security teams, penetration-test firms",
-   "kya": "Decepticon is an autonomous red-team agent that runs attack-style security tests on its own.",
-   "need": "For authorized security testing only. Example: a company's security team tests its own servers with permission. Using it without permission can be illegal.",
-   "plat": [
-    "Linux",
-    "macOS",
-    "Windows"
-   ],
-   "rn": "High risk because it is a hacking tool (question 1) and its installer runs a script straight from the internet (question 3). Use it only on your own or authorized systems.",
-   "type": "Autonomous red-team (hacking) agent",
-   "win": [
-    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
-   ],
-   "bani": "Red team engagements mein bahut manual kaam hota hai. Decepticon AI agent se ye steps automate karta hai; ek cloud version bhi bataya gaya hai.",
-   "job": "security researchers, DevOps",
-   "kahan": "Security teams, pentest firms",
-   "kya": "Decepticon ek autonomous red-team agent hai jo security testing ke liye attack jaisa kaam khud chalata hai.",
-   "lang": [
-    [
-     "Python",
-     74.7
-    ],
-    [
-     "TypeScript",
-     12.6
-    ],
-    [
-     "Go",
-     11.4
-    ],
-    [
-     "Other",
-     1.3
-    ]
-   ],
-   "need": "Sirf authorized security testing ke liye. Example: ek company ki security team apne hi servers par permission ke saath test chalati hai. Bina permission kisi par use karna legal issue hai.",
-   "plat": [
-    "Linux",
-    "macOS",
-    "Windows"
-   ],
-   "r": "high",
-   "rn": "High risk kyunki ye hacking tool hai (sawaal 1), aur installer internet se seedhi script chalata hai (sawaal 3). Sirf apne ya authorized systems par use karein.",
-   "t": "sec",
-   "type": "Autonomous red-team (hacking) agent",
-   "win": [
-    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
-   ]
-  },
-  "archived": "2026-12-25"
- },
  "ChromeDevTools/chrome-devtools-mcp": {
   "EN": {
    "and": [
@@ -927,6 +864,85 @@
   },
   "archived": "2026-12-07"
  },
+ "HeyPuter/everything": {
+  "EN": {
+   "and": [
+    "On Android, you can open and test live web application links using a mobile browser.",
+    "Building and running the source code locally requires a laptop or desktop environment."
+   ],
+   "bani": "Commercial software tools often rely on subscription models and closed codebases. To address this, the project builds free, open-source replacements for common business and creative applications inside one unified repository.",
+   "job": "developers, web developers, open-source contributors, UI/UX designers, software engineers",
+   "kahan": "Web development labs, open-source software communities, educational coding projects, independent software teams",
+   "kya": "This project is a single repository aimed at rebuilding open-source alternatives for major proprietary software applications like Excel, Word, PowerPoint, Slack, and Photoshop from scratch. It gathers multiple web tools including spreadsheets, document editors, and presentation software in one project folder. Developers can clone the repository to run app prototypes locally or contribute improvements.",
+   "need": "Useful for developers and open-source contributors interested in building browser-based office and web applications. Everyday example: if you want to inspect or run a web-based spreadsheet app locally instead of using a cloud office service, you can run the spreadsheet code from this project.",
+   "plat": [
+    "Web browser",
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "rn": "High risk because the repository focuses on recreating open-source rewrites and clones of proprietary commercial software (question 1). Building direct replacements for commercial products can introduce intellectual property and copyright concerns. Additionally, many included apps are in early development.",
+   "type": "Open-source software suite mono-repo",
+   "win": [
+    "Requires Node.js version 22.12 or newer installed on your machine.",
+    "Clone the repository: `git clone https://github.com/HeyPuter/everything.git`",
+    "Change directory into the selected app folder: `cd everything/src/[app-name]`",
+    "Install packages: `npm install`",
+    "Launch the development server: `npm run dev`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android device par browser ke zariye live web demos open karke test kar sakte hain.",
+    "Local code build karne aur dev server chalane ke liye computer ya laptop ki zaroorat hoti hai."
+   ],
+   "bani": "Aaj kal zyadatar professional software applications subscription-based aur paid proprietary format mein hote hain. Is problem ko solve karne ke liye creators ne sabhi popular software tools ke free, open-source replacements ek single monorepo (sab apps ka ek jagah code) mein rebuild karne ki koshish shuru ki hai.",
+   "job": "developers, web developers, open-source contributors, UI/UX designers, software engineers",
+   "kahan": "Web development labs, open-source software communities, educational coding projects, independent software teams",
+   "kya": "Yeh project popular proprietary desktop aur web software (jaise Microsoft Excel, Word, PowerPoint, Slack, Photoshop) ke free aur open-source alternatives scratch se banane ka mono-repository hai. Is ek repository mein alag-alag web applications ka source code shamil hai, jaise Spreadsheet, Documents, aur Presentation apps. Developers is code ko clone karke apne computer par local development server chala sakte hain aur open-source software building mein contribute kar sakte hain.",
+   "lang": [
+    [
+     "JavaScript",
+     70.8
+    ],
+    [
+     "TypeScript",
+     16.0
+    ],
+    [
+     "Python",
+     6.6
+    ],
+    [
+     "HTML",
+     3.3
+    ],
+    [
+     "Other",
+     3.3
+    ]
+   ],
+   "need": "Un developers aur open-source enthusiasts ke liye useful hai jo web-based office suites aur creative web apps ka internals samajhna chahte hain. Everyday example: agar aapko Google Sheets ya Excel jaisa lightweight web spreadsheet app apne browser par local run karke customize karna hai, to aap is repo ka spreadsheet source code run kar sakte hain.",
+   "plat": [
+    "Web browser",
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki yeh project commercial software (jaise Excel, Word, Slack) ke exact open-source clones ya rewrites banata hai (sawaal 1). Popular proprietary apps ke interface aur features rewrite karne se legal issues ya copyright concerns ho sakte hain. Iske ilawa projects abhi active early development stage mein hain.",
+   "t": "infra",
+   "type": "Open-source software suite mono-repo",
+   "win": [
+    "Node.js version 22.12 ya naya system par install hona zaroori hai.",
+    "Repository clone karein: `git clone https://github.com/HeyPuter/everything.git`",
+    "App folder mein enter karein: `cd everything/src/[app-name]`",
+    "Dependencies install karein: `npm install`",
+    "Local development server chalaayein: `npm run dev`"
+   ]
+  },
+  "archived": "2026-12-29"
+ },
  "HiveForensics-AI/knolo-core": {
   "EN": {
    "and": [
@@ -1271,6 +1287,69 @@
    ]
   },
   "archived": "2026-12-16"
+ },
+ "MengTo/Skills": {
+  "EN": {
+   "and": [
+    "On an Android phone or tablet, open the GitHub page in a web browser to view the `SKILL.md` files and copy prompt text into your AI tool."
+   ],
+   "bani": "Real problem: Getting AI coding agents to accurately generate complex 3D web animations and game mechanics can be difficult because agents need specific design instructions.\nWhat was built: Creator Meng To from DesignCode open-sourced practical `SKILL.md` files extracted from real-world landing pages, films, and 3D games like Rain Hollow. These files provide step-by-step instructions for AI agents to write Three.js visual effects and game systems.",
+   "job": "web developers, AI engineers, designers, game developers, Claude Code users, Cursor users",
+   "kahan": "Web design studios, interactive marketing agencies, game development projects, personal portfolio websites, creative tech studios.",
+   "kya": "This repository is a collection of open-source `SKILL.md` files that you can give to AI coding agents like Claude Code, Cursor, or Codex. These skills help agents build advanced 3D web features and game design elements. It includes guides for visual effects like rain droplets on glass buttons, ink hover animations, 3D particle dissolve, endless riding parallax camera zoom, and procedural dungeon generation. You simply link these markdown files to your AI agent to build complex interactive web scenes.",
+   "need": "Why it is needed: If you want to build high-end 3D web animations or games using AI but do not want to write complex math or 3D code (Three.js) manually, these predefined skills help guide your AI tool.\nEveryday example: Imagine a web builder who wants a mouse cursor to trigger a dissolving particle effect or rain droplets on interactive buttons. They feed the specific `SKILL.md` file to their AI coding assistant, which immediately generates the working code.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Web browsers"
+   ],
+   "rn": "Low risk. This repository only contains markdown instruction files (`SKILL.md`) for AI agents. It does not include executable installers or scripts, though you should always inspect and test code generated by AI before deploying.",
+   "type": "A collection of open-source design and game development skills (`SKILL.md` files) for AI coding agents",
+   "win": [
+    "There is no command-line installer; on a Windows laptop, download or copy the `SKILL.md` files into your AI coding tool (Claude Code/Cursor).",
+    "Please see the official README for direct links to individual skill files."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phone ya tablet par web browser mein repo khol kar `SKILL.md` files browse karein aur unke prompts copy karke apne AI assistant mein paste karein."
+   ],
+   "bani": "Real problem: Complex 3D web animations aur game mechanics ko AI agents se sahi tarah se code karwana mushkil hota hai kyunki agents ko precise design instructions ki zaroorat hoti hai.\nWhat was built: Meng To (DesignCode) ne apne landing pages, films, aur 3D games (jaise Rain Hollow) se practical `SKILL.md` design prompts aur step-by-step guides open-source ki hain. Yeh skills AI agents ko batati hain ki Three.js 3D visual effects aur procedural gameplay features kaise code karein.",
+   "job": "web developers, AI engineers, designers, game developers, Claude Code users, Cursor users",
+   "kahan": "Web design studios, interactive marketing agencies, game development projects, personal portfolio sites, creative tech agencies.",
+   "kya": "Yeh repository open-source `SKILL.md` files ka collection hai jise aap AI coding agents jaise Claude Code, Cursor, ya Codex ko de sakte hain. In skills ki madad se AI agents 3D web features aur game design elements easily build kar sakte hain. Isme visual effects jaise glass buttons par rain drops, ink hover animation, 3D particle dissolve, endless riding parallax camera zoom, aur procedural game dungeons include hain. Aap bas in markdown files ko apne AI agent ke saath link karke complex interactive web scenes design kar sakte hain.",
+   "lang": [
+    [
+     "HTML",
+     83.4
+    ],
+    [
+     "JavaScript",
+     11.7
+    ],
+    [
+     "Other",
+     4.9
+    ]
+   ],
+   "need": "Kyun zaroorat hai: Agar aap web pages par high-end 3D visual effects ya web-based games AI ki madad se banana chahte hain lekin complex shaders aur math manually nahi likhna chahte, to yeh skills aapka kaam aasan karti hain.\nEveryday example: Ek web developer apni site par cursor move karne par particle dissolve effect ya button par rain animation jodne ke liye specific `SKILL.md` file apne AI agent ko de deta hai aur agent jaldi se working code generate kar deta hai.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Web browsers"
+   ],
+   "r": "low",
+   "rn": "Low risk. Yeh repository keval documentation aur instruction files (`SKILL.md`) contain karti hai jise AI agents readout karte hain. Isme koi executable installer nahi hai, lekin AI dwara generate kiye gaye code ko apne project mein run karne se pehle review karein.",
+   "t": "agent",
+   "type": "AI coding agents ke liye open-source design aur game development skills (`SKILL.md` files)",
+   "win": [
+    "Is project mein executable installer command nahi hai; Windows laptop par repository se `SKILL.md` file download karke apne AI agent (Claude Code/Cursor) ko dein.",
+    "Official README dekhein sabhi skill files aur individual guides ke direct links ke liye."
+   ]
+  },
+  "archived": "2026-12-29"
  },
  "MervinPraison/PraisonAI": {
   "EN": {
@@ -4196,6 +4275,73 @@
   },
   "archived": "2026-12-19"
  },
+ "google-gemini/demolab": {
+  "EN": {
+   "and": [
+    "System Requirements: Requires a terminal emulator like Termux on Android with Node.js.",
+    "Run the skill command in Termux: `npx skills add google-gemini/demolab --skill deep-research`",
+    "Run the plugin command inside Claude Code or CLI client: `/plugin install demolab@demolab`"
+   ],
+   "bani": "When giving complex tasks to AI coding agents, developers often have to write long prompts repeatedly to specify design rules or research procedures. The Gemini team created this set of lightweight reusable skills to solve this issue. They built and tested these skills so AI models can produce higher quality visual designs, charts, and research reports consistently.",
+   "job": "developers, web developers, AI engineers, Claude Code users, automation builders",
+   "kahan": "Web development agencies, AI research labs, content publishing, automated report building, creative design studios",
+   "kya": "This repository is a collection of creative, frontend, and experimental agent skills built by the Gemini team. It contains specialized skills such as deep-research, gemini-frontend-design, nano-banana-parallax, and research-visuals. These skills give your AI coding agent reusable design rules, parallel deep research methods, and scroll-driven 2.5D parallax website creation instructions without cluttering every prompt.",
+   "need": "If you want to build web interfaces or multi-agent research reports using AI coding assistants, this collection will help you. One everyday example is asking your coding agent to build a new landing page; applying the `gemini-frontend-design` skill lets the agent follow proven layout, typography, and visual rules automatically to write clean web code.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Antigravity",
+    "OpenAI Codex",
+    "Node.js"
+   ],
+   "rn": "Low risk because this is a set of open-source prompt skills and plugins intended for standard coding agents and CLI tools. The README disclaimer notes that this is not an officially supported Google product and is not eligible for the Google OSS Vulnerability Rewards Program.",
+   "type": "AI Agent Skills & Demo Tools",
+   "win": [
+    "System Requirements: Requires Node.js installed on your computer.",
+    "To install a specific skill, run: `npx skills add google-gemini/demolab --skill deep-research`",
+    "To install in Claude Code, run: `/plugin install demolab@demolab`"
+   ]
+  },
+  "R": {
+   "and": [
+    "System Requirements: Android phone par Termux ya terminal environment ki zarurat hoti hai.",
+    "Termux mein Node.js ke saath run karein: `npx skills add google-gemini/demolab --skill deep-research`",
+    "Claude Code ya supported CLI client ke andar plugin install command run karein: `/plugin install demolab@demolab`"
+   ],
+   "bani": "AI coding agents ko jab complex tasks diye jaate hain, to unhe har baar lambe prompts mein design guidance ya research steps samjhane padte hain. Gemini team ne is problem ko solve karne ke liye lightweight reusable skills ka set banaya. Unhone in skills ko design aur test kiya taaki AI models visual designs, graphics aur research reports ko bettar quality ke saath generate kar sakein.",
+   "job": "developers, web developers, AI engineers, Claude Code users, automation builders",
+   "kahan": "Web development agencies, AI research labs, content publishing, automated report building, creative design studios",
+   "kya": "Yeh repository Gemini team ke creative, frontend aur experimental agent skills ka ek collection hai. Isme deep-research, gemini-frontend-design, nano-banana-parallax aur research-visuals jaise specialized skills shamil hain. In skills ki madad se aap apne AI coding agent ko visual design direction, parallel deep research capabilities aur scroll-driven 2.5D parallax websites banane ke guidance de sakte hain bina har prompt ko heavy banaye.",
+   "lang": [
+    [
+     "JavaScript",
+     87.5
+    ],
+    [
+     "Python",
+     12.5
+    ]
+   ],
+   "need": "Agar aap AI coding assistants ki madad se standout web interfaces ya deep research reports banana chahte hain, to yeh collection aapke kaam aayega. Iska ek everyday example hai: jab aap apne coding agent ko ek naye web app ka frontend design karne ko bolte hain, to `gemini-frontend-design` skill use karke agent automatic layout, typography aur colors ke best practices follow karke clean website code likhta hai.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Antigravity",
+    "OpenAI Codex",
+    "Node.js"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki yeh open-source prompts aur skills ka collection hai jo official coding agents aur CLI tools ke saath kaam karta hai. README ke disclaimer mein bataya gaya hai ki yeh Google ka officially supported product nahi hai aur Google OSS Vulnerability Rewards Program ke under covered nahi hai.",
+   "t": "agent",
+   "type": "AI Agent Skills & Demo Tools",
+   "win": [
+    "System Requirements: Node.js computer par installed hona chahiye.",
+    "Specific skill install karne ke liye command run karein: `npx skills add google-gemini/demolab --skill deep-research`",
+    "Claude Code mein install karne ke liye run karein: `/plugin install demolab@demolab`"
+   ]
+  },
+  "archived": "2026-12-29"
+ },
  "google-labs-code/stitch-skills": {
   "EN": {
    "and": [
@@ -4399,69 +4545,6 @@
     "Pehle computer par Node.js (npm aur npx ke saath) install hona chahiye.",
     "`npx skills add google/skills`",
     "`npx skills update`"
-   ]
-  },
-  "archived": "2026-12-26"
- },
- "hacksider/Deep-Live-Cam": {
-  "EN": {
-   "and": [
-    "Please see the official README: no Android installation steps are provided in the repository."
-   ],
-   "bani": "Created for content creators and digital artists, this tool simplifies swapping faces in video clips. Previously, face swapping required hundreds of pictures and long model training times, but this project enables one-click swapping using a single image.",
-   "job": "content creators, artists, AI engineers, researchers, AI learners",
-   "kahan": "Digital media agencies, animation studios, video production workflows, and AI research labs.",
-   "kya": "This software performs real-time face swapping and creates deepfake videos using just a single input photo.",
-   "need": "If you are a video editor or content creator exploring synthetic media (AI-generated video), this tool lets you experiment with character face swapping. For example, a digital creator can swap their face onto a target sample video using just one reference photo.",
-   "plat": [
-    "Windows",
-    "macOS",
-    "Linux"
-   ],
-   "rn": "High risk because deepfake software can be misused for non-consensual identity manipulation (question 1/5), and the documentation includes an internet script command for ffmpeg setup (question 3). The project includes built-in filters against inappropriate content, but explicit consent is required when using real people's faces.",
-   "type": "Real-time face swap and video deepfake tool",
-   "win": [
-    "`git clone --depth 1 https://github.com/hacksider/Deep-Live-Cam.git`",
-    "`cd Deep-Live-Cam`",
-    "`python -m venv venv`",
-    "`venv\\Scripts\\activate`",
-    "`pip install -r requirements.txt`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: repository mein Android installation ke koi steps nahi diye gaye hain."
-   ],
-   "bani": "Deep-Live-Cam ko content creators aur digital artists ke liye banaya gaya hai taaki wo animated characters aur custom media design kar sakein. Pehle video deepfakes ke liye bohot saari images aur hours ki model training lagti thi, par is project ne single image se one-click face swapping simple kar diya hai.",
-   "job": "content creators, artists, AI engineers, researchers, AI learners",
-   "kahan": "Digital media agencies, animation studios, video editing production houses, aur AI media research labs.",
-   "kya": "Yeh ek software hai jo single photo ka use karke real-time mein video mein face swap (chehra badalna) karta hai. Is tool se aap ek hi image se video ke andar chehra badal sakte hain.",
-   "lang": [
-    [
-     "Python",
-     99.9
-    ],
-    [
-     "Other",
-     0.1
-    ]
-   ],
-   "need": "Agar aap ek video editor hain jo AI media test karna chahte hain ya digital character animation par kaam kar rahe hain, to yeh tool try kar sakte hain. Example ke liye, ek digital artist apni single image ka use karke kisi target video clip mein face swap karke output test kar sakta hai.",
-   "plat": [
-    "Windows",
-    "macOS",
-    "Linux"
-   ],
-   "r": "high",
-   "rn": "High risk kyunki deepfake technology identity misuse aur privacy risk create kar sakti hai agar bina consent ke use ki jaye (sawaal 1/5), aur README mein ffmpeg install ke liye internet script command di gayi hai (sawaal 3). Software mein built-in check hai jo inappropriate media ko filter karta hai, par hamesha consent ke sath ethical framework mein use karein.",
-   "t": "media",
-   "type": "Real-time face swap aur video deepfake tool",
-   "win": [
-    "`git clone --depth 1 https://github.com/hacksider/Deep-Live-Cam.git`",
-    "`cd Deep-Live-Cam`",
-    "`python -m venv venv`",
-    "`venv\\Scripts\\activate`",
-    "`pip install -r requirements.txt`"
    ]
   },
   "archived": "2026-12-26"
@@ -5898,6 +5981,65 @@
   },
   "archived": "2026-12-16"
  },
+ "openai/whisper": {
+  "EN": {
+   "and": [
+    "Please see the official README: Android direct commands are not provided in the README."
+   ],
+   "bani": "Traditional speech tools required separate systems for different languages and audio conditions. OpenAI created Whisper as a unified Transformer model trained on a large dataset to perform speech recognition, translation, and language identification in one place.",
+   "job": "developers, AI engineers, content creators, researchers, speech recognition specialists",
+   "kahan": "Media editing, podcast transcription, academic research, global education tools, and voice automation pipelines.",
+   "kya": "Whisper is an open-source speech recognition model (audio to text system) by OpenAI. It transcribes audio across multiple languages, detects spoken languages, and translates non-English speech into English text. It includes model sizes such as `turbo`, `tiny`, `base`, `small`, `medium`, and `large`.",
+   "need": "If you have audio or video files and want to convert spoken sound into written text locally, this tool is ideal. Everyday example: converting a recorded interview audio file into a written script.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Python"
+   ],
+   "rn": "Low risk because this is an official open-source Python library from OpenAI running directly on your local system.",
+   "type": "Speech recognition model (audio to text converter)",
+   "win": [
+    "To install ffmpeg on Windows using Scoop: `scoop install ffmpeg`",
+    "To install the Whisper Python package run command: `pip install -U openai-whisper`",
+    "To transcribe audio files run command: `whisper audio.flac audio.mp3 audio.wav --model turbo`",
+    "To translate non-English speech into English run command: `whisper japanese.wav --model medium --language Japanese --task translate`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Android ke liye direct command README mein nahi di gayi hai."
+   ],
+   "bani": "Pehle voice recognition ke liye alag-alag languages aur sound pipeline ke alag tools lagte the. OpenAI ne Whisper ko ek broad dataset par Transformer model ke taur par train kiya jo single setup mein transcription, language detection aur translation ek saath handle karta hai.",
+   "job": "developers, AI engineers, content creators, researchers, speech recognition specialists",
+   "kahan": "Podcast editing, media agencies, education platforms, research institutes, aur automated workflow systems mein.",
+   "kya": "Whisper OpenAI ka ek speech recognition model hai jo audio ko text mein badalta hai (transcription). Yeh alag-alag languages ki speech identify kar sakta hai aur non-English audio ko English text mein translate kar sakta hai. Isme `turbo`, `tiny`, `base`, `small`, `medium`, aur `large` jaise multiple models milte hain.",
+   "lang": [
+    [
+     "Python",
+     100.0
+    ]
+   ],
+   "need": "Agar aapke paas audio ya video recordings hain aur aap unhe text mein convert karna chahte hain, to yeh tool useful hai. Everyday example: kisi podcast audio file ko text notes mein convert karna.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Python"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki yeh OpenAI ka official open-source Python package hai jo aapke local device par execution karta hai.",
+   "t": "media",
+   "type": "OpenAI ka open-source speech recognition model (audio se text banane wala system)",
+   "win": [
+    "Windows par ffmpeg install karne ke liye Scoop command: `scoop install ffmpeg`",
+    "Whisper Python package ko install karne ke liye command: `pip install -U openai-whisper`",
+    "Audio files ko transcribe karne ke liye command: `whisper audio.flac audio.mp3 audio.wav --model turbo`",
+    "Non-English speech ko English mein translate karne ki command: `whisper japanese.wav --model medium --language Japanese --task translate`"
+   ]
+  },
+  "archived": "2026-12-29"
+ },
  "openvinotoolkit/openvino": {
   "EN": {
    "and": [
@@ -6679,6 +6821,83 @@
   },
   "archived": "2026-12-23"
  },
+ "sergebulaev/linkedin-skills": {
+  "EN": {
+   "and": [
+    "Android phone and tablet support:",
+    "These tools are designed to run in desktop CLI environments (Claude Code, Codex) or browser windows.",
+    "On Android devices, you can access these plugins through the Claude.ai web interface.",
+    "Using terminal-based skills requires a desktop computer.",
+    "A paid Claude plan with code execution enabled is required for web plugins.",
+    "Please see the official README for exact web customization instructions."
+   ],
+   "bani": "Maintaining an active LinkedIn profile without relying on robotic-sounding text is difficult for many users. Traditional automation tools often post directly, which can harm personal account credibility. Creative Content Crafts created this open-source bundle to help people draft tailored posts inside terminal agents or web AI platforms without writing code, keeping full approval control over every post.",
+   "job": "content creators, marketers, AI engineers, founders, freelancers, social media managers",
+   "kahan": "Social media marketing agencies, personal branding firms, startup marketing teams, B2B sales automation desks, and corporate communications departments.",
+   "kya": "This repository provides 12 specialized skills (guided AI prompt patterns) designed for Claude Code, Codex CLI, Claude Desktop, and the Claude.ai web platform. It helps write engaging LinkedIn posts, remove obvious AI writing patterns, analyze feed activity, and craft thoughtful comments. It operates on a strict human-in-the-loop system that drafts content and waits for manual approval before posting.",
+   "need": "This is helpful for content creators, marketers, and founders looking to speed up content drafting while keeping their natural writing style. Everyday example: When sharing a launch update, you can ask the skill to refine your draft into a clear story. You can run `python3 scripts/selftest.py` to verify which external helper services are connected before finalizing text.",
+   "plat": [
+    "Claude Code",
+    "Codex CLI",
+    "Claude.ai",
+    "Claude Desktop",
+    "Windows",
+    "Mac"
+   ],
+   "rn": "Medium risk because using third-party scrapers (like Apify, Publora, or Pixfaro) or automated platform interactions can conflict with LinkedIn terms of service (question 5). Heavy automated scraping or activity might lead to temporary platform restrictions. Keep API keys secure inside environment variables.",
+   "type": "Claude Code and Codex plugin bundle for LinkedIn content creation",
+   "win": [
+    "Codex CLI installation command:",
+    "`codex plugin marketplace add sergebulaev/linkedin-skills`",
+    "`codex plugin add linkedin-skills@linkedin-skills`",
+    "Steps for local clone and verification:",
+    "`git clone https://github.com/sergebulaev/linkedin-skills.git`",
+    "`python3 scripts/selftest.py`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phone aur tablet support:",
+    "Yeh tools primarily desktop CLI (Claude Code, Codex) aur web browser interface par chalne ke liye bane hain.",
+    "Android devices par aap Claude.ai web interface ke through in plugins ko activate kar sakte hain.",
+    "Terminal based skills use karne ke liye computer required hai.",
+    "Claude.ai account mein paid plan aur code execution feature active hone chahiye.",
+    "Official README dekhein exact web customization instructions ke liye."
+   ],
+   "bani": "LinkedIn content create karte time regular engagement maintain karna aur synthetic AI text voice se bachna mushkil hota hai. Kai automation scripts without user review posting start kar deti hain. Creative Content Crafts ne yeh set isliye banaya taaki terminal ya browser agent ke zaraye clean content draft kiya ja sake. Main purpose post quality aur user approval workflow secure rakhna hai.",
+   "job": "content creators, marketers, AI engineers, founders, freelancers, social media managers",
+   "kahan": "Social media marketing agencies, personal branding consultants, startup marketing teams, B2B sales automation desks, aur corporate communications departments.",
+   "kya": "Yeh 12 specialized skills ka ek collection hai jo Claude Code, Codex, Claude Desktop, aur Claude.ai web par kaam karta hai. Iski madad se aap natural sound karne wale LinkedIn posts draft kar sakte hain, repetitive AI style text ko clean kar sakte hain, feed patterns read kar sakte hain, aur post engagement increase karne ke liye detailed comments bana sakte hain. Yeh workflow approve-before-publish format par chalta hai, jisse content review ke bina auto-post nahi hota.",
+   "lang": [
+    [
+     "Python",
+     100.0
+    ]
+   ],
+   "need": "Yeh tools digital marketers, founders, aur personal brand build karne wale professionals ke liye useful hain. Everyday example: Agar aap apne naye feature ka product post draft kar rahe hain, to AI skill hook line improve kar sakti hai aur dull words remove kar sakti hai. Command-line test `python3 scripts/selftest.py` se aap direct dekh sakte hain konsi features ready hain.",
+   "plat": [
+    "Claude Code",
+    "Codex CLI",
+    "Claude.ai",
+    "Claude Desktop",
+    "Windows",
+    "Mac"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki third-party tools (jaise Apify, Publora, Pixfaro) aur automated LinkedIn scraping se platform terms of service ka issue ho sakta hai (sawaal 5). High volume automation ya scraping se account flag hone ka risk rehta hai. Third-party API keys ko environment variables mein secure rakhein.",
+   "t": "agent",
+   "type": "Claude Code aur Codex plugin bundle LinkedIn content creation ke liye",
+   "win": [
+    "Codex CLI installation command:",
+    "`codex plugin marketplace add sergebulaev/linkedin-skills`",
+    "`codex plugin add linkedin-skills@linkedin-skills`",
+    "Local clone aur verify karne ke steps:",
+    "`git clone https://github.com/sergebulaev/linkedin-skills.git`",
+    "`python3 scripts/selftest.py`"
+   ]
+  },
+  "archived": "2026-12-29"
+ },
  "shanraisshan/claude-code-best-practice": {
   "EN": {
    "and": [
@@ -6802,6 +7021,85 @@
    ]
   },
   "archived": "2026-12-21"
+ },
+ "sickn33/agentic-awesome-skills": {
+  "EN": {
+   "and": [
+    "Direct CLI skill installation on Android phones or tablets is not detailed in the README; check instructions.",
+    "Please see the official README to check GitHub CLI setup and command line configuration."
+   ],
+   "bani": "AI coding agents need structured guidance to perform specialized programming and testing tasks consistently. Created by sickn33, this library organizes reusable agent skills into standard files that can be previewed and installed via GitHub CLI or MCP plugins.",
+   "job": "developers, AI engineers, Claude Code users, automation builders, DevOps",
+   "kahan": "Software engineering teams, AI startup studios, automated code refactoring pipelines, developer tooling platforms.",
+   "kya": "This repository provides a collection of over 3,823 installable skills (SKILL.md files) for AI coding assistants such as Claude Code, Codex, Cursor, and Gemini CLI. It includes AAS Core for local catalog discovery, agent selection, and previewing execution plans.",
+   "need": "This collection is helpful for software developers and prompt engineers who build agent workflows. For example, a developer can run a simple gh skill command to add a specialized brainstorming workflow directly into their coding agent environment.",
+   "plat": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "Low risk because it consists of markdown-based skill definitions and standard CLI commands. Always preview skills using gh skill preview before installing to verify the instructions being given to your agent.",
+   "type": "AI Agent Skills Library & Catalog",
+   "win": [
+    "`gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v22.8.0`",
+    "`gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v22.8.0`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phone ya tablet par direct CLI skills install missing hai; instructions check karein.",
+    "Official README dekhein: GitHub CLI setup aur command line configuration browse karein."
+   ],
+   "bani": "AI coding agents ko specialized tasks handle karne ke liye structured instructions ki zaroorat hoti hai. Made by sickn33, yeh project SKILL.md files ka ek standard library deta hai jisse agents direct GitHub CLI ya MCP plugins ke zariye setup ho kar coding workflows execute kar sakein.",
+   "job": "developers, AI engineers, Claude Code users, automation builders, DevOps",
+   "kahan": "Software engineering teams, AI app development studios, automated coding workflows, dev tools platforms.",
+   "kya": "Yeh repository 3,823 se zyada AI agent skills ka ek bada collection hai jo Claude Code, Codex, Cursor aur Gemini CLI ke sath kaam karta hai. Isme AAS Core shamil hai jo local catalog discovery, agent-owned selection aur preview plans ko support karta hai.",
+   "lang": [
+    [
+     "Python",
+     43.8
+    ],
+    [
+     "JavaScript",
+     29.6
+    ],
+    [
+     "TypeScript",
+     16.0
+    ],
+    [
+     "HTML",
+     5.7
+    ],
+    [
+     "Other",
+     4.9
+    ]
+   ],
+   "need": "Agar aap AI agents se automated coding, code review, ya brainstorming karvana chahte hain, toh yeh library useful hai. For example, ek developer gh skill install command chalakar apne AI assistant ko specific brainstorming workflow sikhata hai.",
+   "plat": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki yeh markdown skill definitions aur standard CLI helpers ka system hai. Install karne se pehle commands preview check karein aur agent permissions check kar lein.",
+   "t": "agent",
+   "type": "AI Agent Skills Library & Catalog",
+   "win": [
+    "`gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v22.8.0`",
+    "`gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v22.8.0`"
+   ]
+  },
+  "archived": "2026-12-29"
  },
  "thedotmack/claude-mem": {
   "EN": {
