@@ -864,84 +864,74 @@
   },
   "archived": "2026-12-07"
  },
- "HeyPuter/everything": {
+ "HKUDS/Vibe-Trading": {
   "EN": {
    "and": [
-    "On Android, you can open and test live web application links using a mobile browser.",
-    "Building and running the source code locally requires a laptop or desktop environment."
+    "`git clone https://github.com/HKUDS/Vibe-Trading.git`",
+    "`cd Vibe-Trading`",
+    "`cp agent/.env.example agent/.env`"
    ],
-   "bani": "Commercial software tools often rely on subscription models and closed codebases. To address this, the project builds free, open-source replacements for common business and creative applications inside one unified repository.",
-   "job": "developers, web developers, open-source contributors, UI/UX designers, software engineers",
-   "kahan": "Web development labs, open-source software communities, educational coding projects, independent software teams",
-   "kya": "This project is a single repository aimed at rebuilding open-source alternatives for major proprietary software applications like Excel, Word, PowerPoint, Slack, and Photoshop from scratch. It gathers multiple web tools including spreadsheets, document editors, and presentation software in one project folder. Developers can clone the repository to run app prototypes locally or contribute improvements.",
-   "need": "Useful for developers and open-source contributors interested in building browser-based office and web applications. Everyday example: if you want to inspect or run a web-based spreadsheet app locally instead of using a cloud office service, you can run the spreadsheet code from this project.",
+   "bani": "The project combines a FastAPI backend (Python) and a React frontend (web UI) and also provides an interactive command‑line interface. You choose a model provider in a setup wizard and then control the agent via the CLI or the web app.",
+   "job": "developers, AI engineers, automation builders, data analysts, founders",
+   "kahan": "Finance, fintech startups, hedge funds, personal investing platforms",
+   "kya": "Vibe‑Trading gives you a personal AI trading agent that analyzes your stock or crypto portfolio, runs backtests, and generates real‑time trading signals.",
+   "need": "If you are a retail trader or a fintech developer, first install the package with `pip install vibe-trading-ai`, configure your API key using `vibe-trading init`, and run a demo trade with `vibe-trading`. For example, you can load six months of stock data and run a backtest.",
    "plat": [
-    "Web browser",
-    "Linux",
-    "Windows",
-    "macOS"
+    "Windows laptop",
+    "Linux server",
+    "Docker",
+    "Web browser"
    ],
-   "rn": "High risk because the repository focuses on recreating open-source rewrites and clones of proprietary commercial software (question 1). Building direct replacements for commercial products can introduce intellectual property and copyright concerns. Additionally, many included apps are in early development.",
-   "type": "Open-source software suite mono-repo",
+   "rn": "Low risk because it only installs a Python package and runs local code; no script is executed directly from the internet.",
+   "type": "Personal AI trading agent with CLI and web UI",
    "win": [
-    "Requires Node.js version 22.12 or newer installed on your machine.",
-    "Clone the repository: `git clone https://github.com/HeyPuter/everything.git`",
-    "Change directory into the selected app folder: `cd everything/src/[app-name]`",
-    "Install packages: `npm install`",
-    "Launch the development server: `npm run dev`"
+    "`pip install vibe-trading-ai`",
+    "`vibe-trading init`",
+    "`vibe-trading`"
    ]
   },
   "R": {
    "and": [
-    "Android device par browser ke zariye live web demos open karke test kar sakte hain.",
-    "Local code build karne aur dev server chalane ke liye computer ya laptop ki zaroorat hoti hai."
+    "`git clone https://github.com/HKUDS/Vibe-Trading.git`",
+    "`cd Vibe-Trading`",
+    "`cp agent/.env.example agent/.env`"
    ],
-   "bani": "Aaj kal zyadatar professional software applications subscription-based aur paid proprietary format mein hote hain. Is problem ko solve karne ke liye creators ne sabhi popular software tools ke free, open-source replacements ek single monorepo (sab apps ka ek jagah code) mein rebuild karne ki koshish shuru ki hai.",
-   "job": "developers, web developers, open-source contributors, UI/UX designers, software engineers",
-   "kahan": "Web development labs, open-source software communities, educational coding projects, independent software teams",
-   "kya": "Yeh project popular proprietary desktop aur web software (jaise Microsoft Excel, Word, PowerPoint, Slack, Photoshop) ke free aur open-source alternatives scratch se banane ka mono-repository hai. Is ek repository mein alag-alag web applications ka source code shamil hai, jaise Spreadsheet, Documents, aur Presentation apps. Developers is code ko clone karke apne computer par local development server chala sakte hain aur open-source software building mein contribute kar sakte hain.",
+   "bani": "Is project mein FastAPI backend (Python) aur React frontend (web UI) ka istemal hua hai, saath hi ek interactive CLI bhi hai. Aap model provider ko setup wizard se choose kar sakte hain aur phir agent ko command line ya web app se control kar sakte hain.",
+   "job": "developers, AI engineers, automation builders, data analysts, founders",
+   "kahan": "Finance, fintech startups, hedge funds, personal investing platforms",
+   "kya": "Vibe-Trading aapko ek personal AI trading agent deta hai jo aapke stock ya crypto portfolios ko analyze karta hai, backtesting karta hai, aur real‑time trading signals generate karta hai.",
    "lang": [
     [
-     "JavaScript",
-     70.8
+     "Python",
+     88.0
     ],
     [
      "TypeScript",
-     16.0
-    ],
-    [
-     "Python",
-     6.6
-    ],
-    [
-     "HTML",
-     3.3
+     10.2
     ],
     [
      "Other",
-     3.3
+     1.8
     ]
    ],
-   "need": "Un developers aur open-source enthusiasts ke liye useful hai jo web-based office suites aur creative web apps ka internals samajhna chahte hain. Everyday example: agar aapko Google Sheets ya Excel jaisa lightweight web spreadsheet app apne browser par local run karke customize karna hai, to aap is repo ka spreadsheet source code run kar sakte hain.",
+   "need": "Agar aap ek retail trader ya fintech developer hain, to aap pehle `pip install vibe-trading-ai` chalakar package install kar sakte hain, phir `vibe-trading init` se apna API key set karen aur `vibe-trading` se ek demo trade run karen. Example: aap apne past 6 mahine ka stock data load karke backtest kar sakte hain.",
    "plat": [
-    "Web browser",
-    "Linux",
-    "Windows",
-    "macOS"
+    "Windows laptop",
+    "Linux server",
+    "Docker",
+    "Web browser"
    ],
-   "r": "high",
-   "rn": "High risk kyunki yeh project commercial software (jaise Excel, Word, Slack) ke exact open-source clones ya rewrites banata hai (sawaal 1). Popular proprietary apps ke interface aur features rewrite karne se legal issues ya copyright concerns ho sakte hain. Iske ilawa projects abhi active early development stage mein hain.",
-   "t": "infra",
-   "type": "Open-source software suite mono-repo",
+   "r": "low",
+   "rn": "Low risk kyunki sirf Python package install hota hai aur local code chalata hai; koi internet se seedha script run nahi hota.",
+   "t": "agent",
+   "type": "Personal trading AI agent with CLI and web UI",
    "win": [
-    "Node.js version 22.12 ya naya system par install hona zaroori hai.",
-    "Repository clone karein: `git clone https://github.com/HeyPuter/everything.git`",
-    "App folder mein enter karein: `cd everything/src/[app-name]`",
-    "Dependencies install karein: `npm install`",
-    "Local development server chalaayein: `npm run dev`"
+    "`pip install vibe-trading-ai`",
+    "`vibe-trading init`",
+    "`vibe-trading`"
    ]
   },
-  "archived": "2026-12-29"
+  "archived": "2026-12-30"
  },
  "HiveForensics-AI/knolo-core": {
   "EN": {
@@ -1477,69 +1467,6 @@
   },
   "archived": "2026-12-19"
  },
- "NVIDIA/NOCA": {
-  "EN": {
-   "and": [
-    "Android setup is not supported: this tool is designed for desktop and VM environments."
-   ],
-   "bani": "When AI agents control a user desktop directly, unverified actions can cause unintended system changes or data exposure. NVIDIA created NOCA to help developers and researchers evaluate computer-use agents inside isolated environments like virtual machines before deploying them to real systems.",
-   "job": "AI engineers, security researchers, automation builders, researchers, DevOps",
-   "kahan": "Used in AI safety research labs, software QA and testing labs, cybersecurity evaluation teams, and enterprise automation research units.",
-   "kya": "NVIDIA NOCA (Open Computer Agent) is an experimental research toolkit designed to run and test AI computer-use agents inside isolated target machines. It enables researchers to execute AI workflows across desktop applications, web browsers, and command terminals while enforcing strict security rules. NOCA relies on NVIDIA OpenShell to create a secure sandbox that restricts filesystem and network access for safety evaluation.",
-   "need": "This tool is useful for developers and researchers who want to study how AI agents handle real-world desktop tasks under strict safety bounds. For example, you can assign an agent to navigate a web browser and fill forms on an isolated virtual machine while monitoring every tool approval and file access log.",
-   "plat": [
-    "Linux",
-    "Virtual Machines",
-    "Terminal"
-   ],
-   "rn": "Medium risk because the AI agent executes automated actions across target desktop sessions, terminals, and web browsers (question 2). Always run experiments inside dedicated virtual machines (VMs) or sandboxes to prevent unwanted modifications to your main workstation.",
-   "type": "Computer-use AI agent and security research toolkit",
-   "win": [
-    "Please see the official README: setup commands are not provided in this excerpt."
-   ]
-  },
-  "R": {
-   "and": [
-    "Android par support nahi hai: ye desktop aur VM environments ke liye bana hai."
-   ],
-   "bani": "AI agents jab screen aur desktop ko direct control karte hain to galat actions ya bina permission file changes hone ka risk hota hai. NVIDIA ne NOCA isliye banaya taaki research teams computer-use agents ko isolated virtual environments (VMs) mein safe tarike se test aur evaluate kar sakein.",
-   "job": "AI engineers, security researchers, automation builders, researchers, DevOps",
-   "kahan": "AI research labs, cybersecurity testing teams, enterprise automation testing departments, aur cloud infrastructure safety teams mein iska use hota hai.",
-   "kya": "NVIDIA NOCA (Open Computer Agent) ek experimental research toolkit hai jo AI agents ko isolated machines par safety ke saath computer tools chalaane deta hai. Isse aap AI agents ko desktop applications, web browsers, aur terminal (command line screen) par task execute karte time test kar sakte hain. NOCA NVIDIA OpenShell sandbox ka use karta hai taaki filesystem aur network access ko strictly control kiya ja sake, jabki main target machine agent sandbox se alag rehti hai.",
-   "lang": [
-    [
-     "Python",
-     50.9
-    ],
-    [
-     "Go",
-     37.3
-    ],
-    [
-     "MDX",
-     9.9
-    ],
-    [
-     "Other",
-     1.9
-    ]
-   ],
-   "need": "Agar aap AI agents ke safety controls aur browser/desktop workflows testing par research kar rahe hain, to ye tool helpful hai. Ek real everyday example hai ki aap ek AI agent ko multi-step browser form fill karne ya desktop tool par tasks execute karne ko keh sakte hain, aur dekh sakte hain ki sandbox safety policies agent ke actions ko kaise limit karti hain.",
-   "plat": [
-    "Linux",
-    "Virtual Machines",
-    "Terminal"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki AI agent target machine ke desktop session, browser aur terminal par automated actions chala sakta hai (sawaal 2). Hamesha ise isolated Virtual Machines (VMs) ya OpenShell sandbox ke andar hi run karein taaki aapke main personal system ke files safe rahein.",
-   "t": "agent",
-   "type": "Computer-use AI agent aur security research toolkit",
-   "win": [
-    "Official README dekhein: is excerpt mein installation command nahi di gayi hai."
-   ]
-  },
-  "archived": "2026-12-26"
- },
  "NVIDIA/garak": {
   "EN": {
    "and": [
@@ -1659,6 +1586,71 @@
    ]
   },
   "archived": "2026-12-21"
+ },
+ "NVIDIA/warp": {
+  "EN": {
+   "and": [
+    "Warp does not support Android phones or tablets (it is built for desktop systems running Windows, Linux, or macOS)."
+   ],
+   "bani": "Running large-scale physics simulations in pure Python can be too slow, while writing custom C++ or CUDA code takes extra effort. NVIDIA created Warp so developers can write clean Python code that automatically compiles into high-speed GPU instructions for 3D simulation and robotics.",
+   "job": "developers, AI engineers, researchers, data analysts, robotics engineers",
+   "kahan": "Robotics labs, AI research facilities, animation studios, automotive simulation projects",
+   "kya": "NVIDIA Warp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. It takes standard Python functions and uses JIT (just-in-time compilation) to build efficient kernel code that runs on CPUs or GPUs. Its kernels are differentiable, so you can integrate them directly into machine learning pipelines like PyTorch, JAX, and Paddle.",
+   "need": "If you work on robotics, 3D geometry processing, or physics-based AI pipelines, Warp helps speed up your calculations. For example, you can calculate gravity movement for one million particles in just 20 lines of Python code.",
+   "plat": [
+    "Windows",
+    "Linux",
+    "macOS"
+   ],
+   "rn": "Low risk. Warp is an official open-source Python framework from NVIDIA. To use GPU acceleration on Windows or Linux, you need Python 3.11+, a Turing (sm_75) or newer NVIDIA GPU, and an R580 or newer driver.",
+   "type": "Python GPU simulation framework",
+   "win": [
+    "Make sure Python 3.11+ is installed and run: `pip install warp-lang`",
+    "For CUDA 13.4 acceleration, ensure you have a Turing GPU (sm_75+) and an updated NVIDIA R580 driver."
+   ]
+  },
+  "R": {
+   "and": [
+    "Warp Android phones ya tablets par support nahi karta hai (yeh desktop Windows, Linux aur macOS Apple Silicon ke liye design hai)."
+   ],
+   "bani": "Physics simulation aur robotics mein high-performance computations handle karne ke liye standard Python code slow hota hai. Complex C++/CUDA code likhne ki jagah NVIDIA ne Warp ko design kiya taaki Python developers bina manual CUDA code ke millions of objects ki 3D physics aur simulation run kar sakein.",
+   "job": "developers, AI engineers, researchers, data analysts, robotics engineers",
+   "kahan": "Robotics labs, AI research centers, game development studios, automotive physics testing",
+   "kya": "NVIDIA Warp ek Python framework hai jo physics simulation, robotics aur machine learning ke computations ko GPU par fast run karta hai. Yeh regular Python functions ko JIT (just-in-time compile: matlab execution ke time par fast machine code banana) se convert karke CPU ya GPU kernel code banata hai. Isme differentiable functions milte hain jinhe PyTorch, JAX aur Paddle jaise AI frameworks ke saath direct combine kiya ja sakta hai.",
+   "lang": [
+    [
+     "Python",
+     82.9
+    ],
+    [
+     "C++",
+     12.8
+    ],
+    [
+     "Cuda",
+     3.4
+    ],
+    [
+     "Other",
+     0.9
+    ]
+   ],
+   "need": "Agar aap robotics research, 3D geometry processing ya AI-based physics simulation par kaam karte hain, to Warp aapki help karega. Example ke liye, 1 million particles ki gravitational pull aur position movement ko sirf 20 lines ke Python code se simulate karna.",
+   "plat": [
+    "Windows",
+    "Linux",
+    "macOS"
+   ],
+   "r": "low",
+   "rn": "Low risk. Warp NVIDIA ka official open-source framework hai. Windows aur Linux par GPU acceleration ke liye Turing GPU (sm_75) ya newer GPU aur R580+ NVIDIA driver zaroori hai. Python 3.11+ ki requirement hai.",
+   "t": "infra",
+   "type": "Python GPU simulation framework",
+   "win": [
+    "Python 3.11+ check karein aur terminal par type karein: `pip install warp-lang`",
+    "CUDA 13.4 environment ke liye Turing GPU (sm_75+) aur updated NVIDIA R580 driver setup karein."
+   ]
+  },
+  "archived": "2026-12-30"
  },
  "Niko1221/Strata": {
   "EN": {
@@ -3560,6 +3552,73 @@
   },
   "archived": "2026-12-23"
  },
+ "deepseek-ai/3FS": {
+  "EN": {
+   "and": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ],
+   "bani": "AI workloads need fast and reliable storage, but existing solutions can be complex or slow. 3FS uses a disaggregated architecture (thousands of SSDs and hundreds of storage nodes) with strong consistency and a familiar file interface, so developers do not need to learn a new API.",
+   "job": "AI engineers, data scientists, developers, DevOps, researchers",
+   "kahan": "AI research labs, cloud data centers, high-performance computing clusters, large tech companies, universities",
+   "kya": "3FS is a high-performance distributed file system designed for AI training and inference workloads. It uses modern SSDs and RDMA networks to provide a shared storage layer, making it easy to access data efficiently across multiple nodes.",
+   "need": "AI engineers, data scientists, and developers building distributed training pipelines can benefit. For example, you can store your training data and checkpoints on 3FS and let multiple compute nodes access them randomly, speeding up training.",
+   "plat": [
+    "Ubuntu 24.04",
+    "Docker",
+    "Linux x86_64",
+    "Linux ARM64"
+   ],
+   "rn": "Low risk because the install does not run a script from the internet; you build from source or use the Docker environment (question 3 not applicable).",
+   "type": "High-performance distributed file system for AI training and inference workloads",
+   "win": [
+    "`docker build -f docker/Dockerfile.build-env -t 3fs-build-env:dev docker`",
+    "`docker run --rm -it -v \"$PWD\":/workspace -w /workspace 3fs-build-env:dev bash`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ],
+   "bani": "AI workloads ko fast aur reliable storage ki zarurat hoti hai, lekin existing solutions complex ya slow ho sakte hain. 3FS ek disaggregated architecture (thousands of SSDs aur hundreds of storage nodes) use karta hai, strong consistency ke saath familiar file interface deta hai, isliye developers ko naya API seekhne ki zarurat nahi.",
+   "job": "AI engineers, data scientists, developers, DevOps, researchers",
+   "kahan": "AI research labs, cloud data centers, high-performance computing clusters, large tech companies, universities",
+   "kya": "3FS ek high-performance distributed file system hai jo AI training aur inference ke liye design kiya gaya hai. Ye modern SSDs aur RDMA networks ka istemal karke shared storage layer provide karta hai, jisse aapko alag-alag nodes par data ko efficiently access karna asaan ho jata hai.",
+   "lang": [
+    [
+     "C++",
+     53.8
+    ],
+    [
+     "C",
+     32.4
+    ],
+    [
+     "Rust",
+     9.6
+    ],
+    [
+     "Other",
+     4.2
+    ]
+   ],
+   "need": "AI engineers, data scientists, aur developers jo distributed training pipelines banate hain, unke liye yeh useful hai. Ek simple example: aap apne training data aur checkpoints ko 3FS par store kar sakte hain aur multiple compute nodes se random access ke saath training speed badha sakte hain.",
+   "plat": [
+    "Ubuntu 24.04",
+    "Docker",
+    "Linux x86_64",
+    "Linux ARM64"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki install internet se seedhi script nahi chalata; aapko source se build karna hota hai ya Docker environment use karna hota hai (question 3 applicable nahi).",
+   "t": "infra",
+   "type": "High-performance distributed file system for AI training and inference workloads",
+   "win": [
+    "`docker build -f docker/Dockerfile.build-env -t 3fs-build-env:dev docker`",
+    "`docker run --rm -it -v \"$PWD\":/workspace -w /workspace 3fs-build-env:dev bash`"
+   ]
+  },
+  "archived": "2026-12-30"
+ },
  "earendil-works/pi": {
   "EN": {
    "and": [
@@ -4275,73 +4334,6 @@
   },
   "archived": "2026-12-19"
  },
- "google-gemini/demolab": {
-  "EN": {
-   "and": [
-    "System Requirements: Requires a terminal emulator like Termux on Android with Node.js.",
-    "Run the skill command in Termux: `npx skills add google-gemini/demolab --skill deep-research`",
-    "Run the plugin command inside Claude Code or CLI client: `/plugin install demolab@demolab`"
-   ],
-   "bani": "When giving complex tasks to AI coding agents, developers often have to write long prompts repeatedly to specify design rules or research procedures. The Gemini team created this set of lightweight reusable skills to solve this issue. They built and tested these skills so AI models can produce higher quality visual designs, charts, and research reports consistently.",
-   "job": "developers, web developers, AI engineers, Claude Code users, automation builders",
-   "kahan": "Web development agencies, AI research labs, content publishing, automated report building, creative design studios",
-   "kya": "This repository is a collection of creative, frontend, and experimental agent skills built by the Gemini team. It contains specialized skills such as deep-research, gemini-frontend-design, nano-banana-parallax, and research-visuals. These skills give your AI coding agent reusable design rules, parallel deep research methods, and scroll-driven 2.5D parallax website creation instructions without cluttering every prompt.",
-   "need": "If you want to build web interfaces or multi-agent research reports using AI coding assistants, this collection will help you. One everyday example is asking your coding agent to build a new landing page; applying the `gemini-frontend-design` skill lets the agent follow proven layout, typography, and visual rules automatically to write clean web code.",
-   "plat": [
-    "Claude Code",
-    "Cursor",
-    "Antigravity",
-    "OpenAI Codex",
-    "Node.js"
-   ],
-   "rn": "Low risk because this is a set of open-source prompt skills and plugins intended for standard coding agents and CLI tools. The README disclaimer notes that this is not an officially supported Google product and is not eligible for the Google OSS Vulnerability Rewards Program.",
-   "type": "AI Agent Skills & Demo Tools",
-   "win": [
-    "System Requirements: Requires Node.js installed on your computer.",
-    "To install a specific skill, run: `npx skills add google-gemini/demolab --skill deep-research`",
-    "To install in Claude Code, run: `/plugin install demolab@demolab`"
-   ]
-  },
-  "R": {
-   "and": [
-    "System Requirements: Android phone par Termux ya terminal environment ki zarurat hoti hai.",
-    "Termux mein Node.js ke saath run karein: `npx skills add google-gemini/demolab --skill deep-research`",
-    "Claude Code ya supported CLI client ke andar plugin install command run karein: `/plugin install demolab@demolab`"
-   ],
-   "bani": "AI coding agents ko jab complex tasks diye jaate hain, to unhe har baar lambe prompts mein design guidance ya research steps samjhane padte hain. Gemini team ne is problem ko solve karne ke liye lightweight reusable skills ka set banaya. Unhone in skills ko design aur test kiya taaki AI models visual designs, graphics aur research reports ko bettar quality ke saath generate kar sakein.",
-   "job": "developers, web developers, AI engineers, Claude Code users, automation builders",
-   "kahan": "Web development agencies, AI research labs, content publishing, automated report building, creative design studios",
-   "kya": "Yeh repository Gemini team ke creative, frontend aur experimental agent skills ka ek collection hai. Isme deep-research, gemini-frontend-design, nano-banana-parallax aur research-visuals jaise specialized skills shamil hain. In skills ki madad se aap apne AI coding agent ko visual design direction, parallel deep research capabilities aur scroll-driven 2.5D parallax websites banane ke guidance de sakte hain bina har prompt ko heavy banaye.",
-   "lang": [
-    [
-     "JavaScript",
-     87.5
-    ],
-    [
-     "Python",
-     12.5
-    ]
-   ],
-   "need": "Agar aap AI coding assistants ki madad se standout web interfaces ya deep research reports banana chahte hain, to yeh collection aapke kaam aayega. Iska ek everyday example hai: jab aap apne coding agent ko ek naye web app ka frontend design karne ko bolte hain, to `gemini-frontend-design` skill use karke agent automatic layout, typography aur colors ke best practices follow karke clean website code likhta hai.",
-   "plat": [
-    "Claude Code",
-    "Cursor",
-    "Antigravity",
-    "OpenAI Codex",
-    "Node.js"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki yeh open-source prompts aur skills ka collection hai jo official coding agents aur CLI tools ke saath kaam karta hai. README ke disclaimer mein bataya gaya hai ki yeh Google ka officially supported product nahi hai aur Google OSS Vulnerability Rewards Program ke under covered nahi hai.",
-   "t": "agent",
-   "type": "AI Agent Skills & Demo Tools",
-   "win": [
-    "System Requirements: Node.js computer par installed hona chahiye.",
-    "Specific skill install karne ke liye command run karein: `npx skills add google-gemini/demolab --skill deep-research`",
-    "Claude Code mein install karne ke liye run karein: `/plugin install demolab@demolab`"
-   ]
-  },
-  "archived": "2026-12-29"
- },
  "google-labs-code/stitch-skills": {
   "EN": {
    "and": [
@@ -4477,6 +4469,81 @@
    ]
   },
   "archived": "2026-12-25"
+ },
+ "google/or-tools": {
+  "EN": {
+   "and": [
+    "Direct native app installation is not provided for Android devices.",
+    "To try it in a terminal emulator app like Termux with Python set up, run: `pip install ortools`"
+   ],
+   "bani": "Calculating the best possible route, schedule, or allocation in large business operations is mathematically hard. Google created and open-sourced this fast C++ optimization suite to handle these heavy calculations. It packages multiple linear and constraint solvers into a single library accessible from popular programming languages.",
+   "job": "developers, AI engineers, automation builders, data analysts, researchers, logistics specialists",
+   "kahan": "Used in logistics companies (for route planning), manufacturing plants (for machine scheduling), e-commerce fulfillment (for item packing), and financial analysis.",
+   "kya": "Google OR-Tools is an open-source software suite designed for combinatorial optimization (solving complex math and scheduling problems with many constraints). It features specialized solvers including constraint programming (CP-SAT), linear programming (Glop, PDLP), Vehicle Routing Problem (VRP) algorithms, and graph theory tools. While written in C++, high-level wrappers are provided for Python, Java, and C# (.NET).",
+   "need": "Built for developers and analysts who need to automate complex shift schedules, supply chain routes, or resource allocations. For example, a delivery company with 50 drivers and 1,000 packages can use OR-Tools to calculate the lowest-cost delivery routes in seconds instead of spending hours on manual planning.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Python",
+    "Java",
+    "C#",
+    "C++"
+   ],
+   "rn": "Low risk because this is Google's well-established open-source optimization suite distributed via standard software registries (PyPI, NuGet, Maven). It executes mathematical solver logic locally without running unverified remote installation scripts.",
+   "type": "combinatorial optimization solver suite",
+   "win": [
+    "Open your command prompt or terminal on Windows after setting up Python.",
+    "To install the official package from PyPI, run: `pip install ortools`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android mobile devices par direct native app installation supported nahi hai.",
+    "Termux jaise terminal emulator app mein Python environment setup karke run karein: `pip install ortools`"
+   ],
+   "bani": "Logistics, delivery aur manufacturing mein sabse kam cost ya distance mein task poora karna fast calculation demand karta hai. Is problem ko solve karne ke liye Google ne apna inner C++ optimization engine open-source kar diya. Isme linear programming aur routing solvers ek sath milte hain taaki developers alag-alag languages se math problems fast solve kar sakein.",
+   "job": "developers, AI engineers, automation builders, data analysts, researchers, logistics specialists",
+   "kahan": "Logistics companies (route planning ke liye), manufacturing (machine scheduling ke liye), e-commerce (item packing ke liye), aur fintech (portfolio allocation ke liye).",
+   "kya": "Google OR-Tools ek open-source optimization suite hai jo complex mathematical decision problems aur scheduling ko solve karne ke liye algorithms deta hai. Isme constraint programming (CP-SAT), linear programming (Glop, PDLP), Vehicle Routing Problem (VRP), aur graph algorithms (shortest path, min cost flow) build-in milte hain. Ye core engine standard C++ mein likha gaya hai, aur iske official wrappers Python, Java, aur C# (.NET) mein available hain.",
+   "lang": [
+    [
+     "C++",
+     80.6
+    ],
+    [
+     "Python",
+     4.8
+    ],
+    [
+     "Java",
+     3.4
+    ],
+    [
+     "Other",
+     11.2
+    ]
+   ],
+   "need": "Is tool ki zaroorat un developers aur data analysts ko hai jo delivery routes, staff shifts ya warehouse space ko efficiently allocate karna chahte hain. Example ke liye, ek delivery app ko 50 drivers aur 1000 packages ke liye sabse kam fuel kharch hone wala route plan karna hai; OR-Tools is complex mathematical problem ko seconds mein solve kar deta hai.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Python",
+    "Java",
+    "C#",
+    "C++"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye Google ka open-source mathematical solver library hai jo standard PyPI, NuGet, aur Maven registry se install hota hai. Ye code local computer par standard algorithms run karta hai aur koi remote script follow nahi karta.",
+   "t": "infra",
+   "type": "combinatorial optimization solver suite",
+   "win": [
+    "Windows laptop par Python environment setup karne ke baad command prompt ya terminal open karein.",
+    "PyPI se official package install karne ke liye run karein: `pip install ortools`"
+   ]
+  },
+  "archived": "2026-12-30"
  },
  "google/skills": {
   "EN": {
@@ -5396,6 +5463,85 @@
   },
   "archived": "2026-12-09"
  },
+ "lusor-ai/lusor": {
+  "EN": {
+   "and": [
+    "Enable Wireless Debugging or USB debugging in your Android phone settings.",
+    "Connect the phone to your computer via ADB and start the CLI: `npx lusor-ai`",
+    "For server or cloud automation scripts, install the library: `npm install @lusor/sdk`"
+   ],
+   "bani": "Standard mobile simulators often fail when testing real-world app conditions or pre-installed software. Lusor was created to bridge this gap by allowing AI agents to interact directly with real iOS and Android devices, handling actual apps, settings screens, and complex user interface flows.",
+   "job": "developers, AI engineers, QA testers, automation builders, mobile developers",
+   "kahan": "Mobile app development teams, automated QA testing setups, software startups, and mobile cloud testing platforms.",
+   "kya": "Lusor is an open-source framework and SDK that lets AI agents (like Claude, ChatGPT, Cursor, and Codex) drive real iPhone and Android devices. It works over local Wi-Fi, USB adb, or cloud-hosted phones to scrape screens, crawl workflows, and interact directly with real mobile apps.",
+   "need": "This project is helpful for software developers and QA automation engineers who need AI to test or interact with mobile applications automatically. For example, a tester can give a prompt to read the device model and OS version from the phone's Settings app and receive the output structured in code.",
+   "plat": [
+    "Android",
+    "iOS",
+    "Mac",
+    "Cloud",
+    "Node.js"
+   ],
+   "rn": "Medium risk because this tool grants automated agents full interaction capabilities on real mobile devices (question 2). Running automated flows could accidentally modify system settings or expose personal phone data. Always review script prompts and connection settings before running.",
+   "type": "Mobile App Automation SDK and CLI tool",
+   "win": [
+    "On a Windows laptop with Node.js installed, open your command prompt.",
+    "Run the local CLI using this command: `npx lusor-ai`",
+    "To install the SDK into your JavaScript or TypeScript project, use: `npm install @lusor/sdk`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phone par Wireless Debugging ya USB debugging enable karein.",
+    "Laptop se `npx lusor-ai` run karke adb ke through phone se connect karein.",
+    "Cloud setup ya Node.js backend ke liye SDK install karein: `npm install @lusor/sdk`"
+   ],
+   "bani": "Mobile app testing aur automation ke liye basic simulators har real app flow ko run nahi kar pate. Is problem ko solve karne ke liye Lusor banaya gaya hai. Isse AI agents real mobile phones par login status, real App Store apps aur settings ke sath directly interact kar sakte hain, chahe local phone ho ya cloud setup.",
+   "job": "developers, AI engineers, QA testers, automation builders, mobile developers",
+   "kahan": "Mobile app development studios, QA testing labs, AI automation startups, aur cloud testing platforms.",
+   "kya": "Lusor ek open-source framework aur SDK hai jo AI agents (jaise Claude, ChatGPT, Cursor, Codex) ko real iPhone aur Android devices control karne deta hai. Ye local Wi-Fi, USB adb, ya cloud-hosted physical phones par real apps ke sath screen scrape, crawl aur direct touch interaction karne ki permission deta hai.",
+   "lang": [
+    [
+     "TypeScript",
+     61.4
+    ],
+    [
+     "Rust",
+     13.5
+    ],
+    [
+     "JavaScript",
+     8.0
+    ],
+    [
+     "Java",
+     7.6
+    ],
+    [
+     "Other",
+     9.5
+    ]
+   ],
+   "need": "Ye tool un developers aur QA testers ke liye useful hai jo AI se mobile apps automatically test ya crawl karwana chahte hain. Jaise ek developer apne agent ko prompt de sakta hai ki Android phone par Settings app khol kar OS version aur device model read karke text format mein return kare.",
+   "plat": [
+    "Android",
+    "iOS",
+    "Mac",
+    "Cloud",
+    "Node.js"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki yeh tool phone ka control AI agent aur scripts ko deta hai (sawaal 2). Local debugging ya cloud access ke dauran sensitive personal data ya account credentials exposed ho sakte hain. Isliye agent run karne se pehle permissions check karein aur official docs padhein.",
+   "t": "agent",
+   "type": "Mobile App Automation SDK aur CLI tool",
+   "win": [
+    "Windows laptop par Node.js install hone ke baad terminal kholein.",
+    "CLI start karne ke liye ye command chalayein: `npx lusor-ai`",
+    "Agar project SDK apne app mein add karna hai to ye command run karein: `npm install @lusor/sdk`"
+   ]
+  },
+  "archived": "2026-12-30"
+ },
  "magnitudedev/magnitude": {
   "EN": {
    "and": [
@@ -5721,79 +5867,6 @@
   },
   "archived": "2026-12-05"
  },
- "nextlevelbuilder/ui-ux-pro-max-skill": {
-  "EN": {
-   "and": [
-    "Please see the official README: this CLI tool is designed for desktop AI coding environments."
-   ],
-   "bani": "AI coding assistants often produce generic or poorly structured UI layouts because they lack specialized design rules.\n\nMade by nextlevelbuilder, this tool gives AI agents a set of 194 design rules and 80 UI styles, ensuring generated code follows proper layout, color contrast, and usability standards.",
-   "job": "developers, web developers, AI engineers, designers, Claude Code users, UI/UX designers",
-   "kahan": "Web development agencies, SaaS app design, frontend component development, indie developer projects.",
-   "kya": "This project is an AI skill and CLI tool that equips AI coding assistants (such as Claude Code, Cursor, and Windsurf) with professional UI/UX design rules. It includes 194 reasoning rules and 80 searchable UI styles so your AI helper creates visually consistent and user-friendly web interfaces. You can easily set it up using npm commands across various supported AI tools.",
-   "need": "Ideal for frontend developers and creators who want their AI code assistants to write professional-looking UI components.\n\nEveryday example: When prompting an AI to generate a pricing card component, this skill ensures the AI applies correct spacing, typography hierarchy, and accessible button designs.",
-   "plat": [
-    "Claude Code",
-    "Cursor",
-    "Windsurf",
-    "Node.js",
-    "Terminal"
-   ],
-   "rn": "Low risk. The tool is distributed as a standard npm package and editor plugin with no direct remote script downloads or unsafe execution.",
-   "type": "AI design intelligence skill and CLI tool",
-   "win": [
-    "npm install -g ui-ux-pro-max-cli",
-    "uipro init --ai claude"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: yeh CLI tool desktop AI coding environments ke liye design kiya gaya hai."
-   ],
-   "bani": "Jab developers AI se frontend code ya UI screen banwate hain, toh aksar AI plain, inconsistent, ya poor usability wala design generate karta hai.\n\nIs problem ko solve karne ke liye Made by nextlevelbuilder ne yeh project banaya hai. Ismein 194 detailed UI/UX rules aur 80 styles ka collection hai jo aapke AI assistant ko professional design decision lene mein help karta hai.",
-   "job": "developers, web developers, AI engineers, designers, Claude Code users, UI/UX designers",
-   "kahan": "Web development agencies, SaaS product development, frontend design systems, indie hacker projects.",
-   "kya": "Yeh ek AI skill aur CLI tool hai jo AI coding assistants (jaise Claude Code, Cursor, aur Windsurf) ko UI/UX design ki intelligence deta hai. Ismein 194 reasoning rules aur 80 searchable UI styles milte hain, jisse aapka AI assistant behtar frontend interfaces, design systems, aur user-friendly app layouts generate kar sakta hai. Isko CLI command `npm install -g ui-ux-pro-max-cli` se install karke alag-alag AI tools ke saath configure kiya ja sakta hai.",
-   "lang": [
-    [
-     "Python",
-     82.8
-    ],
-    [
-     "TypeScript",
-     7.6
-    ],
-    [
-     "JavaScript",
-     5.9
-    ],
-    [
-     "HTML",
-     3.4
-    ],
-    [
-     "Other",
-     0.3
-    ]
-   ],
-   "need": "Yeh un web developers aur designers ke liye useful hai jo apne AI coding workflow se high-quality UI/UX components banwana chahte hain.\n\nEveryday example: Agar aap apne dashboard ke liye modern dark-mode table banwana chahte hain, toh yeh skill aapke AI assistant ko sahi spacing, contrast, aur color rules suggest karke ek polished React component likhne mein help karega.",
-   "plat": [
-    "Claude Code",
-    "Cursor",
-    "Windsurf",
-    "Node.js",
-    "Terminal"
-   ],
-   "r": "low",
-   "rn": "Low risk. Yeh ek open-source CLI tool aur skill package hai jo standard npm registry ya editor plugin mechanism se install hota hai. Koi suspicious remote script execution nahi hai.",
-   "t": "agent",
-   "type": "AI design intelligence skill and CLI tool",
-   "win": [
-    "npm install -g ui-ux-pro-max-cli",
-    "uipro init --ai claude"
-   ]
-  },
-  "archived": "2026-12-28"
- },
  "nginx/nginx": {
   "EN": {
    "and": [
@@ -6040,6 +6113,134 @@
   },
   "archived": "2026-12-29"
  },
+ "opendatalab/MinerU": {
+  "EN": {
+   "and": [
+    "Check the HuggingFace or mineru.net demo through a web browser on your Android device."
+   ],
+   "bani": "Standard document readers often struggle with multi-column text, embedded math formulas, and visual tables. The OpenDataLab team created MinerU to solve this problem by accurately extracting structured content along with page references so AI agents can process long documents efficiently.",
+   "job": "developers, AI engineers, data analysts, researchers, automation builders",
+   "kahan": "Used in academic research labs, legal document processing, finance reporting, and automated document analysis platforms.",
+   "kya": "MinerU is an open-source tool designed to transform complex documents such as PDFs and Office files into clean Markdown or JSON for AI language models (LLMs). It performs optical character recognition (OCR) on scanned pages to extract text, tables, formulas, and images.",
+   "need": "Anyone building retrieval systems (RAG) or AI workflows that process research papers and complex manuals should try this tool. For example, you can input a scanned scientific paper to automatically extract formulas and tables into a clean Markdown format for analysis.",
+   "plat": [
+    "Python",
+    "Web app",
+    "HuggingFace"
+   ],
+   "rn": "Low risk as it is a standard open-source library installed via PyPI. Make sure to test document parsing locally before processing sensitive data.",
+   "type": "Document parsing and OCR tool",
+   "win": [
+    "After setting up Python, run `pip install mineru` in the terminal."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phone par web browser ke zariye HuggingFace ya mineru.net demo check karein."
+   ],
+   "bani": "Real-world documents mein complex layouts, multi-column text, aur math formulas hote hain jo AI models ko direct samajhne mein dikkat dete hain. OpenDataLab team ne MinerU isliye banaya taaki document processing ko efficient banaya ja sake aur clean structured output mil sake.",
+   "job": "developers, AI engineers, data analysts, researchers, automation builders",
+   "kahan": "AI research institutes, finance departments, legal documentation teams aur corporate knowledge base pipelines mein iska use hota hai.",
+   "kya": "MinerU ek open-source tool hai jo complex documents jaise PDF aur Office files ko LLM-ready Markdown aur structured JSON formats mein badalta hai. Yeh scanned images par OCR (optical character recognition) run karke text, tables, formulas aur figures ko extract karta hai.",
+   "lang": [
+    [
+     "Python",
+     78.2
+    ],
+    [
+     "JavaScript",
+     19.8
+    ],
+    [
+     "Other",
+     2.0
+    ]
+   ],
+   "need": "Agar aapko research papers, financial reports ya scanned PDFs se structured text aur tables nikalne hain, to MinerU try karein. Jaise ek multi-column academic paper se text aur math formulas extract karke markdown file banani ho, to yeh original page citations ke saath clean output deta hai.",
+   "plat": [
+    "Python",
+    "Web app",
+    "HuggingFace"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki yeh ek standard open-source library hai. Sensitive documents process karte time local environment mein testing check karein.",
+   "t": "infra",
+   "type": "Document parser aur OCR tool",
+   "win": [
+    "Python setup ke baad terminal mein `pip install mineru` command chalayein."
+   ]
+  },
+  "archived": "2026-12-30"
+ },
+ "openhackai/OpenHack": {
+  "EN": {
+   "and": [
+    "Android support is not currently available."
+   ],
+   "bani": "A system built for developers and security teams to automate manual security reviews using AI agents. It performs source code mapping to find flaws and tests live web apps inside a Docker sandbox (a safe, isolated environment) to simulate real attacks and verify security without risking your main system.",
+   "job": "security researchers, developers, AI engineers, DevOps, QA testers, pentesting specialists",
+   "kahan": "Software development companies, cybersecurity agencies, open-source communities, corporate IT departments",
+   "kya": "OpenHack is a local AI security scanner that reviews your source code and performs penetration tests (security checks) on web applications. It uses AI to find vulnerabilities (security weaknesses) and generates proof-of-concept (PoC) scripts to confirm them. All findings and history are stored locally on your machine without needing an account. You can manage everything through a browser dashboard or your terminal.",
+   "need": "If you are a developer wanting to secure your code before release or a security researcher looking to automate testing, this tool is useful. You can try running it on a local project to see if the AI identifies any security flaws (errors) that were previously overlooked by manual review.",
+   "plat": [
+    "macOS",
+    "Linux",
+    "Docker",
+    "Web browser",
+    "Terminal"
+   ],
+   "rn": "High risk because it is a security penetration testing tool and the installation runs a script directly from the internet (questions 1 and 3). The tool reads your source code and sends excerpts to AI providers for analysis. It includes telemetry that tracks installations, which can be disabled by setting `OPENHACK_TELEMETRY=0`.",
+   "type": "AI-powered security scanner and penetration testing tool",
+   "win": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run).",
+    "Windows version is not yet available while waiting for publisher signing."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android support abhi available nahi hai."
+   ],
+   "bani": "Developers aur security teams ke liye ek aisa system banaya gaya hai jo manually code check karne ke bajaye AI agents ka use karta hai. Ye tool do bade kaam karta hai: pehla, aapke code ko scan karke security issues nikalna, aur doosra, ek running web app ko Docker sandbox (ek safe isolated area) mein test karna taaki real-world attacks se bacha ja sake.",
+   "job": "security researchers, developers, AI engineers, DevOps, QA testers, pentesting specialists",
+   "kahan": "Software companies, cybersecurity firms, open-source projects, internal IT audits",
+   "kya": "OpenHack ek local AI security scanner hai jo aapke source code ko review karta hai aur web apps ki security test (pentest) karta hai. Ye tool AI ka use karke code mein vulnerabilities (security flaws) dhundta hai aur unhe confirm karne ke liye proof-of-concept (PoC) bhi banata hai. Iska saara data aapke local computer par hi rehta hai aur kisi account ki zaroorat nahi hoti. Aap ise browser dashboard ya terminal se control kar sakte hain.",
+   "lang": [
+    [
+     "TypeScript",
+     65.4
+    ],
+    [
+     "Python",
+     26.9
+    ],
+    [
+     "CSS",
+     7.1
+    ],
+    [
+     "Other",
+     0.6
+    ]
+   ],
+   "need": "Agar aap ek developer hain jo apne code ko deploy karne se pehle secure karna chahte hain, ya ek security researcher hain jo pentesting ko automate karna chahte hain, to ye tool aapke liye hai. Aap ise apne kisi purane project par chala kar dekh sakte hain ki AI koi aisi security flaw dhund pata hai jo aapne pehle miss kar di ho.",
+   "plat": [
+    "macOS",
+    "Linux",
+    "Docker",
+    "Web browser",
+    "Terminal"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki ye ek security pentesting tool hai aur iska install internet se seedhi script chalata hai (sawaal 1 aur 3). Ye tool aapke source code ko read karta hai aur AI providers ko data bhejta hai review ke liye. Ismein telemetry bhi hai jo install data bhejti hai, par aap ise `OPENHACK_TELEMETRY=0` set karke band kar sakte hain.",
+   "t": "sec",
+   "type": "AI-powered security scanner aur pentesting tool",
+   "win": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai).",
+    "Windows version abhi ready nahi hai, publisher signing ka wait ho raha hai."
+   ]
+  },
+  "archived": "2026-12-30"
+ },
  "openvinotoolkit/openvino": {
   "EN": {
    "and": [
@@ -6103,82 +6304,58 @@
   },
   "archived": "2026-12-05"
  },
- "pbakaus/impeccable": {
+ "p-e-w/heretic": {
   "EN": {
    "and": [
-    "It does not run on a phone; the coding agent runs on a computer."
+    "Please see the official README: this one is for a Windows or Linux PC, not for phones"
    ],
-   "bani": "When AI builds a page, the same old tells show up: the same font, purple gradients, cards inside cards. This project gave the agent design words and a reviewer.",
-   "job": "Frontend developers, designers, freelancers, founders.",
-   "kahan": "Web agencies, startups, product teams.",
-   "kya": "Gives a coding agent a design vocabulary: 24 commands like `polish`, `bolder`, `critique` and `audit`, plus 62 rules that catch 'generic AI-looking design'.",
-   "need": "If you tell an agent 'make it pop', it guesses. Example: `/impeccable bolder the pricing cards` gives the agent one clear job.",
+   "bani": "Big AI models often refuse some questions or flatter the user too much. Heretic uses math techniques to steer the model without expensive training, on your own gaming PC.",
+   "job": "AI engineers, researchers, AI learners, developers",
+   "kahan": "AI research labs, open-model communities",
+   "kya": "A tool that changes how a language model behaves, such as removing refusals, without retraining it.",
+   "need": "If you experiment with AI models, this shows how behavior can be changed. Example: a researcher can reduce flattery in a local model and compare the results. The README says the repo is now archived.",
    "plat": [
-    "Claude Code",
-    "Cursor",
-    "Codex CLI",
-    "Gemini CLI",
     "Windows",
-    "Mac",
-    "Linux"
+    "Linux",
+    "macOS"
    ],
-   "rn": "Low risk because none of questions 1-5 raised an issue. Still, it adds a hook (an automatic helper) that scans files the agent edits, so read the README before you install.",
-   "type": "A set of design skills (for coding agents)",
+   "rn": "Medium risk because it is built to remove safety refusals, which is a grey zone (question 5), and the repo is now archived.",
+   "type": "AI model modification tool",
    "win": [
-    "`npx impeccable install`",
-    "Reload your coding tool, then run `/impeccable init` in the agent."
+    "`pip install -U heretic-llm`",
+    "`heretic Qwen/Qwen3-4B-Instruct-2507`"
    ]
   },
   "R": {
    "and": [
-    "Phone par nahi; coding agent computer par chalta hai."
+    "Official README dekhein: ye Windows/Linux PC ke liye hai, phone ke liye nahi"
    ],
-   "bani": "AI se page banwao to har jagah wahi purane tells dikhte hain: same font, purple gradient, cards ke andar cards. Is project ne agent ko design ka vocabulary aur reviewer diya.",
-   "job": "Frontend developers, designers, freelancers, founders.",
-   "kahan": "Web agencies, startups, product teams.",
-   "kya": "Coding agent ko design ki bhasha deta hai: `polish`, `bolder`, `critique`, `audit` jaise 24 commands, aur 62 rules jo 'AI jaisa generic design' pakadte hain.",
+   "bani": "Bade AI models aksar kuch sawalon par mana kar dete hain ya zyada chaplusi karte hain. Heretic math ke tareekon se model ka behavior badalta hai, bina mehngi training ke, aapke apne gaming PC par.",
+   "job": "AI engineers, researchers, AI learners, developers",
+   "kahan": "AI research labs, open-model communities",
+   "kya": "Language model ko dobara train kiye bina uske refusals (censorship) hatane aur behavior badalne ka tool.",
    "lang": [
     [
-     "Rust",
-     32.3
-    ],
-    [
-     "JavaScript",
-     29.0
-    ],
-    [
-     "HTML",
-     27.4
-    ],
-    [
-     "TypeScript",
-     6.3
-    ],
-    [
-     "Other",
-     5.0
+     "Python",
+     100.0
     ]
    ],
-   "need": "Agent ko 'make it pop' kehne se wo guess karta hai. Example: `/impeccable bolder the pricing cards` se agent ko ek clear kaam milta hai.",
+   "need": "Agar aap AI models ke saath experiment karte hain to ye dikhata hai ki model kaise badla ja sakta hai. Example: ek researcher apne local model ki chaplusi kam karke fark check kar sakta hai. README ke hisaab se repo ab archived hai.",
    "plat": [
-    "Claude Code",
-    "Cursor",
-    "Codex CLI",
-    "Gemini CLI",
     "Windows",
-    "Mac",
-    "Linux"
+    "Linux",
+    "macOS"
    ],
-   "r": "low",
-   "rn": "Low risk kyunki isme koi sawaal 1-5 wala issue nahi mila. Phir bhi ye hook lagata hai jo agent ki edit ki hui files scan karta hai, isliye install se pehle README padh lein.",
+   "r": "med",
+   "rn": "Medium risk kyunki ye safety refusals hatane ke liye bana hai, jo grey-zone hai (sawaal 5), aur repo ab archived hai.",
    "t": "agent",
-   "type": "Design skills ka set (coding agent ke liye)",
+   "type": "AI model modification tool",
    "win": [
-    "`npx impeccable install`",
-    "Coding tool reload karein, phir agent mein `/impeccable init` chalayein."
+    "`pip install -U heretic-llm`",
+    "`heretic Qwen/Qwen3-4B-Instruct-2507`"
    ]
   },
-  "archived": "2026-11-30"
+  "archived": "2026-12-30"
  },
  "php/php-src": {
   "EN": {
@@ -7612,6 +7789,77 @@
    ]
   },
   "archived": "2026-12-07"
+ },
+ "yushui2022/Moltskin-Browser": {
+  "EN": {
+   "and": [
+    "This tool does not have an Android version; it is designed for desktop platforms (Windows x64, macOS arm64, Linux x86_64)."
+   ],
+   "bani": "Running multiple accounts or automated bots from a single browser often leads to blocks due to shared digital footprints and IP addresses. Moltskin addresses this by applying 10 C++ kernel patches to Chromium, ensuring hardware parameters and WebRTC connections remain isolated per profile.",
+   "job": "developers, AI engineers, Claude Code users, automation builders, security researchers",
+   "kahan": "Used in AI automation research, multi-account operation teams, web scraping setups, and software testing labs.",
+   "kya": "Moltskin Browser is an open-source anti-detect browser built on custom patched Chromium 159. It isolates every browser window into its own directory with distinct hardware/OS fingerprints, cookies, and proxy settings. It provides isolated environments for visual multi-account browsing and AI agents like Claude Code, Codex, Cursor, and Playwright.",
+   "need": "Anyone needing to run automated browser scripts or manage multiple isolated web profiles without cross-contamination needs this tool. For instance, an AI automation developer can use Claude Code or Playwright to run isolated tasks across different proxy profiles simultaneously.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Claude Code",
+    "Cursor"
+   ],
+   "rn": "Medium risk because fingerprint modification and proxy pooling can be used to bypass website rules or detection mechanisms (question 5). Additionally, setting it up involves executing prebuilt daemons and binary kernels.",
+   "type": "Anti-detect browser & fingerprint isolation tool",
+   "win": [
+    "Open Command Prompt or terminal on a Windows x64 laptop.",
+    "Run this command to clone the repository: `git clone https://github.com/yushui2022/Moltskin-Browser`",
+    "Please see the official README: follow `docs/AI_QUICKSTART.md` for binary installation and daemon setup steps."
+   ]
+  },
+  "R": {
+   "and": [
+    "Is tool ka koi Android app nahi hai, yeh Chromium desktop platforms (Windows x64, macOS arm64, Linux x86_64) ke liye design kiya gaya hai."
+   ],
+   "bani": "Jab aap ek hi browser se multiple accounts ya automated AI tools chalate hain, to websites browser ki fingerprint aur IP trace karke accounts block kar deti hain. Is problem ko solve karne ke liye Moltskin ko C++ kernel patches ke sath banaya gaya hai, jo WebRTC leak protection aur custom SOCKS5/HTTP proxies ke sath hardware baseline ko isolate karta hai.",
+   "job": "developers, AI engineers, Claude Code users, automation builders, security researchers",
+   "kahan": "AI research labs, web automation platforms, multi-account management environments aur software security testing environments mein use hota hai.",
+   "kya": "Moltskin Browser ek open-source anti-detect browser hai jo patched Chromium 159 par bana hai. Yeh har browser window ko alag profile directory mein chalata hai, jisse har account ko apna unique hardware, OS fingerprint, cookies aur proxy milta hai. Yeh multi-account operations aur AI agents (jaise Claude Code, Codex, Cursor aur Playwright) ke liye isolated environment banata hai.",
+   "lang": [
+    [
+     "Python",
+     82.8
+    ],
+    [
+     "JavaScript",
+     7.2
+    ],
+    [
+     "HTML",
+     5.7
+    ],
+    [
+     "Other",
+     4.3
+    ]
+   ],
+   "need": "Agar aap AI agents ke through automated browsing workflows chalate hain ya multiple web profiles isolated tarike se control karna chahte hain, to is browser ki zaroorat padti hai. Example ke liye, ek AI automation engineer Claude Code ya Playwright script ke zariye alag-alag isolated windows chalakar tasks execute kar sakta hai bina main browser fingerprint spoil kiye.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Claude Code",
+    "Cursor"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki yeh fingerprint isolation aur proxy spoofing se website anti-bot systems ko bypass karne ke liye use ho sakta hai (sawaal 5). Iske alawa background daemon aur prebuilt binaries install karne ki zaroorat hoti hai.",
+   "t": "sec",
+   "type": "Anti-detect browser & fingerprint isolation tool",
+   "win": [
+    "Windows x64 laptop par Command Prompt ya terminal open karein.",
+    "Repository ko download karne ke liye yeh command chalayein: `git clone https://github.com/yushui2022/Moltskin-Browser`",
+    "Official README dekhein: binary installation aur daemon setup ki further details ke liye `docs/AI_QUICKSTART.md` file follow karein."
+   ]
+  },
+  "archived": "2026-12-30"
  },
  "zed-industries/gpui": {
   "EN": {
