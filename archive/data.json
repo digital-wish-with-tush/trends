@@ -10794,6 +10794,196 @@
      ]
     ]
    }
+  },
+  "2026-12-30": {
+   "daily": {
+    "lbl": "Daily",
+    "src": "GitHub",
+    "upd": "2026-12-30",
+    "rows": [
+     [
+      "0x0funky/agent-sprite-forge",
+      "2.0k"
+     ],
+     [
+      "BitterSecurity/Decepticon",
+      "2.5k"
+     ],
+     [
+      "Thysrael/Horizon",
+      "1.2k"
+     ],
+     [
+      "thisnick/agent-wechat",
+      "1.9k"
+     ],
+     [
+      "shinyobjectz/raea",
+      "222"
+     ],
+     [
+      "infiniflow/ragflow",
+      "273"
+     ],
+     [
+      "Panniantong/Agent-Reach",
+      "1.7k"
+     ],
+     [
+      "mattpocock/skills",
+      "1.1k"
+     ],
+     [
+      "pbakaus/impeccable",
+      "528"
+     ],
+     [
+      "HeyPuter/everything",
+      "865"
+     ]
+    ]
+   },
+   "weekly": {
+    "lbl": "Weekly",
+    "src": "GitHub",
+    "upd": "2026-12-30",
+    "rows": [
+     [
+      "Thysrael/Horizon",
+      "6.2k"
+     ],
+     [
+      "NVIDIA/NOCA",
+      "7.3k"
+     ],
+     [
+      "kalil0321/reverse-api-engineer",
+      "7.8k"
+     ],
+     [
+      "0x0funky/agent-sprite-forge",
+      "3.2k"
+     ],
+     [
+      "hacksider/Deep-Live-Cam",
+      "3.0k"
+     ],
+     [
+      "Leonxlnx/cinetic",
+      "7.0k"
+     ],
+     [
+      "google/GNM",
+      "5.3k"
+     ],
+     [
+      "nextlevelbuilder/ui-ux-pro-max-skill",
+      "8.3k"
+     ],
+     [
+      "mlflow/mlflow",
+      "1.4k"
+     ],
+     [
+      "fastrepl/anarlog",
+      "2.9k"
+     ]
+    ]
+   },
+   "monthly": {
+    "lbl": "Monthly",
+    "src": "GitHub",
+    "upd": "2026-12-30",
+    "rows": [
+     [
+      "BitterSecurity/Decepticon",
+      "20.0k"
+     ],
+     [
+      "google-gemini/demolab",
+      "10.0k"
+     ],
+     [
+      "jesdga95/basalt",
+      "8.4k"
+     ],
+     [
+      "BaaRai/ARTEX",
+      "32.1k"
+     ],
+     [
+      "stablyai/orca",
+      "77.0k"
+     ],
+     [
+      "langbot-app/LangBot",
+      "8.5k"
+     ],
+     [
+      "openai/plugins",
+      "5.1k"
+     ],
+     [
+      "VoltAgent/awesome-design-md",
+      "18.6k"
+     ],
+     [
+      "google-gemini/gemini-skills",
+      "3.7k"
+     ],
+     [
+      "mksglu/context-mode",
+      "10.7k"
+     ]
+    ]
+   },
+   "yearly": {
+    "lbl": "Yearly",
+    "src": "Trendshift",
+    "upd": "2026-12-30",
+    "rows": [
+     [
+      "openclaw/openclaw",
+      "397.0k"
+     ],
+     [
+      "obra/superpowers",
+      "345.5k"
+     ],
+     [
+      "morluto/rea",
+      "515.4k"
+     ],
+     [
+      "NousResearch/hermes-agent",
+      "277.4k"
+     ],
+     [
+      "mattpocock/skills",
+      "360.5k"
+     ],
+     [
+      "affaan-m/ECC",
+      "331.6k"
+     ],
+     [
+      "anomalyco/opencode",
+      "237.6k"
+     ],
+     [
+      "anthropics/skills",
+      "213.5k"
+     ],
+     [
+      "msitarzewski/agency-agents",
+      "178.9k"
+     ],
+     [
+      "multica-ai/andrej-karpathy-skills",
+      "243.9k"
+     ]
+    ]
+   }
   }
  }
 }
