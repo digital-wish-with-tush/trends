@@ -933,6 +933,85 @@
   },
   "archived": "2026-12-30"
  },
+ "HeyPuter/everything": {
+  "EN": {
+   "and": [
+    "On Android, you can open and test live web application links using a mobile browser.",
+    "Building and running the source code locally requires a laptop or desktop environment."
+   ],
+   "bani": "Commercial software tools often rely on subscription models and closed codebases. To address this, the project builds free, open-source replacements for common business and creative applications inside one unified repository.",
+   "job": "developers, web developers, open-source contributors, UI/UX designers, software engineers",
+   "kahan": "Web development labs, open-source software communities, educational coding projects, independent software teams",
+   "kya": "This project is a single repository aimed at rebuilding open-source alternatives for major proprietary software applications like Excel, Word, PowerPoint, Slack, and Photoshop from scratch. It gathers multiple web tools including spreadsheets, document editors, and presentation software in one project folder. Developers can clone the repository to run app prototypes locally or contribute improvements.",
+   "need": "Useful for developers and open-source contributors interested in building browser-based office and web applications. Everyday example: if you want to inspect or run a web-based spreadsheet app locally instead of using a cloud office service, you can run the spreadsheet code from this project.",
+   "plat": [
+    "Web browser",
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "rn": "High risk because the repository focuses on recreating open-source rewrites and clones of proprietary commercial software (question 1). Building direct replacements for commercial products can introduce intellectual property and copyright concerns. Additionally, many included apps are in early development.",
+   "type": "Open-source software suite mono-repo",
+   "win": [
+    "Requires Node.js version 22.12 or newer installed on your machine.",
+    "Clone the repository: `git clone https://github.com/HeyPuter/everything.git`",
+    "Change directory into the selected app folder: `cd everything/src/[app-name]`",
+    "Install packages: `npm install`",
+    "Launch the development server: `npm run dev`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android device par browser ke zariye live web demos open karke test kar sakte hain.",
+    "Local code build karne aur dev server chalane ke liye computer ya laptop ki zaroorat hoti hai."
+   ],
+   "bani": "Aaj kal zyadatar professional software applications subscription-based aur paid proprietary format mein hote hain. Is problem ko solve karne ke liye creators ne sabhi popular software tools ke free, open-source replacements ek single monorepo (sab apps ka ek jagah code) mein rebuild karne ki koshish shuru ki hai.",
+   "job": "developers, web developers, open-source contributors, UI/UX designers, software engineers",
+   "kahan": "Web development labs, open-source software communities, educational coding projects, independent software teams",
+   "kya": "Yeh project popular proprietary desktop aur web software (jaise Microsoft Excel, Word, PowerPoint, Slack, Photoshop) ke free aur open-source alternatives scratch se banane ka mono-repository hai. Is ek repository mein alag-alag web applications ka source code shamil hai, jaise Spreadsheet, Documents, aur Presentation apps. Developers is code ko clone karke apne computer par local development server chala sakte hain aur open-source software building mein contribute kar sakte hain.",
+   "lang": [
+    [
+     "JavaScript",
+     70.8
+    ],
+    [
+     "TypeScript",
+     16.0
+    ],
+    [
+     "Python",
+     6.6
+    ],
+    [
+     "HTML",
+     3.3
+    ],
+    [
+     "Other",
+     3.3
+    ]
+   ],
+   "need": "Un developers aur open-source enthusiasts ke liye useful hai jo web-based office suites aur creative web apps ka internals samajhna chahte hain. Everyday example: agar aapko Google Sheets ya Excel jaisa lightweight web spreadsheet app apne browser par local run karke customize karna hai, to aap is repo ka spreadsheet source code run kar sakte hain.",
+   "plat": [
+    "Web browser",
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki yeh project commercial software (jaise Excel, Word, Slack) ke exact open-source clones ya rewrites banata hai (sawaal 1). Popular proprietary apps ke interface aur features rewrite karne se legal issues ya copyright concerns ho sakte hain. Iske ilawa projects abhi active early development stage mein hain.",
+   "t": "infra",
+   "type": "Open-source software suite mono-repo",
+   "win": [
+    "Node.js version 22.12 ya naya system par install hona zaroori hai.",
+    "Repository clone karein: `git clone https://github.com/HeyPuter/everything.git`",
+    "App folder mein enter karein: `cd everything/src/[app-name]`",
+    "Dependencies install karein: `npm install`",
+    "Local development server chalaayein: `npm run dev`"
+   ]
+  },
+  "archived": "2026-12-31"
+ },
  "HiveForensics-AI/knolo-core": {
   "EN": {
    "and": [
@@ -3365,65 +3444,6 @@
   },
   "archived": "2026-12-21"
  },
- "cursor/plugins": {
-  "EN": {
-   "and": [
-    "Please see the official README"
-   ],
-   "bani": "It gives Cursor's AI agents ready-made workflows in one place, so teams do not have to write their own rules from nothing. Each plugin has its own manifest (a small settings file), which keeps installing them one by one simple.",
-   "job": "developers, Cursor users, AI engineers, automation builders",
-   "kahan": "Software companies, startup dev teams, and freelancers who use Cursor for code review and CI (automatic testing).",
-   "kya": "A big folder of official plugins (add-ons) for Cursor, an AI code editor. Each plugin does one job, like reviewing code, showing docs as a canvas, or splitting a large task across many cloud agents.",
-   "need": "If you use AI in Cursor every day, repeating the same instructions gets tiring. Example: it is like having a spice box ready in the kitchen, so you do not run to the shop each time; here the review and testing steps are already prepared.",
-   "plat": [
-    "Cursor editor"
-   ],
-   "rn": "Low risk because this is Cursor's own official repo and no install-from-internet script was seen (questions 1 to 5 all answered no). Still, check what permissions each plugin asks for before you install it.",
-   "type": "A set of official plugins for the Cursor editor",
-   "win": [
-    "Please see the official README"
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein"
-   ],
-   "bani": "Cursor mein AI agents ke paas ek hi jagah par ready workflows hon, isliye har team ko apne rules zero se nahi likhne padte. Har plugin ka apna manifest (chhoti settings file) hota hai, to alag alag install karna aasan rehta hai.",
-   "job": "developers, Cursor users, AI engineers, automation builders",
-   "kahan": "Software companies, startup dev teams, freelancers jo Cursor mein code review aur CI (automatic testing) ka kaam karte hain.",
-   "kya": "Cursor (AI code editor) ke liye official plugins ka ek bada folder. Har plugin ek alag kaam karta hai, jaise code review, docs ko canvas mein dikhana, ya bade kaam ko kai cloud agents mein baantna.",
-   "lang": [
-    [
-     "TypeScript",
-     81.2
-    ],
-    [
-     "JavaScript",
-     11.2
-    ],
-    [
-     "Shell",
-     5.6
-    ],
-    [
-     "Other",
-     2.0
-    ]
-   ],
-   "need": "Agar aap Cursor mein roz AI se code likhwate hain, to har baar wahi instructions dohrana thaka deta hai. Example: jaise kitchen mein masala dabba ready ho to har baar dukaan nahi jana padta, waise yahan review aur testing ke steps pehle se taiyaar milte hain.",
-   "plat": [
-    "Cursor editor"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki ye Cursor ki official repo hai aur install mein koi internet-script nahi dikhi (sawaal 1-5 sab no). Phir bhi har plugin ko kitni permission chahiye wo install se pehle check kar lein.",
-   "t": "agent",
-   "type": "Cursor editor ke official plugins ka collection",
-   "win": [
-    "Official README dekhein"
-   ]
-  },
-  "archived": "2026-12-25"
- },
  "danieldaeschle/rusty-teams": {
   "EN": {
    "and": [
@@ -3932,6 +3952,73 @@
   },
   "archived": "2026-12-26"
  },
+ "fastrepl/anarlog": {
+  "EN": {
+   "and": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ],
+   "bani": "When you need a tool that writes and summarizes what is said in a meeting while keeping your privacy safe, Anarlog solves this with an open-source, Rust/GPUI based notepad that works entirely on your device.",
+   "job": "developers, AI engineers, automation builders, small business owners, freelancers",
+   "kahan": "tech startups, remote teams, consulting firms, education institutions",
+   "kya": "Anarlog records your meetings, transcribes audio on your computer, and stores notes in a local SQLite database, without any bot or cloud service.",
+   "need": "If you want to keep a record of remote team meetings or client calls, try this app. A simple example: after a Zoom call, the app automatically generates a transcript and summary.",
+   "plat": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "rn": "Low risk because the application runs locally, stores data only on your device, and does not require external accounts or internet-based script execution.",
+   "type": "Local-first AI notepad for meetings with on-device transcription",
+   "win": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ],
+   "bani": "Meeting ke dauran aapko ek tool chahiye jo aapki baatein likhe aur summarize kare, lekin aapki privacy safe rahe. Anarlog ye problem solve karta hai ek open-source, Rust/GPUI based notepad se jo aapke device par hi kaam karta hai.",
+   "job": "developers, AI engineers, automation builders, small business owners, freelancers",
+   "kahan": "tech startups, remote teams, consulting firms, education institutions",
+   "kya": "Anarlog aapke meetings ko record karta hai, audio ko local machine pe transcribe karta hai, aur notes ko SQLite database mein store karta hai, bina koi bot ya cloud service ke.",
+   "lang": [
+    [
+     "Rust",
+     72.9
+    ],
+    [
+     "TypeScript",
+     10.8
+    ],
+    [
+     "PLpgSQL",
+     5.8
+    ],
+    [
+     "MDX",
+     4.0
+    ],
+    [
+     "Other",
+     6.5
+    ]
+   ],
+   "need": "Aapko agar remote team meetings ya client calls ka record rakhna ho, to is app ko try karein. Ek simple example: ek Zoom call ke baad, app automatically transcript aur summary generate karta hai.",
+   "plat": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk because the application runs locally, stores data only on your device, and does not require external accounts or internet-based script execution.",
+   "t": "device",
+   "type": "Local-first AI notepad for meetings with on-device transcription",
+   "win": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2026-12-31"
+ },
  "firecrawl/firecrawl": {
   "EN": {
    "and": [
@@ -4334,6 +4421,65 @@
   },
   "archived": "2026-12-19"
  },
+ "google-gemini/gemini-skills": {
+  "EN": {
+   "and": [
+    "On Android inside a Termux terminal with Node.js installed, run: `npx skills add google-gemini/gemini-skills --skill gemini-api-dev`",
+    "Inside a mobile terminal running Claude Code CLI, run: `/plugin install gemini-skills@gemini-skills`"
+   ],
+   "bani": "Large Language Models (LLMs) have fixed training data while software libraries change quickly, causing AI assistants to write deprecated API calls. To fix this gap, the Google team created this skills repository. It provides up-to-date context and best practice guidelines to coding assistants, improving Gemini code generation accuracy up to 96% with Gemini 3.1 Pro.",
+   "job": "developers, AI engineers, Claude Code users, automation builders",
+   "kahan": "Software development firms, AI automation startups, multi-modal app studios (real-time audio and video apps), and cloud engineering teams.",
+   "kya": "This project is a collection of pre-built skills designed to give AI coding assistants (such as Claude Code, Cursor, or Antigravity) updated context about the Gemini API, SDKs, and development best practices. It includes modules like gemini-api-dev, gemini-api-cli, gemini-embeddings-rag, and gemini-live-api-dev. These skills teach your AI tool how to write accurate code for text generation, real-time audio/video streaming, vector search (RAG) stores, and shell commands.",
+   "need": "If you build AI applications using the Gemini API and your AI editor produces outdated code patterns, you should try this repo. For example, loading these skills into your coding assistant allows it to instantly generate proper code for live audio streaming, vector search retrieval, or image generation without guessing syntax.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Antigravity",
+    "OpenAI Codex",
+    "Node.js"
+   ],
+   "rn": "Low risk because this is a standard collection of prompt/context skills and uses safe package manager install steps. Note that as stated in the README disclaimer, this is not an officially supported Google product and is not eligible for vulnerability rewards. You must set up your own Gemini API key before executing generated scripts.",
+   "type": "A collection of Gemini API skills for AI coding tools",
+   "win": [
+    "To install a specific skill in a Node.js environment, run: `npx skills add google-gemini/gemini-skills --skill gemini-api-dev`",
+    "To add the plugin directly inside Claude Code, run: `/plugin install gemini-skills@gemini-skills`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phone ya tablet par Termux terminal mein Node.js ke sath skill install karne ke liye run karein: `npx skills add google-gemini/gemini-skills --skill gemini-api-dev`",
+    "Mobile command line environment mein Claude Code CLI par setup karne ke liye run karein: `/plugin install gemini-skills@gemini-skills`"
+   ],
+   "bani": "Large Language Models (LLMs) ka knowledge static hota hai aur software development bahut fast change hota hai, jisse AI assistants aksar purane API formats ya purane SDK methods use kar lete hain. Is problem ko solve karne ke liye Google team ne ye skills repo banaya hai jo coding assistants ko latest Gemini 3.1 Pro aur Gemini 3 Flash API standards aur best practices ka updated context deta hai, jisse generated code accuracy 96% tak pahunch sakti hai.",
+   "job": "developers, AI engineers, Claude Code users, automation builders",
+   "kahan": "Software development firms, AI automation startups, multi-modal app studios (real-time voice aur video tools), aur cloud backend teams.",
+   "kya": "Ye project AI coding assistants (jaise Claude Code, Cursor, ya Antigravity) ko Gemini API, SDKs aur coding best practices ki taaza jaankari dene ke liye skills ka ek official-style collection hai. Isme gemini-api-dev, gemini-api-cli, gemini-embeddings-rag, aur gemini-live-api-dev jaise modules milte hain. Ye skills aapke AI tool ko text generation, real-time audio/video streaming, vector search (RAG) stores, aur CLI commands ka sahi code likhna sikhate hain.",
+   "lang": [
+    [
+     "Python",
+     100.0
+    ]
+   ],
+   "need": "Agar aap Gemini API ka istemal karke AI applications bana rahe hain aur aapka coding agent galat ya outdated code generate kar raha hai, to aapko is library ki zarurat hai. Ek practical example: jaise ek automated coding assistant ko latest API documentation ka card dena taaki wo multi-turn chat, file search, ya audio transcription ke liye ek baar mein sahi code likh sake.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Antigravity",
+    "OpenAI Codex",
+    "Node.js"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye ek standard prompt aur instruction skills collection hai jo safe package manager commands use karta hai. Dhyaan rakhein ki README disclaimer ke anusar ye Google ka official product nahi hai aur vulnerability rewards ke liye eligible nahi hai. Code test karne se pehle apni Gemini API keys configure karna zaroori hai.",
+   "t": "agent",
+   "type": "AI coding tools ke liye Gemini API skills ka collection",
+   "win": [
+    "Node.js environment mein specific skill add karne ke liye command run karein: `npx skills add google-gemini/gemini-skills --skill gemini-api-dev`",
+    "Claude Code terminal assistant mein plugin attach karne ke liye ye command chalayein: `/plugin install gemini-skills@gemini-skills`"
+   ]
+  },
+  "archived": "2026-12-31"
+ },
  "google-labs-code/stitch-skills": {
   "EN": {
    "and": [
@@ -4469,6 +4615,69 @@
    ]
   },
   "archived": "2026-12-25"
+ },
+ "google/GNM": {
+  "EN": {
+   "and": [
+    "Android environment support is not detailed in the official repository. Please see the official README."
+   ],
+   "bani": "Accurately representing 3D human heads and expressions in computer graphics and AI requires complex modeling. Google created GNM as an open-source ecosystem under the Apache 2.0 license to provide high-fidelity 3D human head models and vision perception tools for researchers and creators.",
+   "job": "AI engineers, researchers, content creators, 3D vision developers",
+   "kahan": "VFX animation studios, gaming studios, AI research labs, augmented reality (AR) applications",
+   "kya": "GNM (Generative aNthropometric Model) is an open-source 3D human head model and computer vision framework by Google. It provides detailed statistical 3D geometry of human heads, offering fine-grained control over identity, facial expressions, and head pose. The model includes internal features such as eyeballs, teeth, and tongue, supporting backends like NumPy, JAX, PyTorch, and TensorFlow for 3D face fitting and monocular mesh prediction.",
+   "need": "3D animators, AI researchers, and computer vision developers who need to reconstruct 3D head meshes from single images should try this repository. Everyday example: turning a standard portrait photo into an editable 3D head mesh with custom expression controls.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Python"
+   ],
+   "rn": "Low risk because it is an open-source library from Google under the Apache 2.0 permissive license. Note that it requires Python 3.12+ and system dependencies like LLVM for Mitsuba 3D rendering and ffmpeg for video I/O.",
+   "type": "3D parametric human head model and computer vision prediction toolkit",
+   "win": [
+    "Create a Python 3.12+ virtual environment: `mamba create -n gnm python=3.12`",
+    "Activate the environment: `mamba activate gnm`",
+    "Install the Windows LLVM prerequisite: `mamba install -n gnm -c conda-forge libllvm-c19`",
+    "Or run the Windows LLVM installer: `winget install -e --id LLVM.LLVM`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android mobile environment support official README mein detailed nahi hai. Official README dekhein."
+   ],
+   "bani": "Computer vision aur graphics mein realistic human head representation complex hoti hai, kyunki identity, expression, aur internal anatomical features ko accurately align karna mushkil hota hai. Google ne GNM ecosystem ko open-source Apache 2.0 license par build kiya hai taaki researchers aur developers high-quality 3D face models ko apne AI applications mein integrate kar sakein.",
+   "job": "AI engineers, researchers, content creators, 3D vision developers",
+   "kahan": "VFX animation studios, game development, AI research labs, augmented reality (AR) apps",
+   "kya": "GNM (Generative aNthropometric Model) Google ka open-source 3D human head model aur perception framework hai. Yeh tool human head aur face ki high-fidelity statistical 3D geometry represent karta hai, jisme identity, facial expressions, aur head pose ko alag-alag control kiya ja sakta hai. Isme internal anatomy jaise eyeballs, teeth, aur tongue bhi built-in hai. Developers NumPy, JAX, PyTorch, aur TensorFlow backends ke sath single image se 3D head prediction aur fitting perform kar sakte hain.",
+   "lang": [
+    [
+     "Python",
+     96.1
+    ],
+    [
+     "Jupyter Notebook",
+     3.9
+    ]
+   ],
+   "need": "AI engineers, 3D animators, aur vision researchers ke liye yeh tool helpful hai jo 2D images se realistic 3D face mesh reconstruct karna chahte hain. Everyday example: kisi single photo se precise 3D head avatar generate karna aur uske expression modify karna.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows",
+    "Python"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki yeh Google ka official permissive Apache 2.0 open-source code release hai. System requirement ke tor par Python 3.12+ ki zaroorat hai. Mitsuba renderer aur video generation features ke liye LLVM aur ffmpeg system environment mein properly set hona chahiye.",
+   "t": "media",
+   "type": "3D parametric human head model aur computer vision prediction toolkit",
+   "win": [
+    "Python 3.12+ virtual environment banayein: `mamba create -n gnm python=3.12`",
+    "Environment activate karein: `mamba activate gnm`",
+    "Windows LLVM prerequisite install karein: `mamba install -n gnm -c conda-forge libllvm-c19`",
+    "Ya Windows LLVM installer execute karein: `winget install -e --id LLVM.LLVM`"
+   ]
+  },
+  "archived": "2026-12-31"
  },
  "google/or-tools": {
   "EN": {
@@ -5733,6 +5942,148 @@
   },
   "archived": "2026-12-07"
  },
+ "mksglu/context-mode": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "When a coding agent reads files or runs commands, every result fills its limited memory. This plugin runs that work in a sandbox, keeps the full output in a local SQLite (small database) on your machine, and hands the agent only the part it asks for.",
+   "job": "developers, Claude Code users, AI engineers, automation builders",
+   "kahan": "Software teams, freelancers and people learning AI coding. The README says it supports 11 coding agents.",
+   "kya": "A free local plugin that keeps tool output out of a coding agent's context window (its short-term memory).",
+   "need": "In long coding sessions the agent's memory fills up and it starts forgetting. Example: instead of pasting a huge error log, the agent gets just the 10 useful lines, so the session lasts longer.",
+   "plat": [
+    "Claude Code",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "Low risk because it installs with official plugin commands and keeps data on your machine. Note: the licence is ELv2 (source-available), and the Gateway is a separate paid hosted service.",
+   "type": "Coding agent plugin",
+   "win": [
+    "Needs Node 24.15.0 or newer; on Windows also Git for Windows",
+    "`claude plugin marketplace add mksglu/context-mode`",
+    "`claude plugin install context-mode@context-mode`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Coding agent jab files padhta ya commands chalata hai, to har result uski limited yaad (context window) mein bhar jata hai. Yeh plugin wo kaam sandbox mein chalata hai, poora output apne computer par SQLite (chhota local database) mein rakhta hai, aur agent ko sirf zaroori hissa deta hai.",
+   "job": "developers, Claude Code users, AI engineers, automation builders",
+   "kahan": "Software teams, freelancers aur AI-coding seekhne wale. README ke hisaab se 11 coding agents ke liye hai.",
+   "kya": "Free local plugin jo coding agent ke tool output ko context window se bahar rakhta hai.",
+   "lang": [
+    [
+     "JavaScript",
+     55.6
+    ],
+    [
+     "TypeScript",
+     39.0
+    ],
+    [
+     "HTML",
+     4.8
+    ],
+    [
+     "Other",
+     0.6
+    ]
+   ],
+   "need": "Lambe coding session mein agent ki yaad jaldi bhar jati hai aur wo purani baatein bhoolne lagta hai. Example: ek bade project ka error log agent ko pura dene ke bajay sirf kaam ki 10 lines milti hain, to session der tak chalta hai.",
+   "plat": [
+    "Claude Code",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki install official plugin commands se hota hai aur data aapki machine par rehta hai. Dhyan rahe: license ELv2 hai (source-available), aur Gateway alag paid hosted service hai.",
+   "t": "agent",
+   "type": "Coding agent plugin",
+   "win": [
+    "Node 24.15.0 ya naya chahiye; Windows par Git for Windows bhi",
+    "`claude plugin marketplace add mksglu/context-mode`",
+    "`claude plugin install context-mode@context-mode`"
+   ]
+  },
+  "archived": "2026-12-31"
+ },
+ "mlflow/mlflow": {
+  "EN": {
+   "and": [
+    "MLflow is typically hosted on a server or cloud computer rather than directly on a mobile device.",
+    "Access your hosted MLflow dashboard from your Android phone's web browser to review logs and traces."
+   ],
+   "bani": "Building AI applications requires keeping track of prompts, evaluating responses, and managing API costs across different models. MLflow was created as a unified platform so engineering teams can handle tracing, model evaluation, and monitoring in one place.",
+   "job": "AI engineers, developers, DevOps, data analysts, AI learners",
+   "kahan": "Software development firms, enterprise IT teams, AI startups, and cloud infrastructure operations handling live AI deployments.",
+   "kya": "MLflow is an open-source platform designed to debug, evaluate, monitor, and optimize AI models, LLMs (Large Language Models), and AI agents. It provides built-in tools for prompt management, prompt optimization, execution tracing, and an AI Gateway for controlling costs and managing access.",
+   "need": "Anyone developing LLM applications or deploying machine learning models to production can use MLflow. For example, if you are building a customer support bot and want to test which prompt version produces better answers while keeping token costs low, MLflow lets you run evaluations and track costs automatically.",
+   "plat": [
+    "Python",
+    "Docker",
+    "Kubernetes",
+    "Web app",
+    "Cloud"
+   ],
+   "rn": "Low risk. This is a popular open-source platform that can be self-hosted on your own infrastructure using Docker or Kubernetes. Ensure you configure proper authentication when exposing the dashboard over a network.",
+   "type": "Open-source AI engineering and LLMOps platform",
+   "win": [
+    "Ensure Python 3.8+ is installed on your Windows laptop.",
+    "Open Command Prompt or PowerShell and run: `pip install mlflow`",
+    "Launch the user interface by running: `mlflow ui` in your terminal and open the local web link."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phone par MLflow server directly chalane ke bajaye cloud ya PC par host kiya jata hai.",
+    "Phone ke web browser (Chrome/Firefox) se apne hosted MLflow dashboard URL ko open karke monitor karein."
+   ],
+   "bani": "AI tools aur LLM apps banate time prompts ko track karna, outputs ko check karna aur server costs control karna mushkil hota hai. MLflow is problem ko solve karne ke liye banaya gaya hai taaki teams ek hi place par tracing, prompt management, evaluation aur monitoring kar sakein.",
+   "job": "AI engineers, developers, DevOps, data analysts, AI learners",
+   "kahan": "Software companies, AI research labs, enterprise IT departments, aur cloud infrastructure teams mein jahan production-grade AI systems run hote hain.",
+   "kya": "MLflow ek open-source platform hai jo AI models, LLMs (Large Language Models), aur AI agents ko build, test aur monitor karne mein help karta hai. Isme aap apne AI workflow ki performance trace kar sakte hain, prompts optimize kar sakte hain, aur AI Gateway ke through cost aur access controls manage kar sakte hain.",
+   "lang": [
+    [
+     "Python",
+     57.7
+    ],
+    [
+     "TypeScript",
+     35.8
+    ],
+    [
+     "JavaScript",
+     5.3
+    ],
+    [
+     "Other",
+     1.2
+    ]
+   ],
+   "need": "Agar aap LLM applications ya machine learning models production mein chala rahe hain, to MLflow aapke kaam aayega. Example ke liye, agar aap ek chatbot app ke alag-alag prompts aur unki API costs compare karna chahte hain, to MLflow tracing aur prompt management se direct detailed reports deta hai.",
+   "plat": [
+    "Python",
+    "Docker",
+    "Kubernetes",
+    "Web app",
+    "Cloud"
+   ],
+   "r": "low",
+   "rn": "Low risk. Ye ek fully open-source tool hai jise aap apne Docker ya Kubernetes server par self-host kar sakte hain. System resources aur API keys handle karte time basic security access control set karke rakhein.",
+   "t": "infra",
+   "type": "Open-source AI engineering and LLMOps platform",
+   "win": [
+    "Python environment (Python 3.8+) apne Windows laptop par ready karein.",
+    "Command Prompt ya PowerShell khol kar pip install command chalayein: `pip install mlflow`",
+    "Server run karne ke liye terminal mein type karein: `mlflow ui` aur browser mein demo dekhein."
+   ]
+  },
+  "archived": "2026-12-31"
+ },
  "mvanhorn/last30days-skill": {
   "EN": {
    "and": [
@@ -6112,65 +6463,6 @@
    ]
   },
   "archived": "2026-12-29"
- },
- "opendatalab/MinerU": {
-  "EN": {
-   "and": [
-    "Check the HuggingFace or mineru.net demo through a web browser on your Android device."
-   ],
-   "bani": "Standard document readers often struggle with multi-column text, embedded math formulas, and visual tables. The OpenDataLab team created MinerU to solve this problem by accurately extracting structured content along with page references so AI agents can process long documents efficiently.",
-   "job": "developers, AI engineers, data analysts, researchers, automation builders",
-   "kahan": "Used in academic research labs, legal document processing, finance reporting, and automated document analysis platforms.",
-   "kya": "MinerU is an open-source tool designed to transform complex documents such as PDFs and Office files into clean Markdown or JSON for AI language models (LLMs). It performs optical character recognition (OCR) on scanned pages to extract text, tables, formulas, and images.",
-   "need": "Anyone building retrieval systems (RAG) or AI workflows that process research papers and complex manuals should try this tool. For example, you can input a scanned scientific paper to automatically extract formulas and tables into a clean Markdown format for analysis.",
-   "plat": [
-    "Python",
-    "Web app",
-    "HuggingFace"
-   ],
-   "rn": "Low risk as it is a standard open-source library installed via PyPI. Make sure to test document parsing locally before processing sensitive data.",
-   "type": "Document parsing and OCR tool",
-   "win": [
-    "After setting up Python, run `pip install mineru` in the terminal."
-   ]
-  },
-  "R": {
-   "and": [
-    "Android phone par web browser ke zariye HuggingFace ya mineru.net demo check karein."
-   ],
-   "bani": "Real-world documents mein complex layouts, multi-column text, aur math formulas hote hain jo AI models ko direct samajhne mein dikkat dete hain. OpenDataLab team ne MinerU isliye banaya taaki document processing ko efficient banaya ja sake aur clean structured output mil sake.",
-   "job": "developers, AI engineers, data analysts, researchers, automation builders",
-   "kahan": "AI research institutes, finance departments, legal documentation teams aur corporate knowledge base pipelines mein iska use hota hai.",
-   "kya": "MinerU ek open-source tool hai jo complex documents jaise PDF aur Office files ko LLM-ready Markdown aur structured JSON formats mein badalta hai. Yeh scanned images par OCR (optical character recognition) run karke text, tables, formulas aur figures ko extract karta hai.",
-   "lang": [
-    [
-     "Python",
-     78.2
-    ],
-    [
-     "JavaScript",
-     19.8
-    ],
-    [
-     "Other",
-     2.0
-    ]
-   ],
-   "need": "Agar aapko research papers, financial reports ya scanned PDFs se structured text aur tables nikalne hain, to MinerU try karein. Jaise ek multi-column academic paper se text aur math formulas extract karke markdown file banani ho, to yeh original page citations ke saath clean output deta hai.",
-   "plat": [
-    "Python",
-    "Web app",
-    "HuggingFace"
-   ],
-   "r": "low",
-   "rn": "Low risk kyunki yeh ek standard open-source library hai. Sensitive documents process karte time local environment mein testing check karein.",
-   "t": "infra",
-   "type": "Document parser aur OCR tool",
-   "win": [
-    "Python setup ke baad terminal mein `pip install mineru` command chalayein."
-   ]
-  },
-  "archived": "2026-12-30"
  },
  "openhackai/OpenHack": {
   "EN": {
@@ -6998,83 +7290,6 @@
   },
   "archived": "2026-12-23"
  },
- "sergebulaev/linkedin-skills": {
-  "EN": {
-   "and": [
-    "Android phone and tablet support:",
-    "These tools are designed to run in desktop CLI environments (Claude Code, Codex) or browser windows.",
-    "On Android devices, you can access these plugins through the Claude.ai web interface.",
-    "Using terminal-based skills requires a desktop computer.",
-    "A paid Claude plan with code execution enabled is required for web plugins.",
-    "Please see the official README for exact web customization instructions."
-   ],
-   "bani": "Maintaining an active LinkedIn profile without relying on robotic-sounding text is difficult for many users. Traditional automation tools often post directly, which can harm personal account credibility. Creative Content Crafts created this open-source bundle to help people draft tailored posts inside terminal agents or web AI platforms without writing code, keeping full approval control over every post.",
-   "job": "content creators, marketers, AI engineers, founders, freelancers, social media managers",
-   "kahan": "Social media marketing agencies, personal branding firms, startup marketing teams, B2B sales automation desks, and corporate communications departments.",
-   "kya": "This repository provides 12 specialized skills (guided AI prompt patterns) designed for Claude Code, Codex CLI, Claude Desktop, and the Claude.ai web platform. It helps write engaging LinkedIn posts, remove obvious AI writing patterns, analyze feed activity, and craft thoughtful comments. It operates on a strict human-in-the-loop system that drafts content and waits for manual approval before posting.",
-   "need": "This is helpful for content creators, marketers, and founders looking to speed up content drafting while keeping their natural writing style. Everyday example: When sharing a launch update, you can ask the skill to refine your draft into a clear story. You can run `python3 scripts/selftest.py` to verify which external helper services are connected before finalizing text.",
-   "plat": [
-    "Claude Code",
-    "Codex CLI",
-    "Claude.ai",
-    "Claude Desktop",
-    "Windows",
-    "Mac"
-   ],
-   "rn": "Medium risk because using third-party scrapers (like Apify, Publora, or Pixfaro) or automated platform interactions can conflict with LinkedIn terms of service (question 5). Heavy automated scraping or activity might lead to temporary platform restrictions. Keep API keys secure inside environment variables.",
-   "type": "Claude Code and Codex plugin bundle for LinkedIn content creation",
-   "win": [
-    "Codex CLI installation command:",
-    "`codex plugin marketplace add sergebulaev/linkedin-skills`",
-    "`codex plugin add linkedin-skills@linkedin-skills`",
-    "Steps for local clone and verification:",
-    "`git clone https://github.com/sergebulaev/linkedin-skills.git`",
-    "`python3 scripts/selftest.py`"
-   ]
-  },
-  "R": {
-   "and": [
-    "Android phone aur tablet support:",
-    "Yeh tools primarily desktop CLI (Claude Code, Codex) aur web browser interface par chalne ke liye bane hain.",
-    "Android devices par aap Claude.ai web interface ke through in plugins ko activate kar sakte hain.",
-    "Terminal based skills use karne ke liye computer required hai.",
-    "Claude.ai account mein paid plan aur code execution feature active hone chahiye.",
-    "Official README dekhein exact web customization instructions ke liye."
-   ],
-   "bani": "LinkedIn content create karte time regular engagement maintain karna aur synthetic AI text voice se bachna mushkil hota hai. Kai automation scripts without user review posting start kar deti hain. Creative Content Crafts ne yeh set isliye banaya taaki terminal ya browser agent ke zaraye clean content draft kiya ja sake. Main purpose post quality aur user approval workflow secure rakhna hai.",
-   "job": "content creators, marketers, AI engineers, founders, freelancers, social media managers",
-   "kahan": "Social media marketing agencies, personal branding consultants, startup marketing teams, B2B sales automation desks, aur corporate communications departments.",
-   "kya": "Yeh 12 specialized skills ka ek collection hai jo Claude Code, Codex, Claude Desktop, aur Claude.ai web par kaam karta hai. Iski madad se aap natural sound karne wale LinkedIn posts draft kar sakte hain, repetitive AI style text ko clean kar sakte hain, feed patterns read kar sakte hain, aur post engagement increase karne ke liye detailed comments bana sakte hain. Yeh workflow approve-before-publish format par chalta hai, jisse content review ke bina auto-post nahi hota.",
-   "lang": [
-    [
-     "Python",
-     100.0
-    ]
-   ],
-   "need": "Yeh tools digital marketers, founders, aur personal brand build karne wale professionals ke liye useful hain. Everyday example: Agar aap apne naye feature ka product post draft kar rahe hain, to AI skill hook line improve kar sakti hai aur dull words remove kar sakti hai. Command-line test `python3 scripts/selftest.py` se aap direct dekh sakte hain konsi features ready hain.",
-   "plat": [
-    "Claude Code",
-    "Codex CLI",
-    "Claude.ai",
-    "Claude Desktop",
-    "Windows",
-    "Mac"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki third-party tools (jaise Apify, Publora, Pixfaro) aur automated LinkedIn scraping se platform terms of service ka issue ho sakta hai (sawaal 5). High volume automation ya scraping se account flag hone ka risk rehta hai. Third-party API keys ko environment variables mein secure rakhein.",
-   "t": "agent",
-   "type": "Claude Code aur Codex plugin bundle LinkedIn content creation ke liye",
-   "win": [
-    "Codex CLI installation command:",
-    "`codex plugin marketplace add sergebulaev/linkedin-skills`",
-    "`codex plugin add linkedin-skills@linkedin-skills`",
-    "Local clone aur verify karne ke steps:",
-    "`git clone https://github.com/sergebulaev/linkedin-skills.git`",
-    "`python3 scripts/selftest.py`"
-   ]
-  },
-  "archived": "2026-12-29"
- },
  "shanraisshan/claude-code-best-practice": {
   "EN": {
    "and": [
@@ -7135,6 +7350,71 @@
    ]
   },
   "archived": "2026-12-27"
+ },
+ "shinyobjectz/raea": {
+  "EN": {
+   "and": [
+    "Please see the official README: this application is not designed for Android devices; it only supports desktop platforms."
+   ],
+   "bani": "Standard video editing programs are hard for AI models to operate because they rely on clicking complex interface buttons. Content creators needed an engine where visual scenes are generated directly from code. The creators built Raea using Rust and Bevy to turn web code (React and TypeScript) into rendered video clips, interactive 3D spaces, and motion graphics.",
+   "job": "content creators, AI engineers, video editors, 3D artists, game developers, Claude Code users",
+   "kahan": "Video production studios, game design shops, social media marketing teams, digital media projects",
+   "kya": "Raea is a video, 3D, and motion graphics render engine designed to work with AI agents like Claude or ChatGPT using React and TypeScript. You give text prompts in a chat interface, and the AI writes code that renders graphics using your computer's graphics processor (GPU). It includes a timeline editor, 3D scene walk-throughs, and local file indexing.",
+   "need": "This tool helps content creators, AI engineers, and video editors automate visual media creation without using manual editing software. It saves hours of manual timeline positioning by letting AI agents handle rendering. For example, you can prompt your AI to build an animated logo intro, and the agent writes the layout code and renders the final video clip directly on your machine.",
+   "plat": [
+    "macOS",
+    "Windows",
+    "Linux",
+    "Claude Code"
+   ],
+   "rn": "Medium risk because the installation script executes directly from the web (question 3). The engine is currently experimental and reported as unstable on Linux and Windows platforms.",
+   "type": "Render engine and video editing workspace for AI agents",
+   "win": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Android phones aur tablets ke liye yeh app nahi hai, yeh srf desktop operating systems ko support karti hai."
+   ],
+   "bani": "Traditional video editing aur 3D design tools ko AI ke zariye automatically handle karna mushkil hota hai kyunki unka workflow heavy UI buttons par nirbhar karta hai. Creators aur developers ko aisa rendering tool chahiye tha jo pure code se chale. Developers ne Rust aur Bevy engine ka use karke Raea banaya, jo React aur TypeScript code ko high-speed 3D visuals aur video clips mein render karta hai.",
+   "job": "content creators, AI engineers, video editors, 3D artists, game developers, Claude Code users",
+   "kahan": "Video production studios, game development labs, social media marketing agencies, media automation projects",
+   "kya": "Raea ek 3D, video aur game rendering engine hai jise AI agents (jaise Claude ya ChatGPT) React aur TypeScript code likh kar control karte hain. Aap chat box mein AI ko instruction dete hain, AI code generate karke aapke computer ke graphics processor (GPU) par render karta hai. Isme timelines edit karne, 3D scenes mein move karne aur files search karne ke features maujood hain.",
+   "lang": [
+    [
+     "TypeScript",
+     47.2
+    ],
+    [
+     "Rust",
+     33.8
+    ],
+    [
+     "JavaScript",
+     9.5
+    ],
+    [
+     "Other",
+     9.5
+    ]
+   ],
+   "need": "Yeh tool un content creators, AI developers aur video editors ke liye useful hai jo text prompts se directly customized video, animations ya 3D game scenes create karna chahte hain. Isse aap manual editing ka time bacha kar automated visual content bana sakte hain. Example: Aap agent se keh sakte hain ki ek moving 3D product showcase video banaye, aur agent timeline aur 3D camera angles React code se khud prepare karega.",
+   "plat": [
+    "macOS",
+    "Windows",
+    "Linux",
+    "Claude Code"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki setup script internet se direct execute hoti hai (sawaal 3). Project abhi early stage mein unstable hai, khas karke Windows aur Linux systems par.",
+   "t": "media",
+   "type": "AI agents ke liye 3D aur video render engine",
+   "win": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2026-12-31"
  },
  "shiyu-coder/Kronos": {
   "EN": {
