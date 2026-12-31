@@ -1298,65 +1298,6 @@
   },
   "archived": "2026-12-19"
  },
- "KeygraphHQ/shannon": {
-  "EN": {
-   "and": [
-    "The README gives no Android install steps; it is a command-line tool that needs Docker and Node.js.",
-    "Please see the official README."
-   ],
-   "bani": "Security testing is slow and costly. Shannon automates reading code, finding attack paths and testing them. Its rule is 'No exploit, no report', so a finding needs proof.",
-   "job": "security researchers, developers, DevOps, founders",
-   "kahan": "Security checks of your own web apps and APIs, and CI/CD pipelines (automatic build and test steps).",
-   "kya": "An AI 'pentester' (a program that tries to break into a website to find weak spots). It reads your app's source code and runs real attacks to prove each weakness.",
-   "need": "Teams that want to check their own app before release. Example: a startup tests its login page before launch day.",
-   "plat": [
-    "Linux",
-    "macOS",
-    "Windows (Docker + Node.js)"
-   ],
-   "rn": "High risk because this tool runs real exploits (question 1). The README itself warns to use it only on apps you own or have written permission to test, never on production. You also need an AI provider key.",
-   "type": "AI pentest tool (command line)",
-   "win": [
-    "Install Docker and Node.js 22+ first, then run: `npx @keygraph/shannon@latest`",
-    "You need an AI provider key; test only apps you own or have permission for."
-   ]
-  },
-  "R": {
-   "and": [
-    "README mein Android install step nahi diya gaya; ye command-line tool hai jise Docker aur Node.js chahiye.",
-    "Official README dekhein."
-   ],
-   "bani": "Security testing mehengi aur dheemi hoti hai. Shannon ne source code padhkar attack paths dhoondhne aur unhe test karne ka kaam automate kiya. 'No exploit, no report' naam ka rule hai, yani proof ke bina finding nahi aati.",
-   "job": "security researchers, developers, DevOps, founders",
-   "kahan": "Apne hi web apps aur APIs ki security testing, CI/CD pipelines.",
-   "kya": "Ek AI pentester jo web app aur API ke source code ko dekhta hai aur asli exploits chalakar vulnerabilities prove karta hai.",
-   "lang": [
-    [
-     "TypeScript",
-     98.6
-    ],
-    [
-     "Other",
-     1.4
-    ]
-   ],
-   "need": "Jin teams ko release se pehle apne hi app ki security check karni hai. Example: ek startup apna login page launch se pehle test karwana chahta hai.",
-   "plat": [
-    "Linux",
-    "macOS",
-    "Windows (Docker + Node.js)"
-   ],
-   "r": "high",
-   "rn": "High risk kyunki ye exploits chalane wala security tool hai (sawaal 1). README khud warning deta hai ki ise sirf apne ya likhit permission wale systems par chalayein, production par nahi. AI provider ki key bhi chahiye.",
-   "t": "sec",
-   "type": "AI pentest tool (command line)",
-   "win": [
-    "Pehle Docker aur Node.js 22+ install karein, phir: `npx @keygraph/shannon@latest`",
-    "AI provider ki key chahiye; sirf apne ya permission wale app par chalayein."
-   ]
-  },
-  "archived": "2026-12-16"
- },
  "MengTo/Skills": {
   "EN": {
    "and": [
@@ -1545,6 +1486,69 @@
    ]
   },
   "archived": "2026-12-19"
+ },
+ "NVIDIA/NOCA": {
+  "EN": {
+   "and": [
+    "Android setup is not supported: this tool is designed for desktop and VM environments."
+   ],
+   "bani": "When AI agents control a user desktop directly, unverified actions can cause unintended system changes or data exposure. NVIDIA created NOCA to help developers and researchers evaluate computer-use agents inside isolated environments like virtual machines before deploying them to real systems.",
+   "job": "AI engineers, security researchers, automation builders, researchers, DevOps",
+   "kahan": "Used in AI safety research labs, software QA and testing labs, cybersecurity evaluation teams, and enterprise automation research units.",
+   "kya": "NVIDIA NOCA (Open Computer Agent) is an experimental research toolkit designed to run and test AI computer-use agents inside isolated target machines. It enables researchers to execute AI workflows across desktop applications, web browsers, and command terminals while enforcing strict security rules. NOCA relies on NVIDIA OpenShell to create a secure sandbox that restricts filesystem and network access for safety evaluation.",
+   "need": "This tool is useful for developers and researchers who want to study how AI agents handle real-world desktop tasks under strict safety bounds. For example, you can assign an agent to navigate a web browser and fill forms on an isolated virtual machine while monitoring every tool approval and file access log.",
+   "plat": [
+    "Linux",
+    "Virtual Machines",
+    "Terminal"
+   ],
+   "rn": "Medium risk because the AI agent executes automated actions across target desktop sessions, terminals, and web browsers (question 2). Always run experiments inside dedicated virtual machines (VMs) or sandboxes to prevent unwanted modifications to your main workstation.",
+   "type": "Computer-use AI agent and security research toolkit",
+   "win": [
+    "Please see the official README: setup commands are not provided in this excerpt."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par support nahi hai: ye desktop aur VM environments ke liye bana hai."
+   ],
+   "bani": "AI agents jab screen aur desktop ko direct control karte hain to galat actions ya bina permission file changes hone ka risk hota hai. NVIDIA ne NOCA isliye banaya taaki research teams computer-use agents ko isolated virtual environments (VMs) mein safe tarike se test aur evaluate kar sakein.",
+   "job": "AI engineers, security researchers, automation builders, researchers, DevOps",
+   "kahan": "AI research labs, cybersecurity testing teams, enterprise automation testing departments, aur cloud infrastructure safety teams mein iska use hota hai.",
+   "kya": "NVIDIA NOCA (Open Computer Agent) ek experimental research toolkit hai jo AI agents ko isolated machines par safety ke saath computer tools chalaane deta hai. Isse aap AI agents ko desktop applications, web browsers, aur terminal (command line screen) par task execute karte time test kar sakte hain. NOCA NVIDIA OpenShell sandbox ka use karta hai taaki filesystem aur network access ko strictly control kiya ja sake, jabki main target machine agent sandbox se alag rehti hai.",
+   "lang": [
+    [
+     "Python",
+     50.9
+    ],
+    [
+     "Go",
+     37.3
+    ],
+    [
+     "MDX",
+     9.9
+    ],
+    [
+     "Other",
+     1.9
+    ]
+   ],
+   "need": "Agar aap AI agents ke safety controls aur browser/desktop workflows testing par research kar rahe hain, to ye tool helpful hai. Ek real everyday example hai ki aap ek AI agent ko multi-step browser form fill karne ya desktop tool par tasks execute karne ko keh sakte hain, aur dekh sakte hain ki sandbox safety policies agent ke actions ko kaise limit karti hain.",
+   "plat": [
+    "Linux",
+    "Virtual Machines",
+    "Terminal"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki AI agent target machine ke desktop session, browser aur terminal par automated actions chala sakta hai (sawaal 2). Hamesha ise isolated Virtual Machines (VMs) ya OpenShell sandbox ke andar hi run karein taaki aapke main personal system ke files safe rahein.",
+   "t": "agent",
+   "type": "Computer-use AI agent aur security research toolkit",
+   "win": [
+    "Official README dekhein: is excerpt mein installation command nahi di gayi hai."
+   ]
+  },
+  "archived": "2027-01-01"
  },
  "NVIDIA/garak": {
   "EN": {
@@ -1866,6 +1870,69 @@
    ]
   },
   "archived": "2026-12-07"
+ },
+ "OpenBMB/VoxCPM": {
+  "EN": {
+   "and": [
+    "Android phones and tablets lack native PyTorch and CUDA GPU support for local execution.",
+    "For Android apps, host the model on a Linux GPU server and connect via API."
+   ],
+   "bani": "Traditional TTS systems break down text into discrete tokens, which can result in unnatural speech. OpenBMB developed VoxCPM2 with 2 billion parameters trained on over 2 million hours of multilingual speech data. Built on the MiniCPM-4 architecture, it delivers studio-quality 48kHz audio output.",
+   "job": "developers, AI engineers, content creators, researchers",
+   "kahan": "Media production, podcast creation, audiobook generation, virtual assistant development, multilingual audio apps.",
+   "kya": "VoxCPM2 is an end-to-end diffusion autoregressive Text-to-Speech (TTS) AI model that directly generates 48kHz natural voice audio from text. It operates without discrete speech tokens and supports 30 languages. Key features include Voice Design (creating new voices using text descriptions) and Controllable Voice Cloning (cloning audio timbre while controlling speed and emotion).",
+   "need": "Try this tool if you need multilingual voiceovers, unique voice design for creative projects, or speech cloning capabilities. For example, typing `(A young woman, gentle and sweet voice)Hello, welcome!` synthesizes a complete voice audio file using only a text prompt without needing a reference sound file.",
+   "plat": [
+    "Linux",
+    "Windows",
+    "Python"
+   ],
+   "rn": "Low risk tool. It runs locally as a standard open-source Python package. Keep in mind that executing the 2B parameter model requires a system equipped with a compatible GPU, PyTorch, and CUDA.",
+   "type": "Tokenizer-free Text-to-Speech (TTS) AI model",
+   "win": [
+    "Ensure your system has Python 3.10-3.12, PyTorch 2.5.0+ and CUDA 12.0+.",
+    "Run in terminal: `pip install voxcpm`",
+    "To download from ModelScope, run: `pip install modelscope`",
+    "Use in Python script: `VoxCPM.from_pretrained(\"openbmb/VoxCPM2\")`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android mobile ya tablet par CUDA GPU aur PyTorch compatibility na hone se locally nahi chalega.",
+    "Android apps ke liye model ko Linux GPU server par Host karke API integration karein."
+   ],
+   "bani": "Normal TTS models text ko discrete speech tokens mein convert karte hain jisse generated audio robot-like lag sakti hai. OpenBMB ne VoxCPM2 ko 2 billion parameters aur 2 million hours se zyada multilingual speech data par train kiya hai. MiniCPM-4 backbone par bane is system se high-quality 48kHz studio audio output milta hai.",
+   "job": "developers, AI engineers, content creators, researchers",
+   "kahan": "Media production, podcast creation, audiobook generation, virtual assistant development, multilingual audio apps.",
+   "kya": "VoxCPM2 ek end-to-end diffusion autoregressive Text-to-Speech (TTS) AI model hai jo text se direct 48kHz natural voice audio generate karta hai. Isme discrete speech tokens ki zaroorat nahi hoti aur yeh 30 languages support karta hai. Iske main features hain: Voice Design (jisme text description dekar aawaz create ki ja sakti hai) aur Controllable Voice Cloning (jahan reference audio se voice clone karke speed aur emotion control kar sakte hain).",
+   "lang": [
+    [
+     "Python",
+     99.5
+    ],
+    [
+     "Other",
+     0.5
+    ]
+   ],
+   "need": "Agar aapko multilingual voiceover generate karne hain, custom voice characters design karne hain ya existing voice clone karni hai to is model ko try karein. Real-world example: aap `(A young woman, gentle and sweet voice)Hello, welcome!` text prompt dekar bina kisi audio sample ke new synthetic voice generate kar sakte hain.",
+   "plat": [
+    "Linux",
+    "Windows",
+    "Python"
+   ],
+   "r": "low",
+   "rn": "Low risk tool hai. Yeh local Python environment mein chalne wala standard open-source library hai. Dhyaan rakhein ki 2B parameter model run karne ke liye PyTorch, CUDA GPU support aur fast internet connectivity ki zaroorat hoti hai.",
+   "t": "media",
+   "type": "Tokenizer-free Text-to-Speech (TTS) AI model",
+   "win": [
+    "System par Python 3.10-3.12, PyTorch 2.5.0+ aur CUDA 12.0+ setup karein.",
+    "Terminal mein command chalayein: `pip install voxcpm`",
+    "ModelScope se download karne ke liye command chalayein: `pip install modelscope`",
+    "Python script mein code likhein: `VoxCPM.from_pretrained(\"openbmb/VoxCPM2\")`"
+   ]
+  },
+  "archived": "2027-01-01"
  },
  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
   "EN": {
@@ -2291,6 +2358,55 @@
    ]
   },
   "archived": "2026-12-06"
+ },
+ "VoltAgent/awesome-design-md": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "AI-built pages often look different every time. A DESIGN.md is a plain text file with colors, fonts and rules, so the AI keeps one consistent style.",
+   "job": "designers, web developers, freelancers, founders",
+   "kahan": "Web design agencies, startups, solo builders",
+   "kya": "A collection of DESIGN.md files that describe the design style of well-known websites.",
+   "need": "If you ask AI to build screens, drop the file into your project. Example: a freelancer can give a client's landing page the look of a site they like.",
+   "plat": [
+    "Web app",
+    "Claude Code"
+   ],
+   "rn": "Low risk because these are only text files (questions 1-5 all no); just respect a brand's rules when copying its style.",
+   "type": "Design reference files for AI agents",
+   "win": [
+    "Please see the official README"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "AI se page banwaane par look aksar alag-alag aata hai. DESIGN.md ek simple text file hai jisme colors, fonts aur rules likhe hote hain, taaki AI wahi style follow kare.",
+   "job": "designers, web developers, freelancers, founders",
+   "kahan": "Web design agencies, startups, solo builders",
+   "kya": "Mashhoor websites ke design style ko DESIGN.md files mein likhkar diya gaya collection.",
+   "lang": [
+    [
+     "Markdown (sirf text)",
+     100
+    ]
+   ],
+   "need": "Agar aap AI se UI banwate hain to file project mein daal dein. Example: ek freelancer client ke landing page ko kisi pasand ki site jaisa look dilwa sakta hai.",
+   "plat": [
+    "Web app",
+    "Claude Code"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye sirf markdown text files hain (sawaal 1-5 sab no); bas kisi brand ka design copy karte time unke rules ka dhyan rakhein.",
+   "t": "life",
+   "type": "Design reference files for AI agents",
+   "win": [
+    "Official README dekhein"
+   ]
+  },
+  "archived": "2027-01-01"
  },
  "XiaomingX/ai-money-maker-handbook": {
   "EN": {
@@ -3444,6 +3560,136 @@
   },
   "archived": "2026-12-21"
  },
+ "coreyhaines31/marketingskills": {
+  "EN": {
+   "and": [
+    "Install a terminal emulator like Termux with Node.js and Git on your Android phone or tablet.",
+    "Run this command inside the terminal to install skills: `npx skills add coreyhaines31/marketingskills --all`",
+    "Or clone the repository manually by running: `git clone https://github.com/coreyhaines31/marketingskills.git`"
+   ],
+   "bani": "Technical marketers and founders often struggled to get AI coding agents to execute marketing tasks accurately because agents lacked structured marketing frameworks. Corey Haines created this repository to bridge that gap. It provides structured marketing workflows so AI agents can analyze landing pages, refine ad copies, and connect to marketing tools.",
+   "job": "marketers, founders, Claude Code users, AI engineers, growth engineering specialists, SEO specialists",
+   "kahan": "This skills collection is useful for SaaS startups, digital marketing agencies, e-commerce stores, and growth engineering teams.",
+   "kya": "This is an open-source collection of AI agent skills tailored for marketing tasks. It enables coding agents like Claude Code, Cursor, Windsurf, and OpenAI Codex to handle conversion rate optimization (CRO), copywriting, SEO, analytics, and growth engineering. It works with any agent supporting the Agent Skills specification.",
+   "need": "If you want your AI coding assistant to help launch products, write ad copy, or optimize conversion rates, this collection is ideal. Real everyday example: You can ask your Claude Code agent to review your landing page copy for better conversion rate optimization (CRO) before launching a campaign.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "OpenAI Codex",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "Low risk because it is an open-source library of marketing prompts and workflows. Since optional integrations can access marketing accounts, always check credential permissions before connecting external services.",
+   "type": "AI marketing skills collection for coding agents",
+   "win": [
+    "You need Node.js and Git installed on your Windows laptop.",
+    "To install all skills via CLI, run this command in your terminal: `npx skills add coreyhaines31/marketingskills --all`",
+    "Alternatively, clone the repository using: `git clone https://github.com/coreyhaines31/marketingskills.git`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phone ya tablet par Termux jaisa terminal emulator app install karein jisme Node.js aur Git ho.",
+    "Terminal mein direct install ke liye chalaayein: `npx skills add coreyhaines31/marketingskills --all`",
+    "Ya manual copy ke liye repo clone karein: `git clone https://github.com/coreyhaines31/marketingskills.git`"
+   ],
+   "bani": "Technical marketers aur founders ko apne AI coding agents se marketing ka kaam karwane mein pareshani hoti thi kyunki agents ke paas structured marketing rules nahi hote the. Is problem ko solve karne ke liye Corey Haines ne yeh library banayi hai. Isme ready-made marketing workflows hain jisse aapka AI agent landing page conversion refine kar sakta hai, ad copy likh sakta hai, aur ad accounts ke performance metrics read kar sakta hai.",
+   "job": "marketers, founders, Claude Code users, AI engineers, growth engineering specialists, SEO specialists",
+   "kahan": "Yeh tool SaaS startups, digital marketing agencies, e-commerce stores, aur growth engineering teams mein setup karke use kiya ja sakta hai.",
+   "kya": "Yeh ek open-source skills pack hai jo AI coding agents (jaise Claude Code, Cursor, Windsurf, aur OpenAI Codex) ko marketing tasks sikhata hai. Iski madad se AI agents conversion optimization (CRO), copywriting, SEO, analytics, aur growth engineering se jude kaam khud handle kar sakte hain. Yeh project Open Agent Skills spec par chalne wale sabhi tools ke saath kaam karta hai.",
+   "lang": [
+    [
+     "JavaScript",
+     94.9
+    ],
+    [
+     "Other",
+     5.1
+    ]
+   ],
+   "need": "Agar aap apne AI assistant se product launching, SEO auditing, ya landing pages improve karwana chahte hain, to yeh collection aapke kaam aayega. Real everyday example: Aap apne Claude Code terminal agent ko bol sakte hain ki naye product ke launch ke liye landing page ki ad copy check kare aur CRO suggestions de.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "OpenAI Codex",
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki yeh neutral marketing prompts aur Agent Skills workflows ka collection hai. Kuch optional third-party tool integrations ad accounts se connect ho sakti hain, isliye API credentials share karte time access limits zaroor double-check karein.",
+   "t": "agent",
+   "type": "AI marketing skills collection for coding agents",
+   "win": [
+    "Windows laptop par Node.js aur Git setup hona chahiye.",
+    "CLI se saare skills install karne ke liye terminal mein yeh command chalayein: `npx skills add coreyhaines31/marketingskills --all`",
+    "Ya repo clone karke install karne ke liye execute karein: `git clone https://github.com/coreyhaines31/marketingskills.git`"
+   ]
+  },
+  "archived": "2027-01-01"
+ },
+ "cursor/plugins": {
+  "EN": {
+   "and": [
+    "Please see the official README"
+   ],
+   "bani": "It gives Cursor's AI agents ready-made workflows in one place, so teams do not have to write their own rules from nothing. Each plugin has its own manifest (a small settings file), which keeps installing them one by one simple.",
+   "job": "developers, Cursor users, AI engineers, automation builders",
+   "kahan": "Software companies, startup dev teams, and freelancers who use Cursor for code review and CI (automatic testing).",
+   "kya": "A big folder of official plugins (add-ons) for Cursor, an AI code editor. Each plugin does one job, like reviewing code, showing docs as a canvas, or splitting a large task across many cloud agents.",
+   "need": "If you use AI in Cursor every day, repeating the same instructions gets tiring. Example: it is like having a spice box ready in the kitchen, so you do not run to the shop each time; here the review and testing steps are already prepared.",
+   "plat": [
+    "Cursor editor"
+   ],
+   "rn": "Low risk because this is Cursor's own official repo and no install-from-internet script was seen (questions 1 to 5 all answered no). Still, check what permissions each plugin asks for before you install it.",
+   "type": "A set of official plugins for the Cursor editor",
+   "win": [
+    "Please see the official README"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein"
+   ],
+   "bani": "Cursor mein AI agents ke paas ek hi jagah par ready workflows hon, isliye har team ko apne rules zero se nahi likhne padte. Har plugin ka apna manifest (chhoti settings file) hota hai, to alag alag install karna aasan rehta hai.",
+   "job": "developers, Cursor users, AI engineers, automation builders",
+   "kahan": "Software companies, startup dev teams, freelancers jo Cursor mein code review aur CI (automatic testing) ka kaam karte hain.",
+   "kya": "Cursor (AI code editor) ke liye official plugins ka ek bada folder. Har plugin ek alag kaam karta hai, jaise code review, docs ko canvas mein dikhana, ya bade kaam ko kai cloud agents mein baantna.",
+   "lang": [
+    [
+     "TypeScript",
+     81.2
+    ],
+    [
+     "JavaScript",
+     11.2
+    ],
+    [
+     "Shell",
+     5.6
+    ],
+    [
+     "Other",
+     2.0
+    ]
+   ],
+   "need": "Agar aap Cursor mein roz AI se code likhwate hain, to har baar wahi instructions dohrana thaka deta hai. Example: jaise kitchen mein masala dabba ready ho to har baar dukaan nahi jana padta, waise yahan review aur testing ke steps pehle se taiyaar milte hain.",
+   "plat": [
+    "Cursor editor"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye Cursor ki official repo hai aur install mein koi internet-script nahi dikhi (sawaal 1-5 sab no). Phir bhi har plugin ko kitni permission chahiye wo install se pehle check kar lein.",
+   "t": "agent",
+   "type": "Cursor editor ke official plugins ka collection",
+   "win": [
+    "Official README dekhein"
+   ]
+  },
+  "archived": "2027-01-01"
+ },
  "danieldaeschle/rusty-teams": {
   "EN": {
    "and": [
@@ -4018,77 +4264,6 @@
    ]
   },
   "archived": "2026-12-31"
- },
- "firecrawl/firecrawl": {
-  "EN": {
-   "and": [
-    "Please see the official README: the Local version is for computers. On a phone or tablet, use Firecrawl Cloud from a browser or the API."
-   ],
-   "bani": "If you show a website to an AI agent, menus, ads and clutter come along. Firecrawl scrapes (pulls out data from) and crawls (walks through a whole site) pages and hands back only the useful text. It can also plug into an AI agent as an MCP server (an add-on for the agent).",
-   "job": "developers, AI engineers, automation builders, data analysts, researchers, SEO specialists",
-   "kahan": "AI startups, market research teams, price tracking and e-commerce companies, content and SEO agencies.",
-   "kya": "It changes websites into clean markdown text so an AI agent can read them easily. The Local version runs on your own computer and the Cloud version is a hosted service.",
-   "need": "Reading 50 pages of a rival's site by copy and paste takes hours. Example: a shop owner wants other shops' prices in one place every day, and Firecrawl reads those pages and turns them into text.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Web app",
-    "Claude Code"
-   ],
-   "rn": "Medium risk because scraping can break the rules of some websites, so read their terms first (question 5). The Cloud version needs an API key (a secret password), so never share it.",
-   "type": "Website data tool (turns websites into clean text for AI agents)",
-   "win": [
-    "Please see the official README: Firecrawl Local installs from crates.io and needs Rust and a C compiler; the exact command is in the README."
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: Local version computer ke liye hai. Phone ya tablet par Firecrawl Cloud ko browser ya API se use karein."
-   ],
-   "bani": "AI agent ko website dikhao to usme menu, ads aur kachra bhi aa jata hai. Firecrawl pages ko scrape (data nikalna) aur crawl (poori site ghoomna) karke sirf kaam ka text deta hai. Ise AI agent ke saath MCP server (agent ka add-on) ki tarah bhi jod sakte hain.",
-   "job": "developers, AI engineers, automation builders, data analysts, researchers, SEO specialists",
-   "kahan": "AI startups, market research teams, price-tracking aur e-commerce companies, aur content ya SEO agencies.",
-   "kya": "Websites ko saaf markdown text mein badalta hai, taaki AI agent unhe aasani se padh sake. Local version aapke apne computer par chalta hai, Cloud version hosted service hai.",
-   "lang": [
-    [
-     "TypeScript",
-     65.9
-    ],
-    [
-     "Python",
-     11.2
-    ],
-    [
-     "Java",
-     6.2
-    ],
-    [
-     "PHP",
-     5.5
-    ],
-    [
-     "Other",
-     11.2
-    ]
-   ],
-   "need": "Agar aap AI se competitor ki 50 pages ki site padhwana chahte hain, to haath se copy-paste bahut time leta hai. Example: ek shop owner roz doosre shops ke rate ek jagah chahta hai, Firecrawl wo pages khud padh kar text bana deta hai.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux",
-    "Web app",
-    "Claude Code"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki scraping se kuch websites ke rules tod sakte hain, isliye pehle unki terms check karein (sawaal 5). Cloud version ke liye API key (secret password) chahiye, use kisi ko na dein.",
-   "t": "agent",
-   "type": "Website data tool (turns websites into clean text for AI agents)",
-   "win": [
-    "Official README dekhein: Firecrawl Local crates.io se install hota hai aur Rust plus C compiler chahiye; exact command README mein hai."
-   ]
-  },
-  "archived": "2026-12-05"
  },
  "fluxcd/flux2": {
   "EN": {
@@ -4825,6 +5000,69 @@
   },
   "archived": "2026-12-26"
  },
+ "hacksider/Deep-Live-Cam": {
+  "EN": {
+   "and": [
+    "Please see the official README: no Android installation steps are provided in the repository."
+   ],
+   "bani": "Created for content creators and digital artists, this tool simplifies swapping faces in video clips. Previously, face swapping required hundreds of pictures and long model training times, but this project enables one-click swapping using a single image.",
+   "job": "content creators, artists, AI engineers, researchers, AI learners",
+   "kahan": "Digital media agencies, animation studios, video production workflows, and AI research labs.",
+   "kya": "This software performs real-time face swapping and creates deepfake videos using just a single input photo.",
+   "need": "If you are a video editor or content creator exploring synthetic media (AI-generated video), this tool lets you experiment with character face swapping. For example, a digital creator can swap their face onto a target sample video using just one reference photo.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "rn": "High risk because deepfake software can be misused for non-consensual identity manipulation (question 1/5), and the documentation includes an internet script command for ffmpeg setup (question 3). The project includes built-in filters against inappropriate content, but explicit consent is required when using real people's faces.",
+   "type": "Real-time face swap and video deepfake tool",
+   "win": [
+    "`git clone --depth 1 https://github.com/hacksider/Deep-Live-Cam.git`",
+    "`cd Deep-Live-Cam`",
+    "`python -m venv venv`",
+    "`venv\\Scripts\\activate`",
+    "`pip install -r requirements.txt`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: repository mein Android installation ke koi steps nahi diye gaye hain."
+   ],
+   "bani": "Deep-Live-Cam ko content creators aur digital artists ke liye banaya gaya hai taaki wo animated characters aur custom media design kar sakein. Pehle video deepfakes ke liye bohot saari images aur hours ki model training lagti thi, par is project ne single image se one-click face swapping simple kar diya hai.",
+   "job": "content creators, artists, AI engineers, researchers, AI learners",
+   "kahan": "Digital media agencies, animation studios, video editing production houses, aur AI media research labs.",
+   "kya": "Yeh ek software hai jo single photo ka use karke real-time mein video mein face swap (chehra badalna) karta hai. Is tool se aap ek hi image se video ke andar chehra badal sakte hain.",
+   "lang": [
+    [
+     "Python",
+     99.9
+    ],
+    [
+     "Other",
+     0.1
+    ]
+   ],
+   "need": "Agar aap ek video editor hain jo AI media test karna chahte hain ya digital character animation par kaam kar rahe hain, to yeh tool try kar sakte hain. Example ke liye, ek digital artist apni single image ka use karke kisi target video clip mein face swap karke output test kar sakta hai.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki deepfake technology identity misuse aur privacy risk create kar sakti hai agar bina consent ke use ki jaye (sawaal 1/5), aur README mein ffmpeg install ke liye internet script command di gayi hai (sawaal 3). Software mein built-in check hai jo inappropriate media ko filter karta hai, par hamesha consent ke sath ethical framework mein use karein.",
+   "t": "media",
+   "type": "Real-time face swap aur video deepfake tool",
+   "win": [
+    "`git clone --depth 1 https://github.com/hacksider/Deep-Live-Cam.git`",
+    "`cd Deep-Live-Cam`",
+    "`python -m venv venv`",
+    "`venv\\Scripts\\activate`",
+    "`pip install -r requirements.txt`"
+   ]
+  },
+  "archived": "2027-01-01"
+ },
  "helm/helm": {
   "EN": {
    "and": [
@@ -5153,6 +5391,75 @@
    ]
   },
   "archived": "2026-12-28"
+ },
+ "infiniflow/ragflow": {
+  "EN": {
+   "and": [
+    "Please see the official README: Local server installation is not supported on Android due to 16 GB RAM and Docker requirements; please use the web interface or cloud hosting."
+   ],
+   "bani": "Traditional RAG systems struggled to extract clear context from complex enterprise documents like tables, formatting, and scanned PDFs, leading to AI hallucinations (making up wrong facts). Built by Infiniflow, RAGFlow was created as a unified database engine that combines deep document parsing with intelligent agent context management.",
+   "job": "developers, AI engineers, DevOps, data analysts, AI learners, enterprise system architects",
+   "kahan": "Enterprise IT firms, financial institutions (banks and insurance), healthcare research centers, legal documentation teams, and automated customer support platforms.",
+   "kya": "RAGFlow is an agent-native database and context infrastructure built for Retrieval-Augmented Generation (RAG) (a method to let AI pull accurate facts from external documents). It processes complex documents, PDFs, and internal databases using deep document parsing so AI assistants can provide precise answers.",
+   "need": "You need this if you want to build AI chatbots over enterprise files and heavy documentation without getting incorrect answers. Everyday example: If you need a bot to answer questions from a 500-page company policy or complex financial table, RAGFlow parses the layout correctly and feeds exact context to the AI model.",
+   "plat": [
+    "Docker",
+    "Linux",
+    "Windows",
+    "macOS",
+    "Web app",
+    "Cloud"
+   ],
+   "rn": "Medium risk because running the setup script (download_dev_deps.py) fetches pre-compiled native libraries and AI model weights from external internet hosts (question 4). Additionally, local Docker deployment requires at least 4 CPU cores, 16 GB RAM, and 50 GB of disk space.",
+   "type": "Retrieval-Augmented Generation (RAG) engine and context infrastructure database",
+   "win": [
+    "`git clone https://github.com/infiniflow/ragflow.git`",
+    "`cd ragflow`",
+    "`uv run tools/scripts/download_dev_deps.py`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: Android devices par Docker aur 16 GB RAM ki requirement ke kaaran local server setup supported nahi hai, web app ya cloud host use karein."
+   ],
+   "bani": "Pehle RAG systems complex enterprise documents (jaise tables, PDF images, scanned text) ko sahi tarah se read aur understand nahi kar pate the, jisse AI hallucination (galat answer dena) hota tha. Made by Infiniflow, RAGFlow ko is problem ko solve karne ke liye banaya gaya hai jisse ek aisa database engine mil sake jo deep document parsing aur agent context infrastructure ko ek saath handle kare.",
+   "job": "developers, AI engineers, DevOps, data analysts, AI learners, enterprise system architects",
+   "kahan": "Enterprise IT software companies, financial institutions (banks aur insurance), healthcare research units, legal document management systems, aur customer support automation centers.",
+   "kya": "RAGFlow ek agent-native database aur context infrastructure hai jo Retrieval-Augmented Generation (RAG) (AI ko external documents se sahi answer dhoondhne ki technique) ke liye banaya gaya hai. Yeh complex documents, PDF files, aur internal data ko deep document parsing aur AI models ke zariye process karta hai taaki AI bots accurate answers de sakein.",
+   "lang": [
+    [
+     "Go",
+     72.3
+    ],
+    [
+     "TypeScript",
+     22.3
+    ],
+    [
+     "Other",
+     5.4
+    ]
+   ],
+   "need": "Aapko iski zaroorat tab hai jab aap enterprise data ya heavy PDF files par AI chatbot banana chahte hain aur chahte hain ki AI bina galat info ke exact source se answer de. Real-life example: Agar aap kisi company ke 500-page policy manual ya financial reports ka chatbot banana chahte hain, to RAGFlow un sabhi tables aur text ko accurately process karke chatbot ko accurate context deta hai.",
+   "plat": [
+    "Docker",
+    "Linux",
+    "Windows",
+    "macOS",
+    "Web app",
+    "Cloud"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki compile karte time setup script (download_dev_deps.py) external sources aur HuggingFace se binary files, native C++ static libraries aur AI model weights download karta hai (sawaal 4). Iske alawa Docker setup ke liye kam se kam 4 CPU cores, 16 GB RAM aur 50 GB disk space ki zaroorat hoti hai.",
+   "t": "infra",
+   "type": "Retrieval-Augmented Generation (RAG) engine aur context infrastructure database",
+   "win": [
+    "`git clone https://github.com/infiniflow/ragflow.git`",
+    "`cd ragflow`",
+    "`uv run tools/scripts/download_dev_deps.py`"
+   ]
+  },
+  "archived": "2027-01-01"
  },
  "jamwithai/production-agentic-rag-course": {
   "EN": {
@@ -6649,6 +6956,83 @@
   },
   "archived": "2026-12-30"
  },
+ "pbakaus/impeccable": {
+  "EN": {
+   "and": [
+    "It does not run on a phone; the coding agent runs on a computer."
+   ],
+   "bani": "When AI builds a page, the same old tells show up: the same font, purple gradients, cards inside cards. This project gave the agent design words and a reviewer.",
+   "job": "Frontend developers, designers, freelancers, founders.",
+   "kahan": "Web agencies, startups, product teams.",
+   "kya": "Gives a coding agent a design vocabulary: 24 commands like `polish`, `bolder`, `critique` and `audit`, plus 62 rules that catch 'generic AI-looking design'.",
+   "need": "If you tell an agent 'make it pop', it guesses. Example: `/impeccable bolder the pricing cards` gives the agent one clear job.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Codex CLI",
+    "Gemini CLI",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Low risk because none of questions 1-5 raised an issue. Still, it adds a hook (an automatic helper) that scans files the agent edits, so read the README before you install.",
+   "type": "A set of design skills (for coding agents)",
+   "win": [
+    "`npx impeccable install`",
+    "Reload your coding tool, then run `/impeccable init` in the agent."
+   ]
+  },
+  "R": {
+   "and": [
+    "Phone par nahi; coding agent computer par chalta hai."
+   ],
+   "bani": "AI se page banwao to har jagah wahi purane tells dikhte hain: same font, purple gradient, cards ke andar cards. Is project ne agent ko design ka vocabulary aur reviewer diya.",
+   "job": "Frontend developers, designers, freelancers, founders.",
+   "kahan": "Web agencies, startups, product teams.",
+   "kya": "Coding agent ko design ki bhasha deta hai: `polish`, `bolder`, `critique`, `audit` jaise 24 commands, aur 62 rules jo 'AI jaisa generic design' pakadte hain.",
+   "lang": [
+    [
+     "Rust",
+     32.3
+    ],
+    [
+     "JavaScript",
+     29.0
+    ],
+    [
+     "HTML",
+     27.4
+    ],
+    [
+     "TypeScript",
+     6.3
+    ],
+    [
+     "Other",
+     5.0
+    ]
+   ],
+   "need": "Agent ko 'make it pop' kehne se wo guess karta hai. Example: `/impeccable bolder the pricing cards` se agent ko ek clear kaam milta hai.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Codex CLI",
+    "Gemini CLI",
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki isme koi sawaal 1-5 wala issue nahi mila. Phir bhi ye hook lagata hai jo agent ki edit ki hui files scan karta hai, isliye install se pehle README padh lein.",
+   "t": "agent",
+   "type": "Design skills ka set (coding agent ke liye)",
+   "win": [
+    "`npx impeccable install`",
+    "Coding tool reload karein, phir agent mein `/impeccable init` chalayein."
+   ]
+  },
+  "archived": "2027-01-01"
+ },
  "php/php-src": {
   "EN": {
    "and": [
@@ -7351,71 +7735,6 @@
   },
   "archived": "2026-12-27"
  },
- "shinyobjectz/raea": {
-  "EN": {
-   "and": [
-    "Please see the official README: this application is not designed for Android devices; it only supports desktop platforms."
-   ],
-   "bani": "Standard video editing programs are hard for AI models to operate because they rely on clicking complex interface buttons. Content creators needed an engine where visual scenes are generated directly from code. The creators built Raea using Rust and Bevy to turn web code (React and TypeScript) into rendered video clips, interactive 3D spaces, and motion graphics.",
-   "job": "content creators, AI engineers, video editors, 3D artists, game developers, Claude Code users",
-   "kahan": "Video production studios, game design shops, social media marketing teams, digital media projects",
-   "kya": "Raea is a video, 3D, and motion graphics render engine designed to work with AI agents like Claude or ChatGPT using React and TypeScript. You give text prompts in a chat interface, and the AI writes code that renders graphics using your computer's graphics processor (GPU). It includes a timeline editor, 3D scene walk-throughs, and local file indexing.",
-   "need": "This tool helps content creators, AI engineers, and video editors automate visual media creation without using manual editing software. It saves hours of manual timeline positioning by letting AI agents handle rendering. For example, you can prompt your AI to build an animated logo intro, and the agent writes the layout code and renders the final video clip directly on your machine.",
-   "plat": [
-    "macOS",
-    "Windows",
-    "Linux",
-    "Claude Code"
-   ],
-   "rn": "Medium risk because the installation script executes directly from the web (question 3). The engine is currently experimental and reported as unstable on Linux and Windows platforms.",
-   "type": "Render engine and video editing workspace for AI agents",
-   "win": [
-    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein: Android phones aur tablets ke liye yeh app nahi hai, yeh srf desktop operating systems ko support karti hai."
-   ],
-   "bani": "Traditional video editing aur 3D design tools ko AI ke zariye automatically handle karna mushkil hota hai kyunki unka workflow heavy UI buttons par nirbhar karta hai. Creators aur developers ko aisa rendering tool chahiye tha jo pure code se chale. Developers ne Rust aur Bevy engine ka use karke Raea banaya, jo React aur TypeScript code ko high-speed 3D visuals aur video clips mein render karta hai.",
-   "job": "content creators, AI engineers, video editors, 3D artists, game developers, Claude Code users",
-   "kahan": "Video production studios, game development labs, social media marketing agencies, media automation projects",
-   "kya": "Raea ek 3D, video aur game rendering engine hai jise AI agents (jaise Claude ya ChatGPT) React aur TypeScript code likh kar control karte hain. Aap chat box mein AI ko instruction dete hain, AI code generate karke aapke computer ke graphics processor (GPU) par render karta hai. Isme timelines edit karne, 3D scenes mein move karne aur files search karne ke features maujood hain.",
-   "lang": [
-    [
-     "TypeScript",
-     47.2
-    ],
-    [
-     "Rust",
-     33.8
-    ],
-    [
-     "JavaScript",
-     9.5
-    ],
-    [
-     "Other",
-     9.5
-    ]
-   ],
-   "need": "Yeh tool un content creators, AI developers aur video editors ke liye useful hai jo text prompts se directly customized video, animations ya 3D game scenes create karna chahte hain. Isse aap manual editing ka time bacha kar automated visual content bana sakte hain. Example: Aap agent se keh sakte hain ki ek moving 3D product showcase video banaye, aur agent timeline aur 3D camera angles React code se khud prepare karega.",
-   "plat": [
-    "macOS",
-    "Windows",
-    "Linux",
-    "Claude Code"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki setup script internet se direct execute hoti hai (sawaal 3). Project abhi early stage mein unstable hai, khas karke Windows aur Linux systems par.",
-   "t": "media",
-   "type": "AI agents ke liye 3D aur video render engine",
-   "win": [
-    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
-   ]
-  },
-  "archived": "2026-12-31"
- },
  "shiyu-coder/Kronos": {
   "EN": {
    "and": [
@@ -7689,6 +8008,77 @@
    ]
   },
   "archived": "2026-12-28"
+ },
+ "thisnick/agent-wechat": {
+  "EN": {
+   "and": [
+    "Direct Android installation instructions are not provided in the README.",
+    "You can host the server on a computer and connect to the HTTP API remotely from mobile."
+   ],
+   "bani": "Traditional WeChat automation relies on GUI automation or screen scraping (reading pixels off screen), which breaks easily when the official app updates. Made by thisnick, this project uses Rust to talk directly to WeChat protocols (inspired by WeChat for Linux). It offers a clean desktop interface, command line access, and API integration for developers.",
+   "job": "AI engineers, automation builders, developers, researchers",
+   "kahan": "Customer support automation, cross-platform messaging workflows, AI chat integrations, and developer testing environments.",
+   "kya": "This tool is an open-source alternative client for WeChat. It lets you use WeChat features like direct messages, group chats, photos, videos, and voice notes through a desktop app, command-line interface (CLI), HTTP API, or AI agents (such as OpenClaw) without running the official WeChat application.",
+   "need": "You need this tool if you want to build automated chat assistants, notification bots, or AI integrations for WeChat. Example: A customer service team can connect an AI agent to respond to user messages automatically 24/7 without needing a phone logged in.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Node.js"
+   ],
+   "rn": "High risk because it is an unofficial third-party client that reverse-engineers or reuses proprietary WeChat protocols (question 1). Using third-party clients can violate terms of service and might risk account bans or login blocks from WeChat. Always test with non-critical accounts.",
+   "type": "Open-source WeChat client alternative and AI automation framework",
+   "win": [
+    "Ensure Node.js is installed on your computer.",
+    "Install the CLI globally: `npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli`",
+    "Run the local server: `wx serve`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android phones ke liye official app support setup README mein stated nahi hai.",
+    "Mobile web interface ya remote server connection ke zariye backend API access kiya ja sakta hai."
+   ],
+   "bani": "WeChat automated systems ya third-party apps mein official client GUI clicking ya screen scraping (RPA) par depend karte the, jo client updates ke baad break ho jate the. Made by thisnick, yeh project direct protocol layer se connect hone ke liye Rust code use karta hai. Isse users ko bina official app run kiye ek standalone desktop client, CLI tool, HTTP API aur OpenClaw plugin context milta hai.",
+   "job": "AI engineers, automation builders, developers, researchers",
+   "kahan": "E-commerce platforms, customer support workflows, social media automation agencies aur enterprise chat integration systems.",
+   "kya": "Yeh ek open-source client hai jo official WeChat app ke bina desktop UI, command-line interface (CLI), HTTP API aur AI agents (jaise OpenClaw) ke zariye WeChat account control karne ki facility deta hai. Direct Rust implementation ke saath yeh messages, groups, voice notes, photos aur call features ko programmatically handle karta hai.",
+   "lang": [
+    [
+     "Rust",
+     70.2
+    ],
+    [
+     "TypeScript",
+     15.4
+    ],
+    [
+     "JavaScript",
+     12.5
+    ],
+    [
+     "Other",
+     1.9
+    ]
+   ],
+   "need": "Agar aapko WeChat par customer support bots, automated notification workflows ya AI agent integration set up karna hai, to is tool ki zaroorat hai. Real-life example: Ek e-commerce support team AI agent integrate karke automated customer reply pipeline create kar sakti hai bina kisi phone par manual typing kiye.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Node.js"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki yeh unofficial client alternative hai jo proprietary WeChat network protocols ko reverse-engineer ya reuse karta hai (sawaal 1). Official WeChat terms violation ke karan account ban ya restricted access ka risk ho sakta hai. Isko automated workflows mein test karte time backup account se test karna sensible decision hoga.",
+   "t": "agent",
+   "type": "Open-source WeChat client alternative aur AI automation framework",
+   "win": [
+    "Node.js environment install karein.",
+    "Terminal mein CLI install karne ke liye command chalayein: `npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli`",
+    "Server start karne ke liye command: `wx serve`"
+   ]
+  },
+  "archived": "2027-01-01"
  },
  "tradermonty/claude-trading-skills": {
   "EN": {
