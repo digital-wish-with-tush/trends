@@ -119,77 +119,6 @@
   },
   "archived": "2026-12-23"
  },
- "AlexsJones/llmfit": {
-  "EN": {
-   "and": [
-    "The README has no separate Android install steps.",
-    "Python option: `uv tool install -U llmfit` (the README does not say if this works on Android)."
-   ],
-   "bani": "People download a big model and find out it will not run. llmfit checks the hardware first and ranks models, including smaller versions (quantization means a shrunk copy of a model).",
-   "job": "AI engineers, developers, AI learners, researchers",
-   "kahan": "Local AI setups, GPU clusters (Kubernetes or Ray) and picking models.",
-   "kya": "This tool checks your computer's CPU, memory (RAM) and graphics card (GPU), then tells you which open-source AI models will run well on it.",
-   "need": "Anyone who wants to run AI locally but cannot tell which model fits. Example: a student with 16 GB of RAM sees a list of suitable models with one command.",
-   "plat": [
-    "Windows",
-    "macOS",
-    "Linux"
-   ],
-   "rn": "Medium risk because the README's quick install runs a script from the internet (question 3). Installing with winget, Scoop or pip/uv is safer.",
-   "type": "Command-line tool (Rust)",
-   "win": [
-    "`winget install --exact --id AlexsJones.llmfit`",
-    "Or: `scoop install llmfit`"
-   ]
-  },
-  "R": {
-   "and": [
-    "README mein Android ke liye alag install step nahi hai.",
-    "Python wala option: `uv tool install -U llmfit` (Android par chalega ya nahi, README mein nahi likha)."
-   ],
-   "bani": "Log bade model download kar lete hain aur phir pata chalta hai ki wo machine par chalta hi nahi. llmfit pehle hi hardware check karke models ko rank karta hai, alag-alag quantization (chhota size version) ke saath.",
-   "job": "AI engineers, developers, AI learners, researchers",
-   "kahan": "Local AI setups, GPU clusters (Kubernetes ya Ray), model selection.",
-   "kya": "Ye tool aapke computer ka CPU, RAM aur GPU dekhkar batata hai ki kaun se open-source AI models aapke hardware par aaram se chalenge.",
-   "lang": [
-    [
-     "Rust",
-     49.5
-    ],
-    [
-     "JavaScript",
-     26.7
-    ],
-    [
-     "Python",
-     11.4
-    ],
-    [
-     "Shell",
-     5.7
-    ],
-    [
-     "Other",
-     6.7
-    ]
-   ],
-   "need": "Jo apne laptop par local AI chalana chahta hai par confuse hai ki kaun sa model fit hoga. Example: 16 GB RAM wala student ek suitable model ki list ek command mein dekh leta hai.",
-   "plat": [
-    "Windows",
-    "macOS",
-    "Linux"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki README ka quick install internet se script chalata hai (sawaal 3). Winget, Scoop ya pip/uv se install karna zyada safe hai.",
-   "t": "infra",
-   "type": "Command-line tool (Rust)",
-   "win": [
-    "`winget install --exact --id AlexsJones.llmfit`",
-    "Ya: `scoop install llmfit`"
-   ]
-  },
-  "archived": "2026-12-16"
- },
  "Alishahryar1/free-claude-code": {
   "EN": {
    "and": [
@@ -1804,6 +1733,71 @@
   },
   "archived": "2026-12-16"
  },
+ "NousResearch/hermes-agent": {
+  "EN": {
+   "and": [
+    "Install Termux from F-Droid (the Play Store version is old).",
+    "Follow the Termux guide in the Hermes docs (signed APT repo, stable channel)."
+   ],
+   "bani": "Agents used to start from zero every time.",
+   "job": "AI developers, power users, freelancers.",
+   "kahan": "Personal assistant, automation.",
+   "kya": "An AI agent that learns by itself: it builds skills from experience and remembers you.",
+   "need": "People wanted a personal agent with memory.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android (Termux)"
+   ],
+   "rn": "Medium risk. Your data stays in its memory. The installer runs a script from the internet.",
+   "type": "AI agent app (works from the command line, where you type commands, and as a desktop app)",
+   "win": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run).",
+    "During setup, enter your model provider and key (a secret password for the AI service)."
+   ]
+  },
+  "R": {
+   "and": [
+    "F-Droid se Termux install karein (Play Store wala purana hai).",
+    "Hermes docs ki Termux guide follow karein (signed APT repo, stable channel)."
+   ],
+   "bani": "Agents har baar zero se shuru karte the.",
+   "job": "AI developers, power users, freelancers.",
+   "kahan": "Personal assistant, automation.",
+   "kya": "Khud seekhne wala AI agent: experience se skills banata hai aur aapko yaad rakhta hai.",
+   "lang": [
+    [
+     "Python",
+     71.3
+    ],
+    [
+     "TypeScript",
+     25.3
+    ],
+    [
+     "Other",
+     3.4
+    ]
+   ],
+   "need": "Memory wala personal agent chahiye tha.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android (Termux)"
+   ],
+   "r": "med",
+   "rn": "Medium risk. Memory mein aapka data rehta hai. Installer internet se script chalata hai.",
+   "t": "agent",
+   "type": "AI agent app (command-line + desktop)",
+   "win": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai).",
+    "Setup mein model provider aur key daalein."
+   ]
+  },
+  "archived": "2027-01-02"
+ },
  "Nutlope/hallmark": {
   "EN": {
    "and": [
@@ -2585,6 +2579,73 @@
   },
   "archived": "2026-12-22"
  },
+ "affaan-m/ECC": {
+  "EN": {
+   "and": [
+    "Not for tablets."
+   ],
+   "bani": "With the default setup, the agent (AI helper) works less well.",
+   "job": "Developers, heavy users of AI tools.",
+   "kahan": "Software development.",
+   "kya": "A performance system for Claude Code, Codex and Cursor: skills, memory and security checks.",
+   "need": "On big projects, the agent needs structure.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk. Hooks (actions that run by themselves) run automatically. The README (the project's main info page) itself says: only install from the official GitHub or npm (a place to download code packages).",
+   "type": "Claude Code plugin (an add-on) with skills, memory and hooks (actions that run by themselves at set moments)",
+   "win": [
+    "Install Node.js 18+ (a tool that runs JavaScript programs), Git (a tool for downloading and tracking code) and Claude Code.",
+    "In PowerShell (the Windows text window where you type commands): `npx ecc-universal@2.2.3 setup`",
+    "Follow the 'Windows first-time walkthrough' in the README (the project's main info page)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Tablet par nahi."
+   ],
+   "bani": "Default setup mein agent kam efficient hota hai.",
+   "job": "Developers, AI power users.",
+   "kahan": "Software development.",
+   "kya": "Claude Code, Codex, Cursor ke liye performance system: skills, memory, security checks.",
+   "lang": [
+    [
+     "JavaScript",
+     74.1
+    ],
+    [
+     "Rust",
+     12.6
+    ],
+    [
+     "Python",
+     10.7
+    ],
+    [
+     "Other",
+     2.6
+    ]
+   ],
+   "need": "Bade projects mein agent ko structure chahiye.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk. Hooks automatic chalte hain. README khud kehta hai: sirf official GitHub/npm se install karein.",
+   "t": "agent",
+   "type": "Claude Code plugin (skills, memory, hooks)",
+   "win": [
+    "Node.js 18+, Git aur Claude Code install karein.",
+    "PowerShell mein: `npx ecc-universal@2.2.3 setup`",
+    "README ka 'Windows first-time walkthrough' follow karein."
+   ]
+  },
+  "archived": "2027-01-02"
+ },
  "ag-ui-protocol/ag-ui": {
   "EN": {
    "and": [
@@ -2794,6 +2855,69 @@
   },
   "archived": "2026-12-14"
  },
+ "anomalyco/opencode": {
+  "EN": {
+   "and": [
+    "Not available on Android."
+   ],
+   "bani": "A free, open choice instead of paid coding agents.",
+   "job": "Developers.",
+   "kahan": "Software development.",
+   "kya": "A free, open-source (anyone can see and change the code) coding agent that runs in the terminal (the text window where you type commands), similar to Claude Code.",
+   "need": "Developers want to pick the AI model themselves.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Medium risk. The default 'build' agent gets full access. In a new project, start with 'plan' mode (it can only read, not change things).",
+   "type": "Coding agent (an AI helper that writes code, used in the terminal)",
+   "win": [
+    "Install Node.js (a tool needed to run it).",
+    "Run: `npm i -g @opencode/cli@latest`",
+    "Type `opencode` in the terminal (the text window where you type commands)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par nahi."
+   ],
+   "bani": "Paid coding agents ka free, open alternative.",
+   "job": "Developers.",
+   "kahan": "Software development.",
+   "kya": "Open-source coding agent jo terminal mein chalta hai, Claude Code jaisa.",
+   "lang": [
+    [
+     "TypeScript",
+     82.2
+    ],
+    [
+     "MDX",
+     15.2
+    ],
+    [
+     "Other",
+     2.6
+    ]
+   ],
+   "need": "Developers apna model khud chunna chahte hain.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "med",
+   "rn": "Medium risk. Default 'build' agent ko poora access hota hai. Naye project mein 'plan' (read-only) mode se shuru karein.",
+   "t": "agent",
+   "type": "Coding agent (terminal app)",
+   "win": [
+    "Node.js install karein.",
+    "Chalayein: `npm i -g @opencode/cli@latest`",
+    "Terminal mein `opencode` likhein."
+   ]
+  },
+  "archived": "2027-01-02"
+ },
  "anthropics/claude-code-action": {
   "EN": {
    "and": [
@@ -2911,6 +3035,69 @@
    ]
   },
   "archived": "2026-12-10"
+ },
+ "anthropics/skills": {
+  "EN": {
+   "and": [
+    "In the Claude app, use the skills that are already turned on.",
+    "If you want to add a new skill, do it from a computer."
+   ],
+   "bani": "To set a standard for skills and give examples to learn from.",
+   "job": "Claude users, developers, people who want to make skills.",
+   "kahan": "Anywhere Claude is used.",
+   "kya": "Anthropic's official skills repo (code project): ready-made skills and examples for jobs like documents, design and testing.",
+   "need": "People are learning to make their own skills.",
+   "plat": [
+    "Anywhere Claude runs"
+   ],
+   "rn": "Low risk. It is an official source. Still, always do a security scan before you install.",
+   "type": "A collection of official skills (add-ons that teach the AI a task)",
+   "win": [
+    "In Claude Code: `/plugin marketplace add anthropics/skills`",
+    "Then install the plugin (add-on) for the skill you want (the list is in the README, the project's main info page)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Claude app mein jo skills pehle se on hain, wahi use karein.",
+    "Nayi skill add karni ho to computer se karein."
+   ],
+   "bani": "Skills ka standard aur seekhne ke examples dene ke liye.",
+   "job": "Claude users, developers, skill banana chahne wale.",
+   "kahan": "Jahan bhi Claude use hota hai.",
+   "kya": "Anthropic ki official skills repo: documents, design, testing jaise kaam ke ready skills aur examples.",
+   "lang": [
+    [
+     "Python",
+     82.3
+    ],
+    [
+     "HTML",
+     8.5
+    ],
+    [
+     "JavaScript",
+     7.9
+    ],
+    [
+     "Other",
+     1.3
+    ]
+   ],
+   "need": "Log apni skills banana seekh rahe hain.",
+   "plat": [
+    "Kahin bhi Claude chale"
+   ],
+   "r": "low",
+   "rn": "Low risk. Official source hai. Phir bhi install se pehle security scan zaroor karein.",
+   "t": "agent",
+   "type": "Official skills ka collection",
+   "win": [
+    "Claude Code mein: `/plugin marketplace add anthropics/skills`",
+    "Phir jo skill chahiye uska plugin install karein (README mein list hai)."
+   ]
+  },
+  "archived": "2027-01-02"
  },
  "antirez/ds4": {
   "EN": {
@@ -3240,6 +3427,79 @@
    ]
   },
   "archived": "2026-12-12"
+ },
+ "bytedance/deer-flow": {
+  "EN": {
+   "and": [
+    "Running the Python backend and Docker directly on Android devices is not supported.",
+    "You can deploy the project on a cloud server or PC and access it through an Android web browser.",
+    "Please refer to the official GitHub README for detailed system setup instructions."
+   ],
+   "bani": "Earlier AI agents could handle brief prompts but lost track during multi-hour research and coding workflows. ByteDance built DeerFlow 2.0 as a complete rewrite to solve this. It manages specialized sub-agents, maintains long-term context memory, and safely runs code inside isolated sandboxes.",
+   "job": "developers, AI engineers, automation builders, researchers, QA testers, data analysts",
+   "kahan": "Used in tech companies, software development teams, research labs, and AI product studios to build automated research and code execution workflows.",
+   "kya": "DeerFlow is an open-source super agent harness system that coordinates sub-agents, memory, tools, and sandboxes (isolated code running environments). It manages long-horizon tasks lasting from minutes to several hours, including deep web research, software coding, and media content generation.",
+   "need": "AI developers and researchers who want to build complex multi-step automation workflows need this tool. For an everyday example, it can generate an end-to-end research report by searching the web, executing Python code inside a sandbox to create data charts, and compiling a structured report.",
+   "plat": [
+    "Docker",
+    "Linux",
+    "macOS",
+    "Windows",
+    "Terminal"
+   ],
+   "rn": "Medium risk because this AI agent framework executes generated code on your system and crawls web content. It is recommended to run tasks inside isolated sandbox containers and keep API keys secure.",
+   "type": "SuperAgent framework and multi-agent orchestration platform",
+   "win": [
+    "First ensure Python 3.12+ and Node.js 22+ are installed on your system.",
+    "Run command to clone the repository: `git clone https://github.com/bytedance/deer-flow.git`",
+    "Navigate into the project directory: `cd deer-flow`",
+    "Run the interactive configuration wizard: `make setup`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Android devices par backend Python environment aur Docker direct run hona supported nahi hai.",
+    "Aap is project ko cloud server ya PC par run karke Android mobile browser se connect kar sakte hain.",
+    "Detailed steps aur system setup ke liye official GitHub README dekhein."
+   ],
+   "bani": "Pehle AI agents chote prompts to handle kar lete the, lekin ghanton chalne wale research aur coding tasks mein workflow lose kar dete the. Is problem ko solve karne ke liye ByteDance ne DeerFlow 2.0 ko ek complete rewrite ke roop mein build kiya hai. Yeh specialized sub-agents ko manage karta hai, long-term context memory maintain karta hai aur isolated sandboxes mein safe code execution control karta hai.",
+   "job": "developers, AI engineers, automation builders, researchers, QA testers, data analysts",
+   "kahan": "Tech companies, software development firms, research labs, aur AI product teams mein automated research aur coding workflows ke liye use hota hai.",
+   "kya": "DeerFlow ek open-source super agent harness system hai jo sub-agents, memory, external tools aur sandboxes (isolated code running environments) ko ek saath connect karta hai. Yeh long-horizon tasks ko handle kar sakta hai jo kuch minutes se lekar several hours tak chalte hain, jaise deep web research, code writing aur media content creation.",
+   "lang": [
+    [
+     "Python",
+     81.6
+    ],
+    [
+     "TypeScript",
+     14.4
+    ],
+    [
+     "Other",
+     4.0
+    ]
+   ],
+   "need": "Is tool ki zaroorat un AI developers aur researchers ko hai jo multi-step complex automation workflows build karna chahte hain. Everyday example ke roop mein, aap ek market research report generate kar sakte hain jahan agent web search karke data scrape karta hai, python code sandbox mein chala kar charts banata hai aur final research summary document format mein return karta hai.",
+   "plat": [
+    "Docker",
+    "Linux",
+    "macOS",
+    "Windows",
+    "Terminal"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki yeh AI agent framework system par code execution karta hai aur external web content crawl karta hai. Recommended hai ki aap runs ko sandbox containers mein hi execute karein aur API keys ko configuration files mein safe rakhein.",
+   "t": "agent",
+   "type": "SuperAgent harness aur multi-agent orchestration framework",
+   "win": [
+    "Pehle system par Python 3.12+ aur Node.js 22+ install rakhein.",
+    "Repository clone karne ke liye command chalayein: `git clone https://github.com/bytedance/deer-flow.git`",
+    "Project directory folder mein jayein: `cd deer-flow`",
+    "Interactive configuration wizard chalayein: `make setup`"
+   ]
+  },
+  "archived": "2027-01-02"
  },
  "cathrynlavery/diagram-design": {
   "EN": {
@@ -5063,6 +5323,77 @@
   },
   "archived": "2027-01-01"
  },
+ "hatchet-dev/hatchet": {
+  "EN": {
+   "and": [
+    "No Android installation method is mentioned in the README, please check the official README."
+   ],
+   "bani": "When applications run heavy background jobs or AI workflows, server crashes or errors often cause lost work. Hatchet was built to handle background job queues cleanly, offering automatic retries and live logging so background work completes reliably even if an instance fails.",
+   "job": "DevOps, AI engineers, developers, automation builders, QA testers, backend engineers",
+   "kahan": "E-commerce software, AI SaaS platforms, data pipelines, enterprise tech",
+   "kya": "Hatchet is an orchestration engine (a system that organizes and manages background tasks) designed for AI agents and long-running workflows. It supports Python, TypeScript, Go, and Ruby applications, providing task queuing, automatic retries, durability, real-time monitoring, and logging.",
+   "need": "Anyone building apps with long-running tasks or AI agents should try Hatchet to make their background workflows fault-tolerant. For example, you can use it to build a bulk email processor where any failed email delivery gets automatically retried without stopping the rest of the queue.",
+   "plat": [
+    "Docker",
+    "Linux",
+    "macOS",
+    "WSL",
+    "Python",
+    "TypeScript",
+    "Go",
+    "Ruby",
+    "Hatchet Cloud"
+   ],
+   "rn": "Medium risk because the quick setup installer runs a shell script directly from the internet (question 3). Running Hatchet locally also requires Docker to be installed on your system. Always review installation scripts before running them.",
+   "type": "Background task and AI agent orchestration engine (system to run background jobs smoothly)",
+   "win": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android par chalane ka koi tareeqa README mein nahi bataya gaya hai, isliye official README dekhein."
+   ],
+   "bani": "Jab apps complex AI agents ya heavy background jobs chalate hain, to server crash hone par kaam beech mein adak jata hai. Hatchet ko is problem ko solve karne ke liye banaya gaya hai taaki tasks background mein safe rahein, fail hone par retry hon aur unki monitoring live ki ja sake. Isko Hatchet Cloud par chalaya ja sakta hai ya khud ke server par self-host kiya ja sakta hai.",
+   "job": "DevOps, AI engineers, developers, automation builders, QA testers, backend engineers",
+   "kahan": "E-commerce startups, AI SaaS platforms, data processing services, financial tech apps",
+   "kya": "Hatchet ek orchestration engine (kaam ko step-by-step line mein lagane aur chalane wala system) hai jo background tasks, AI agents aur long-running workflows ko manage karta hai. Ye Python, TypeScript, Go aur Ruby support karta hai aur tasks ko bina kisi rukaawat ke scale par run karta hai. Isme queuing, automatic retries, live monitoring aur logging features milte hain.",
+   "lang": [
+    [
+     "Go",
+     86.2
+    ],
+    [
+     "PLpgSQL",
+     10.4
+    ],
+    [
+     "Other",
+     3.4
+    ]
+   ],
+   "need": "Agar aap heavy background jobs ya AI workflows run kar rahe hain aur chaos se bachna chahte hain, to isko try karein. Ek real example: ek automated image processing server jahan 1,000 photos process karni hain, agar ek photo failure ho jaye to Hatchet use automatically retry kar deta hai bina puri processing ko roke.",
+   "plat": [
+    "Docker",
+    "Linux",
+    "macOS",
+    "WSL",
+    "Python",
+    "TypeScript",
+    "Go",
+    "Ruby",
+    "Hatchet Cloud"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki install command internet se seedhi script run karti hai (sawaal 3). Local setup ke liye Docker ka pehle se install hona zaroori hai. Production mein use karne se pehle self-hosting docs aur scripts ko dhyaan se check karein.",
+   "t": "infra",
+   "type": "Background task aur AI agent orchestration engine (tasks ko background mein run aur control karne ka system)",
+   "win": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
+   ]
+  },
+  "archived": "2027-01-02"
+ },
  "helm/helm": {
   "EN": {
    "and": [
@@ -6391,6 +6722,185 @@
   },
   "archived": "2026-12-31"
  },
+ "morluto/rea": {
+  "EN": {
+   "and": [
+    "Does not work on a tablet."
+   ],
+   "bani": "Reverse engineering is a very hard skill; agents are making it easier.",
+   "job": "Malware analysts, security researchers, Android app testers.",
+   "kahan": "Cyber security, antivirus companies, IT in big companies.",
+   "kya": "Turns an AI agent into a reverse engineer: someone who opens up apps, Android APKs (app files) and programs to understand how they work inside.",
+   "need": "Understanding malware (harmful software) or old software used to take months.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "High risk. Dual-use tool: it can be used for good and bad things. The agent runs unknown programs, so only run it on a separate machine or a VM (a pretend computer running inside your computer).",
+   "type": "MCP server and tools (add-ons that plug into a coding agent)",
+   "win": [
+    "Install Node.js 22 or newer.",
+    "Run this in PowerShell (the Windows text window for commands): `npx rea-agents setup`",
+    "Choose Claude Code as the agent, check the changes and approve them.",
+    "Restart Claude Code."
+   ]
+  },
+  "R": {
+   "and": [
+    "Tablet par nahi chalta."
+   ],
+   "bani": "Reverse engineering bahut mushkil skill hai; agents ise aasaan bana rahe hain.",
+   "job": "Malware analysts, security researchers, Android app testers.",
+   "kahan": "Cyber security, antivirus companies, enterprise IT.",
+   "kya": "AI agent ko reverse engineer bana deti hai: apps, Android APK, programs ko andar se samajhna.",
+   "lang": [
+    [
+     "TypeScript",
+     87.8
+    ],
+    [
+     "JavaScript",
+     7.0
+    ],
+    [
+     "Other",
+     5.2
+    ]
+   ],
+   "need": "Malware samajhne ya purane software ko samajhne mein mahine lagte the.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "high",
+   "rn": "High risk. Dual-use tool: achhe aur galat dono kaam ho sakte hain. Agent unknown programs chalata hai, isliye alag machine ya VM mein hi chalayein.",
+   "t": "sec",
+   "type": "MCP server + tools (coding agent ke andar)",
+   "win": [
+    "Node.js 22 ya naya install karein.",
+    "PowerShell mein chalayein: `npx rea-agents setup`",
+    "Agent mein Claude Code chunein, changes review karke approve karein.",
+    "Claude Code restart karein."
+   ]
+  },
+  "archived": "2027-01-02"
+ },
+ "msitarzewski/agency-agents": {
+  "EN": {
+   "and": [
+    "Not available on tablet."
+   ],
+   "bani": "People needed a ready agent for every role.",
+   "job": "Freelancers, agencies, startups.",
+   "kahan": "Digital agencies, marketing.",
+   "kya": "Expert AI agents (AI helpers) like a full agency: frontend (the look of websites), marketing, sales, finance, design.",
+   "need": "Small teams cannot find every kind of expert.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Low risk. It is mostly prompts (written instructions for the AI). The installer app comes from a separate repo (project folder).",
+   "type": "A collection of agents + a desktop installer app",
+   "win": [
+    "Download the Windows desktop app from agencyagents.app.",
+    "In the app, choose agents and install them into 'Claude Code'."
+   ]
+  },
+  "R": {
+   "and": [
+    "Tablet par nahi."
+   ],
+   "bani": "Har role ke liye ready agent chahiye the.",
+   "job": "Freelancers, agencies, startups.",
+   "kahan": "Digital agencies, marketing.",
+   "kya": "Poori agency jaise specialist AI agents: frontend, marketing, sales, finance, design.",
+   "lang": [
+    [
+     "Shell",
+     84.1
+    ],
+    [
+     "Python",
+     15.4
+    ],
+    [
+     "Other",
+     0.5
+    ]
+   ],
+   "need": "Chhoti teams ko har expert nahi mil pata.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk. Mostly prompts. Installer app alag repo se aata hai.",
+   "t": "agent",
+   "type": "Agents ka collection + desktop installer app",
+   "win": [
+    "agencyagents.app se Windows desktop app download karein.",
+    "App mein agents chunein aur 'Claude Code' mein install karein."
+   ]
+  },
+  "archived": "2027-01-02"
+ },
+ "multica-ai/andrej-karpathy-skills": {
+  "EN": {
+   "and": [
+    "Open CLAUDE.md on GitHub and copy the text.",
+    "In the Claude app, make a new Project → paste it into the instructions."
+   ],
+   "bani": "Agents (AI helpers) make the same mistakes again and again.",
+   "job": "Claude Code users.",
+   "kahan": "Software development.",
+   "kya": "A CLAUDE.md file that reduces the common coding mistakes Claude Code makes (based on Karpathy's observations).",
+   "need": "Better code from simple rules.",
+   "plat": [
+    "Anywhere"
+   ],
+   "rn": "Low risk. It is only a text file; no code runs.",
+   "type": "A CLAUDE.md file (a file of instructions)",
+   "win": [
+    "In Claude Code: `/plugin marketplace add forrestchang/andrej-karpathy-skills`",
+    "Then: `/plugin install andrej-karpathy-skills@karpathy-skills`",
+    "Or just put the `CLAUDE.md` file in your project folder."
+   ]
+  },
+  "R": {
+   "and": [
+    "GitHub par CLAUDE.md kholen aur text copy karein.",
+    "Claude app mein naya Project → instructions mein paste karein."
+   ],
+   "bani": "Agents baar-baar same galtiyan karte hain.",
+   "job": "Claude Code users.",
+   "kahan": "Software development.",
+   "kya": "Ek CLAUDE.md file jo Claude Code ki aam coding galtiyan kam karti hai (Karpathy ke observations se).",
+   "lang": [
+    [
+     "Markdown (sirf text)",
+     100.0
+    ]
+   ],
+   "need": "Simple rules se behtar code.",
+   "plat": [
+    "Kahin bhi"
+   ],
+   "r": "low",
+   "rn": "Low risk. Sirf text file hai, koi code nahi chalta.",
+   "t": "agent",
+   "type": "Ek CLAUDE.md file (instructions)",
+   "win": [
+    "Claude Code mein: `/plugin marketplace add forrestchang/andrej-karpathy-skills`",
+    "Phir: `/plugin install andrej-karpathy-skills@karpathy-skills`",
+    "Ya sirf `CLAUDE.md` file apne project folder mein rakh dein."
+   ]
+  },
+  "archived": "2027-01-02"
+ },
  "mvanhorn/last30days-skill": {
   "EN": {
    "and": [
@@ -6647,6 +7157,69 @@
   },
   "archived": "2026-12-10"
  },
+ "obra/superpowers": {
+  "EN": {
+   "and": [
+    "Not on a tablet."
+   ],
+   "bani": "Agents used to work randomly, without a process.",
+   "job": "Developers, tech leads.",
+   "kahan": "Software teams.",
+   "kya": "A full way of working for a coding agent: planning, testing and review, given as skills.",
+   "need": "Working with a clear process makes the work reliable.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "rn": "Low risk. It is in Anthropic's official plugin marketplace (add-on store).",
+   "type": "Claude Code plugin (an add-on with a set of skills)",
+   "win": [
+    "Type this in Claude Code: `/plugin install superpowers@claude-plugins-official`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Tablet par nahi."
+   ],
+   "bani": "Agents bina process ke random kaam karte the.",
+   "job": "Developers, tech leads.",
+   "kahan": "Software teams.",
+   "kya": "Coding agent ke liye poora kaam karne ka tareeka: planning, testing, review, skills ke roop mein.",
+   "lang": [
+    [
+     "Shell",
+     53.4
+    ],
+    [
+     "JavaScript",
+     38.4
+    ],
+    [
+     "Python",
+     4.7
+    ],
+    [
+     "Other",
+     3.5
+    ]
+   ],
+   "need": "Structured process se kaam reliable hota hai.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux"
+   ],
+   "r": "low",
+   "rn": "Low risk. Anthropic ke official plugin marketplace mein hai.",
+   "t": "agent",
+   "type": "Claude Code plugin (skills ka set)",
+   "win": [
+    "Claude Code mein likhein: `/plugin install superpowers@claude-plugins-official`"
+   ]
+  },
+  "archived": "2027-01-02"
+ },
  "openai/skills": {
   "EN": {
    "and": [
@@ -6770,6 +7343,75 @@
    ]
   },
   "archived": "2026-12-29"
+ },
+ "openclaw/openclaw": {
+  "EN": {
+   "and": [
+    "First set up the Gateway (the central connector) on your computer.",
+    "Then install the Android app and connect it to the Gateway (docs.openclaw.ai)."
+   ],
+   "bani": "Chatbots could only talk, not do work.",
+   "job": "Freelancers, people who automate tasks, people running small business work.",
+   "kahan": "Personal productivity, team automation (making tasks run by themselves).",
+   "kya": "An AI assistant that runs on your computer, talks with you in apps like WhatsApp, Telegram and Slack, and does tasks for you.",
+   "need": "People want AI to do tasks by itself in the apps they use every day.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android",
+    "iOS"
+   ],
+   "rn": "Medium risk. The agent gets wide access to your system and messaging apps. Keep its permissions limited.",
+   "type": "Personal AI assistant (a gateway, meaning a central connector, + apps)",
+   "win": [
+    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run).",
+    "Finish the setup wizard (step-by-step setup screens) that opens.",
+    "Open the control page with `openclaw dashboard`."
+   ]
+  },
+  "R": {
+   "and": [
+    "Pehle computer par Gateway set karein.",
+    "Phir Android app install karke Gateway se jodein (docs.openclaw.ai)."
+   ],
+   "bani": "Chatbot sirf baat karte the, kaam nahi.",
+   "job": "Freelancers, automation users, small business ops.",
+   "kahan": "Personal productivity, team automation.",
+   "kya": "Aapke computer par chalne wala AI assistant jo WhatsApp, Telegram, Slack jaisi apps mein aapse baat karta hai aur kaam karta hai.",
+   "lang": [
+    [
+     "TypeScript",
+     89.9
+    ],
+    [
+     "Swift",
+     4.3
+    ],
+    [
+     "Other",
+     5.8
+    ]
+   ],
+   "need": "Log chahte hain AI unki roz ki apps mein khud task kare.",
+   "plat": [
+    "Windows",
+    "Mac",
+    "Linux",
+    "Android",
+    "iOS"
+   ],
+   "r": "med",
+   "rn": "Medium risk. Agent ko system aur messaging apps par bada access milta hai. Permissions limit rakhein.",
+   "t": "agent",
+   "type": "Personal AI assistant (gateway + apps)",
+   "win": [
+    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai).",
+    "Jo onboarding wizard khule, use poora karein.",
+    "`openclaw dashboard` se control page kholen."
+   ]
+  },
+  "archived": "2027-01-02"
  },
  "openhackai/OpenHack": {
   "EN": {
