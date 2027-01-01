@@ -11364,6 +11364,196 @@
      ]
     ]
    }
+  },
+  "2027-01-02": {
+   "daily": {
+    "lbl": "Daily",
+    "src": "GitHub",
+    "upd": "2027-01-02",
+    "rows": [
+     [
+      "physicsdolphin/nv-uefi-unlocker",
+      "1.6k"
+     ],
+     [
+      "mattpocock/skills",
+      "1.1k"
+     ],
+     [
+      "firecrawl/firecrawl",
+      "912"
+     ],
+     [
+      "t8y2/motty",
+      "160"
+     ],
+     [
+      "AlexsJones/llmfit",
+      "37"
+     ],
+     [
+      "OpenBMB/MiniCPM-o",
+      "365"
+     ],
+     [
+      "KeygraphHQ/shannon",
+      "450"
+     ],
+     [
+      "soxoj/maigret",
+      "683"
+     ],
+     [
+      "google/osv-scanner",
+      "160"
+     ],
+     [
+      "LadybirdBrowser/ladybird",
+      "168"
+     ]
+    ]
+   },
+   "weekly": {
+    "lbl": "Weekly",
+    "src": "GitHub",
+    "upd": "2027-01-02",
+    "rows": [
+     [
+      "0x0funky/agent-sprite-forge",
+      "8.5k"
+     ],
+     [
+      "Thysrael/Horizon",
+      "8.4k"
+     ],
+     [
+      "opendatalab/MinerU",
+      "4.7k"
+     ],
+     [
+      "kalil0321/reverse-api-engineer",
+      "7.4k"
+     ],
+     [
+      "BitterSecurity/Decepticon",
+      "9.5k"
+     ],
+     [
+      "Panniantong/Agent-Reach",
+      "8.5k"
+     ],
+     [
+      "anhao/ai-pose-gallery-zh",
+      "2.6k"
+     ],
+     [
+      "nextlevelbuilder/ui-ux-pro-max-skill",
+      "8.2k"
+     ],
+     [
+      "shinyobjectz/raea",
+      "2.5k"
+     ],
+     [
+      "sergebulaev/linkedin-skills",
+      "2.9k"
+     ]
+    ]
+   },
+   "monthly": {
+    "lbl": "Monthly",
+    "src": "GitHub",
+    "upd": "2027-01-02",
+    "rows": [
+     [
+      "BitterSecurity/Decepticon",
+      "26.0k"
+     ],
+     [
+      "Leonxlnx/cinetic",
+      "15.2k"
+     ],
+     [
+      "jesdga95/basalt",
+      "8.9k"
+     ],
+     [
+      "0x0funky/agent-sprite-forge",
+      "9.4k"
+     ],
+     [
+      "langbot-app/LangBot",
+      "9.1k"
+     ],
+     [
+      "stablyai/orca",
+      "82.4k"
+     ],
+     [
+      "BaaRai/ARTEX",
+      "34.5k"
+     ],
+     [
+      "Thysrael/Horizon",
+      "9.6k"
+     ],
+     [
+      "google-gemini/demolab",
+      "8.9k"
+     ],
+     [
+      "openai/plugins",
+      "5.4k"
+     ]
+    ]
+   },
+   "yearly": {
+    "lbl": "Yearly",
+    "src": "Trendshift",
+    "upd": "2027-01-02",
+    "rows": [
+     [
+      "hindsightai/flywheel",
+      "2.0k"
+     ],
+     [
+      "poteto/brainmaxxing",
+      "3.4k"
+     ],
+     [
+      "iagoesteevezz/toysRust",
+      "844"
+     ],
+     [
+      "anomalyco/blood",
+      "34.9k"
+     ],
+     [
+      "Accio-org/SkyCUA",
+      "783"
+     ],
+     [
+      "starwalkercolumn/valorant-menu",
+      "1.5k"
+     ],
+     [
+      "yasirnoori/unslop-dashboard",
+      "938"
+     ],
+     [
+      "mino-minomushi/NatuPy",
+      "2.4k"
+     ],
+     [
+      "zzzgydi/verge",
+      "1.5k"
+     ],
+     [
+      "anomalyco/bleed",
+      "1.9k"
+     ]
+    ]
+   }
   }
  }
 }
