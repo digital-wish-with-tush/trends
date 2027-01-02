@@ -11554,6 +11554,196 @@
      ]
     ]
    }
+  },
+  "2027-01-03": {
+   "daily": {
+    "lbl": "Daily",
+    "src": "GitHub",
+    "upd": "2027-01-03",
+    "rows": [
+     [
+      "physicsdolphin/nv-uefi-unlocker",
+      "2.0k"
+     ],
+     [
+      "soxoj/maigret",
+      "832"
+     ],
+     [
+      "NVIDIA/SkillEvaluator",
+      "783"
+     ],
+     [
+      "firecrawl/firecrawl",
+      "1.1k"
+     ],
+     [
+      "hatchet-dev/hatchet",
+      "403"
+     ],
+     [
+      "mattpocock/skills",
+      "1.5k"
+     ],
+     [
+      "shinyobjectz/raea",
+      "616"
+     ],
+     [
+      "LadybirdBrowser/ladybird",
+      "399"
+     ],
+     [
+      "AlexsJones/llmfit",
+      "385"
+     ],
+     [
+      "anefzaoui/misterdownloadmanager",
+      "383"
+     ]
+    ]
+   },
+   "weekly": {
+    "lbl": "Weekly",
+    "src": "GitHub",
+    "upd": "2027-01-03",
+    "rows": [
+     [
+      "0x0funky/agent-sprite-forge",
+      "9.3k"
+     ],
+     [
+      "Thysrael/Horizon",
+      "7.8k"
+     ],
+     [
+      "opendatalab/MinerU",
+      "5.3k"
+     ],
+     [
+      "BitterSecurity/Decepticon",
+      "9.9k"
+     ],
+     [
+      "kalil0321/reverse-api-engineer",
+      "7.0k"
+     ],
+     [
+      "shinyobjectz/raea",
+      "3.6k"
+     ],
+     [
+      "Panniantong/Agent-Reach",
+      "8.7k"
+     ],
+     [
+      "anhao/ai-pose-gallery-zh",
+      "2.9k"
+     ],
+     [
+      "sergebulaev/linkedin-skills",
+      "3.1k"
+     ],
+     [
+      "OpenBMB/VoxCPM",
+      "2.6k"
+     ]
+    ]
+   },
+   "monthly": {
+    "lbl": "Monthly",
+    "src": "GitHub",
+    "upd": "2027-01-03",
+    "rows": [
+     [
+      "BitterSecurity/Decepticon",
+      "26.8k"
+     ],
+     [
+      "Leonxlnx/cinetic",
+      "15.6k"
+     ],
+     [
+      "magnitudedev/magnitude",
+      "17.3k"
+     ],
+     [
+      "jesdga95/basalt",
+      "9.1k"
+     ],
+     [
+      "0x0funky/agent-sprite-forge",
+      "10.2k"
+     ],
+     [
+      "langbot-app/LangBot",
+      "9.2k"
+     ],
+     [
+      "kalil0321/reverse-api-engineer",
+      "13.1k"
+     ],
+     [
+      "stablyai/orca",
+      "81.9k"
+     ],
+     [
+      "Thysrael/Horizon",
+      "9.9k"
+     ],
+     [
+      "BaaRai/ARTEX",
+      "34.1k"
+     ]
+    ]
+   },
+   "yearly": {
+    "lbl": "Yearly",
+    "src": "Trendshift",
+    "upd": "2027-01-03",
+    "rows": [
+     [
+      "hindsightai/flywheel",
+      "2.7k"
+     ],
+     [
+      "zzzgydi/verge",
+      "3.4k"
+     ],
+     [
+      "anomalyco/blood",
+      "38.3k"
+     ],
+     [
+      "iagoesteevezz/toysRust",
+      "1.9k"
+     ],
+     [
+      "chayanforyou/OpenScanner",
+      "2.5k"
+     ],
+     [
+      "poteto/brainmaxxing",
+      "4.6k"
+     ],
+     [
+      "yasirnoori/unslop-dashboard",
+      "1.9k"
+     ],
+     [
+      "Accio-org/SkyCUA",
+      "1.7k"
+     ],
+     [
+      "colombo-77/Trapman",
+      "3.3k"
+     ],
+     [
+      "anomalyco/bleed",
+      "2.7k"
+     ]
+    ]
+   }
   }
  }
 }
