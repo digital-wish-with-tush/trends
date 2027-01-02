@@ -1227,6 +1227,65 @@
   },
   "archived": "2026-12-19"
  },
+ "KeygraphHQ/shannon": {
+  "EN": {
+   "and": [
+    "The README gives no Android install steps; it is a command-line tool that needs Docker and Node.js.",
+    "Please see the official README."
+   ],
+   "bani": "Security testing is slow and costly. Shannon automates reading code, finding attack paths and testing them. Its rule is 'No exploit, no report', so a finding needs proof.",
+   "job": "security researchers, developers, DevOps, founders",
+   "kahan": "Security checks of your own web apps and APIs, and CI/CD pipelines (automatic build and test steps).",
+   "kya": "An AI 'pentester' (a program that tries to break into a website to find weak spots). It reads your app's source code and runs real attacks to prove each weakness.",
+   "need": "Teams that want to check their own app before release. Example: a startup tests its login page before launch day.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows (Docker + Node.js)"
+   ],
+   "rn": "High risk because this tool runs real exploits (question 1). The README itself warns to use it only on apps you own or have written permission to test, never on production. You also need an AI provider key.",
+   "type": "AI pentest tool (command line)",
+   "win": [
+    "Install Docker and Node.js 22+ first, then run: `npx @keygraph/shannon@latest`",
+    "You need an AI provider key; test only apps you own or have permission for."
+   ]
+  },
+  "R": {
+   "and": [
+    "README mein Android install step nahi diya gaya; ye command-line tool hai jise Docker aur Node.js chahiye.",
+    "Official README dekhein."
+   ],
+   "bani": "Security testing mehengi aur dheemi hoti hai. Shannon ne source code padhkar attack paths dhoondhne aur unhe test karne ka kaam automate kiya. 'No exploit, no report' naam ka rule hai, yani proof ke bina finding nahi aati.",
+   "job": "security researchers, developers, DevOps, founders",
+   "kahan": "Apne hi web apps aur APIs ki security testing, CI/CD pipelines.",
+   "kya": "Ek AI pentester jo web app aur API ke source code ko dekhta hai aur asli exploits chalakar vulnerabilities prove karta hai.",
+   "lang": [
+    [
+     "TypeScript",
+     98.6
+    ],
+    [
+     "Other",
+     1.4
+    ]
+   ],
+   "need": "Jin teams ko release se pehle apne hi app ki security check karni hai. Example: ek startup apna login page launch se pehle test karwana chahta hai.",
+   "plat": [
+    "Linux",
+    "macOS",
+    "Windows (Docker + Node.js)"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki ye exploits chalane wala security tool hai (sawaal 1). README khud warning deta hai ki ise sirf apne ya likhit permission wale systems par chalayein, production par nahi. AI provider ki key bhi chahiye.",
+   "t": "sec",
+   "type": "AI pentest tool (command line)",
+   "win": [
+    "Pehle Docker aur Node.js 22+ install karein, phir: `npx @keygraph/shannon@latest`",
+    "AI provider ki key chahiye; sirf apne ya permission wale app par chalayein."
+   ]
+  },
+  "archived": "2027-01-03"
+ },
  "MengTo/Skills": {
   "EN": {
    "and": [
@@ -1865,68 +1924,76 @@
   },
   "archived": "2026-12-07"
  },
- "OpenBMB/VoxCPM": {
+ "OpenBMB/MiniCPM-o": {
   "EN": {
    "and": [
-    "Android phones and tablets lack native PyTorch and CUDA GPU support for local execution.",
-    "For Android apps, host the model on a Linux GPU server and connect via API."
+    "Please see the official README for mobile and on-device deployment instructions."
    ],
-   "bani": "Traditional TTS systems break down text into discrete tokens, which can result in unnatural speech. OpenBMB developed VoxCPM2 with 2 billion parameters trained on over 2 million hours of multilingual speech data. Built on the MiniCPM-4 architecture, it delivers studio-quality 48kHz audio output.",
-   "job": "developers, AI engineers, content creators, researchers",
-   "kahan": "Media production, podcast creation, audiobook generation, virtual assistant development, multilingual audio apps.",
-   "kya": "VoxCPM2 is an end-to-end diffusion autoregressive Text-to-Speech (TTS) AI model that directly generates 48kHz natural voice audio from text. It operates without discrete speech tokens and supports 30 languages. Key features include Voice Design (creating new voices using text descriptions) and Controllable Voice Cloning (cloning audio timbre while controlling speed and emotion).",
-   "need": "Try this tool if you need multilingual voiceovers, unique voice design for creative projects, or speech cloning capabilities. For example, typing `(A young woman, gentle and sweet voice)Hello, welcome!` synthesizes a complete voice audio file using only a text prompt without needing a reference sound file.",
+   "bani": "Traditional multi-modal AI setups used separate models for speech, vision, and text, creating noticeable delays during conversation. To fix this, OpenBMB built a single native full-duplex system where seeing, hearing, thinking, and speaking happen simultaneously.",
+   "job": "developers, AI engineers, automation builders, researchers, AI learners, voice AI developers",
+   "kahan": "AI research labs, customer support platforms, interactive teaching tools, smart devices.",
+   "kya": "MiniCPM-o 5.5 is an omni-modal AI agent model that can see, hear, and speak at the same time. Built on a 35B-A3B Mixture of Experts (MoE) system, it allows real-time interactive responses while processing video, audio, and text input.",
+   "need": "Developers building voice and vision assistants who need instant interactive responses should try this. For example, creating a virtual tutor that watches a student solve a math problem on screen and gives immediate spoken guidance.",
    "plat": [
+    "Web app",
     "Linux",
-    "Windows",
-    "Python"
+    "macOS",
+    "Windows"
    ],
-   "rn": "Low risk tool. It runs locally as a standard open-source Python package. Keep in mind that executing the 2B parameter model requires a system equipped with a compatible GPU, PyTorch, and CUDA.",
-   "type": "Tokenizer-free Text-to-Speech (TTS) AI model",
+   "rn": "Low risk because this is an open-source AI model release without hidden installer scripts or intrusive account access. Running it locally requires high-end graphics hardware (GPU), though it can also be tested online via their web playground.",
+   "type": "Native full-duplex omni-modal AI model",
    "win": [
-    "Ensure your system has Python 3.10-3.12, PyTorch 2.5.0+ and CUDA 12.0+.",
-    "Run in terminal: `pip install voxcpm`",
-    "To download from ModelScope, run: `pip install modelscope`",
-    "Use in Python script: `VoxCPM.from_pretrained(\"openbmb/VoxCPM2\")`"
+    "Please see the official README: download model weights from Hugging Face and run using Transformers or llama.cpp-omni.",
+    "Set up a Python environment with PyTorch support."
    ]
   },
   "R": {
    "and": [
-    "Android mobile ya tablet par CUDA GPU aur PyTorch compatibility na hone se locally nahi chalega.",
-    "Android apps ke liye model ko Linux GPU server par Host karke API integration karein."
+    "Official README dekhein: Android par direct run karne ka guide README mein dekhein."
    ],
-   "bani": "Normal TTS models text ko discrete speech tokens mein convert karte hain jisse generated audio robot-like lag sakti hai. OpenBMB ne VoxCPM2 ko 2 billion parameters aur 2 million hours se zyada multilingual speech data par train kiya hai. MiniCPM-4 backbone par bane is system se high-quality 48kHz studio audio output milta hai.",
-   "job": "developers, AI engineers, content creators, researchers",
-   "kahan": "Media production, podcast creation, audiobook generation, virtual assistant development, multilingual audio apps.",
-   "kya": "VoxCPM2 ek end-to-end diffusion autoregressive Text-to-Speech (TTS) AI model hai jo text se direct 48kHz natural voice audio generate karta hai. Isme discrete speech tokens ki zaroorat nahi hoti aur yeh 30 languages support karta hai. Iske main features hain: Voice Design (jisme text description dekar aawaz create ki ja sakti hai) aur Controllable Voice Cloning (jahan reference audio se voice clone karke speed aur emotion control kar sakte hain).",
+   "bani": "Voice aur vision AI systems mein pehle alag-alag models (audio, vision, aur text ke liye) jodkar kaam karna padta tha, jisse latency aur delay aata tha. Is problem ko solve karne ke liye OpenBMB ne native full-duplex omni-modal architecture banaya hai, jisse model ek saath sunkar, dekhkar aur bolkar respond kar sake.",
+   "job": "developers, AI engineers, automation builders, researchers, AI learners, voice AI developers",
+   "kahan": "AI research labs, customer support software, smart assistant products, robotics, education tools.",
+   "kya": "MiniCPM-o 5.5 ek omni-modal AI agent model hai jo ek saath dekh sakta hai, sun sakta hai aur bol sakta hai. Iska 35B-A3B MoE (Mixture of Experts) architecture model ko live conversation aur visual data ke saath real-time mein think aur act karne ki ability deta hai.",
    "lang": [
     [
      "Python",
-     99.5
+     69.8
+    ],
+    [
+     "Vue",
+     11.8
+    ],
+    [
+     "JavaScript",
+     11.2
+    ],
+    [
+     "Shell",
+     3.6
     ],
     [
      "Other",
-     0.5
+     3.6
     ]
    ],
-   "need": "Agar aapko multilingual voiceover generate karne hain, custom voice characters design karne hain ya existing voice clone karni hai to is model ko try karein. Real-world example: aap `(A young woman, gentle and sweet voice)Hello, welcome!` text prompt dekar bina kisi audio sample ke new synthetic voice generate kar sakte hain.",
+   "need": "Agar aapko real-time voice aur vision agents banane hain jo interactive conversation kar sakein, to yeh model try karna chahiye. For example, ek customer support bot jo user ki screen dekhkar voice instructions de sake.",
    "plat": [
+    "Web app",
     "Linux",
-    "Windows",
-    "Python"
+    "macOS",
+    "Windows"
    ],
    "r": "low",
-   "rn": "Low risk tool hai. Yeh local Python environment mein chalne wala standard open-source library hai. Dhyaan rakhein ki 2B parameter model run karne ke liye PyTorch, CUDA GPU support aur fast internet connectivity ki zaroorat hoti hai.",
-   "t": "media",
-   "type": "Tokenizer-free Text-to-Speech (TTS) AI model",
+   "rn": "Low risk kyunki yeh ek open-weight AI model repository hai jisme koi unwanted root scripts ya high permissions ki requirement nahi hai. Local setup ke liye heavy hardware ya GPU ki zarurat hoti hai, lekin official web platform par bina local installation ke try kiya ja sakta hai.",
+   "t": "agent",
+   "type": "Native full-duplex omni-modal AI model",
    "win": [
-    "System par Python 3.10-3.12, PyTorch 2.5.0+ aur CUDA 12.0+ setup karein.",
-    "Terminal mein command chalayein: `pip install voxcpm`",
-    "ModelScope se download karne ke liye command chalayein: `pip install modelscope`",
-    "Python script mein code likhein: `VoxCPM.from_pretrained(\"openbmb/VoxCPM2\")`"
+    "Official README dekhein: is model ko run karne ke liye Hugging Face se weights download karein aur Transformers ya llama.cpp-omni use karein.",
+    "Python environment install karein aur PyTorch setup karein."
    ]
   },
-  "archived": "2027-01-01"
+  "archived": "2027-01-03"
  },
  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
   "EN": {
@@ -4856,6 +4923,73 @@
   },
   "archived": "2026-12-19"
  },
+ "google-gemini/demolab": {
+  "EN": {
+   "and": [
+    "System Requirements: Requires a terminal emulator like Termux on Android with Node.js.",
+    "Run the skill command in Termux: `npx skills add google-gemini/demolab --skill deep-research`",
+    "Run the plugin command inside Claude Code or CLI client: `/plugin install demolab@demolab`"
+   ],
+   "bani": "When giving complex tasks to AI coding agents, developers often have to write long prompts repeatedly to specify design rules or research procedures. The Gemini team created this set of lightweight reusable skills to solve this issue. They built and tested these skills so AI models can produce higher quality visual designs, charts, and research reports consistently.",
+   "job": "developers, web developers, AI engineers, Claude Code users, automation builders",
+   "kahan": "Web development agencies, AI research labs, content publishing, automated report building, creative design studios",
+   "kya": "This repository is a collection of creative, frontend, and experimental agent skills built by the Gemini team. It contains specialized skills such as deep-research, gemini-frontend-design, nano-banana-parallax, and research-visuals. These skills give your AI coding agent reusable design rules, parallel deep research methods, and scroll-driven 2.5D parallax website creation instructions without cluttering every prompt.",
+   "need": "If you want to build web interfaces or multi-agent research reports using AI coding assistants, this collection will help you. One everyday example is asking your coding agent to build a new landing page; applying the `gemini-frontend-design` skill lets the agent follow proven layout, typography, and visual rules automatically to write clean web code.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Antigravity",
+    "OpenAI Codex",
+    "Node.js"
+   ],
+   "rn": "Low risk because this is a set of open-source prompt skills and plugins intended for standard coding agents and CLI tools. The README disclaimer notes that this is not an officially supported Google product and is not eligible for the Google OSS Vulnerability Rewards Program.",
+   "type": "AI Agent Skills & Demo Tools",
+   "win": [
+    "System Requirements: Requires Node.js installed on your computer.",
+    "To install a specific skill, run: `npx skills add google-gemini/demolab --skill deep-research`",
+    "To install in Claude Code, run: `/plugin install demolab@demolab`"
+   ]
+  },
+  "R": {
+   "and": [
+    "System Requirements: Android phone par Termux ya terminal environment ki zarurat hoti hai.",
+    "Termux mein Node.js ke saath run karein: `npx skills add google-gemini/demolab --skill deep-research`",
+    "Claude Code ya supported CLI client ke andar plugin install command run karein: `/plugin install demolab@demolab`"
+   ],
+   "bani": "AI coding agents ko jab complex tasks diye jaate hain, to unhe har baar lambe prompts mein design guidance ya research steps samjhane padte hain. Gemini team ne is problem ko solve karne ke liye lightweight reusable skills ka set banaya. Unhone in skills ko design aur test kiya taaki AI models visual designs, graphics aur research reports ko bettar quality ke saath generate kar sakein.",
+   "job": "developers, web developers, AI engineers, Claude Code users, automation builders",
+   "kahan": "Web development agencies, AI research labs, content publishing, automated report building, creative design studios",
+   "kya": "Yeh repository Gemini team ke creative, frontend aur experimental agent skills ka ek collection hai. Isme deep-research, gemini-frontend-design, nano-banana-parallax aur research-visuals jaise specialized skills shamil hain. In skills ki madad se aap apne AI coding agent ko visual design direction, parallel deep research capabilities aur scroll-driven 2.5D parallax websites banane ke guidance de sakte hain bina har prompt ko heavy banaye.",
+   "lang": [
+    [
+     "JavaScript",
+     87.5
+    ],
+    [
+     "Python",
+     12.5
+    ]
+   ],
+   "need": "Agar aap AI coding assistants ki madad se standout web interfaces ya deep research reports banana chahte hain, to yeh collection aapke kaam aayega. Iska ek everyday example hai: jab aap apne coding agent ko ek naye web app ka frontend design karne ko bolte hain, to `gemini-frontend-design` skill use karke agent automatic layout, typography aur colors ke best practices follow karke clean website code likhta hai.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Antigravity",
+    "OpenAI Codex",
+    "Node.js"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki yeh open-source prompts aur skills ka collection hai jo official coding agents aur CLI tools ke saath kaam karta hai. README ke disclaimer mein bataya gaya hai ki yeh Google ka officially supported product nahi hai aur Google OSS Vulnerability Rewards Program ke under covered nahi hai.",
+   "t": "agent",
+   "type": "AI Agent Skills & Demo Tools",
+   "win": [
+    "System Requirements: Node.js computer par installed hona chahiye.",
+    "Specific skill install karne ke liye command run karein: `npx skills add google-gemini/demolab --skill deep-research`",
+    "Claude Code mein install karne ke liye run karein: `/plugin install demolab@demolab`"
+   ]
+  },
+  "archived": "2027-01-03"
+ },
  "google-gemini/gemini-skills": {
   "EN": {
    "and": [
@@ -5322,77 +5456,6 @@
    ]
   },
   "archived": "2027-01-01"
- },
- "hatchet-dev/hatchet": {
-  "EN": {
-   "and": [
-    "No Android installation method is mentioned in the README, please check the official README."
-   ],
-   "bani": "When applications run heavy background jobs or AI workflows, server crashes or errors often cause lost work. Hatchet was built to handle background job queues cleanly, offering automatic retries and live logging so background work completes reliably even if an instance fails.",
-   "job": "DevOps, AI engineers, developers, automation builders, QA testers, backend engineers",
-   "kahan": "E-commerce software, AI SaaS platforms, data pipelines, enterprise tech",
-   "kya": "Hatchet is an orchestration engine (a system that organizes and manages background tasks) designed for AI agents and long-running workflows. It supports Python, TypeScript, Go, and Ruby applications, providing task queuing, automatic retries, durability, real-time monitoring, and logging.",
-   "need": "Anyone building apps with long-running tasks or AI agents should try Hatchet to make their background workflows fault-tolerant. For example, you can use it to build a bulk email processor where any failed email delivery gets automatically retried without stopping the rest of the queue.",
-   "plat": [
-    "Docker",
-    "Linux",
-    "macOS",
-    "WSL",
-    "Python",
-    "TypeScript",
-    "Go",
-    "Ruby",
-    "Hatchet Cloud"
-   ],
-   "rn": "Medium risk because the quick setup installer runs a shell script directly from the internet (question 3). Running Hatchet locally also requires Docker to be installed on your system. Always review installation scripts before running them.",
-   "type": "Background task and AI agent orchestration engine (system to run background jobs smoothly)",
-   "win": [
-    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
-   ]
-  },
-  "R": {
-   "and": [
-    "Android par chalane ka koi tareeqa README mein nahi bataya gaya hai, isliye official README dekhein."
-   ],
-   "bani": "Jab apps complex AI agents ya heavy background jobs chalate hain, to server crash hone par kaam beech mein adak jata hai. Hatchet ko is problem ko solve karne ke liye banaya gaya hai taaki tasks background mein safe rahein, fail hone par retry hon aur unki monitoring live ki ja sake. Isko Hatchet Cloud par chalaya ja sakta hai ya khud ke server par self-host kiya ja sakta hai.",
-   "job": "DevOps, AI engineers, developers, automation builders, QA testers, backend engineers",
-   "kahan": "E-commerce startups, AI SaaS platforms, data processing services, financial tech apps",
-   "kya": "Hatchet ek orchestration engine (kaam ko step-by-step line mein lagane aur chalane wala system) hai jo background tasks, AI agents aur long-running workflows ko manage karta hai. Ye Python, TypeScript, Go aur Ruby support karta hai aur tasks ko bina kisi rukaawat ke scale par run karta hai. Isme queuing, automatic retries, live monitoring aur logging features milte hain.",
-   "lang": [
-    [
-     "Go",
-     86.2
-    ],
-    [
-     "PLpgSQL",
-     10.4
-    ],
-    [
-     "Other",
-     3.4
-    ]
-   ],
-   "need": "Agar aap heavy background jobs ya AI workflows run kar rahe hain aur chaos se bachna chahte hain, to isko try karein. Ek real example: ek automated image processing server jahan 1,000 photos process karni hain, agar ek photo failure ho jaye to Hatchet use automatically retry kar deta hai bina puri processing ko roke.",
-   "plat": [
-    "Docker",
-    "Linux",
-    "macOS",
-    "WSL",
-    "Python",
-    "TypeScript",
-    "Go",
-    "Ruby",
-    "Hatchet Cloud"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki install command internet se seedhi script run karti hai (sawaal 3). Local setup ke liye Docker ka pehle se install hona zaroori hai. Production mein use karne se pehle self-hosting docs aur scripts ko dhyaan se check karein.",
-   "t": "infra",
-   "type": "Background task aur AI agent orchestration engine (tasks ko background mein run aur control karne ka system)",
-   "win": [
-    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
-   ]
-  },
-  "archived": "2027-01-02"
  },
  "helm/helm": {
   "EN": {
@@ -6389,77 +6452,6 @@
   },
   "archived": "2026-12-30"
  },
- "magnitudedev/magnitude": {
-  "EN": {
-   "and": [
-    "Please see the official README",
-    "The README gives no steps for Android."
-   ],
-   "bani": "Large AI models often do not fit in one graphics card's memory, so normal computers cannot run them. This project spreads the model over GPU, RAM and SSD so one ordinary machine can still do the job.",
-   "job": "developers, AI engineers, AI learners, researchers, founders",
-   "kahan": "Small software teams, research labs and freelancers who want to run AI on their own hardware (inference means getting answers out of a model).",
-   "kya": "A program that runs big open AI models on your own Mac or PC. It splits the model's work across the graphics card (GPU), memory (RAM) and the SSD drive.",
-   "need": "Some people want AI on their own computer to save cloud costs or keep data private. Example: a small shop owner wants customer notes summarized without sending them to another company. The README says it works on Apple Silicon, NVIDIA, AMD, Intel or only a CPU.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "rn": "Medium risk because the command-line install runs a script from the internet (question 3). The installers come from the official magnitude.dev site, so download only from there.",
-   "type": "Open source inference engine (desktop app + CLI)",
-   "win": [
-    "The README links a Windows x64 installer on magnitude.dev; use only that official page.",
-    "Please see the official README: this project's installer runs a script from the internet, so the command is not shown here (why: if the website changes, a wrong script could run)."
-   ]
-  },
-  "R": {
-   "and": [
-    "Official README dekhein",
-    "Android ke liye README mein koi step nahi diya gaya."
-   ],
-   "bani": "Bade AI models ko normal computer par chalana mushkil hota hai kyunki ek jagah (GPU memory) kam padti hai. Is project ne model ko GPU, RAM aur SSD mein bhaag-bhaag karke rakhne ka tareeka banaya, taaki ek hi machine par kaam chal jaye.",
-   "job": "developers, AI engineers, AI learners, researchers, founders",
-   "kahan": "Chhoti software teams, research labs aur freelancers jo apne hardware par AI chalana chahte hain (inference = model se jawab nikalna).",
-   "kya": "Bade open AI models ko aapke apne Mac ya PC par chalane wala engine. Model ka kaam GPU, RAM aur SSD mein baant deta hai.",
-   "lang": [
-    [
-     "TypeScript",
-     44.3
-    ],
-    [
-     "Rust",
-     37.1
-    ],
-    [
-     "Python",
-     6.3
-    ],
-    [
-     "CUDA",
-     5.5
-    ],
-    [
-     "Other",
-     6.8
-    ]
-   ],
-   "need": "Jo log cloud ka kharcha ya privacy ki chinta nahi chahte, wo apne laptop par model chalana chahte hain. Jaise ek chhota business apne customer notes ko bahar bheje bina AI se summarize karwana chahta hai. README mein likha hai ki yeh Apple Silicon, NVIDIA, AMD, Intel ya sirf CPU par chalta hai.",
-   "plat": [
-    "Windows",
-    "Mac",
-    "Linux"
-   ],
-   "r": "med",
-   "rn": "Medium risk kyunki CLI install ki command internet se seedhi script chalati hai (sawaal 3). Installer files official magnitude.dev se aati hain; wahi se download karein.",
-   "t": "infra",
-   "type": "Open source inference engine (desktop app + CLI)",
-   "win": [
-    "README mein Windows x64 installer ka download link magnitude.dev par hai; wahi official page use karein.",
-    "Official README dekhein: is project ka installer internet se script chalata hai, isliye command yahan nahi di gayi (kyun: website badal jaye to galat script chal sakti hai)."
-   ]
-  },
-  "archived": "2026-12-23"
- },
  "meta/astryx": {
   "EN": {
    "and": [
@@ -6579,6 +6571,63 @@
    ]
   },
   "archived": "2026-12-07"
+ },
+ "mino-minomushi/NatuPy": {
+  "EN": {
+   "and": [
+    "Install Python 3.9+ inside Termux on Android",
+    "`pip install git+https://github.com/mino-minomushi/NatuPy`"
+   ],
+   "bani": "Adding realistic movement to 3D avatars used to require complex structural physics calculations that took minutes per animation frame. Made by mino-minomushi, NatuPy was created as a lightweight alternative that runs purely in standard Python 3.9+ without needing a display server or specialized graphics hardware.",
+   "job": "developers, 3D animators, game developers, artists, researchers",
+   "kahan": "Game studios, 3D animation studios, VFX pipelines, character animation research",
+   "kya": "NatuPy is a pure Python library that simulates natural body motion for 3D avatars using lightweight mathematical equations. It replaces long structural physics calculations (finite element analysis or FEM) with fast per-frame equations that compute the movement of 19 surface points in about 1 millisecond. It supports 9 body volume sizes across 4 clothing conditions.",
+   "need": "3D animators and game developers who need automated body physics simulation without massive computational overhead will find this useful. Practical example: feeding character movement data from Blender or Unreal Engine into the library to calculate updated 3D coordinate offsets for 19 surface points.",
+   "plat": [
+    "Python",
+    "Windows",
+    "Linux",
+    "macOS"
+   ],
+   "rn": "Medium risk because it is designed specifically for adult body 3D character motion (question 5). The underlying mathematical model was compared against computer simulations rather than measurements on actual human subjects, so it must not be used for medical purposes or commercial garment performance claims.",
+   "type": "3D Avatar Physics Library",
+   "win": [
+    "Install Python 3.9 or higher",
+    "`pip install git+https://github.com/mino-minomushi/NatuPy`"
+   ]
+  },
+  "R": {
+   "and": [
+    "Termux terminal mein Python 3.9+ environment setup karein",
+    "`pip install git+https://github.com/mino-minomushi/NatuPy`"
+   ],
+   "bani": "3D games aur animation mein realistic body movement dikhane ke liye heavy rendering aur continuous physical simulation ki zaroorat hoti thi jisme har frame ke liye minutes lagte the. Made by mino-minomushi, NatuPy ko build kiya gaya hai taaki bina kisi heavy visual engine ya display render ke, pure Python 3.9+ standard library se tez output mil sake.",
+   "job": "developers, 3D animators, game developers, artists, researchers",
+   "kahan": "Game studios, 3D animation studios, VFX pipelines, character animation research",
+   "kya": "NatuPy ek pure Python library hai jo 3D avatars ke natural body motion ko fast equations se simulate karti hai. Yeh heavy finite element analysis physics model ko lightweight equations mein badal deti hai, jisse per frame 1 millisecond mein 19 surface points ka displacement calculate ho jata hai. Isme 9 farklı sizes aur 4 apparel conditions ka support milta hai.",
+   "lang": [
+    [
+     "Python",
+     100.0
+    ]
+   ],
+   "need": "3D character creators, game developers aur visual simulation engineers ko automatic secondary motion calculate karne ke liye iski need hoti hai. Practical example: Blender ya Unity mein chest bone motion data dekar 19 surface positions ki real-time offset location CSV file ya python dictionary format mein prapt karna.",
+   "plat": [
+    "Python",
+    "Windows",
+    "Linux",
+    "macOS"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki yeh specific adult body 3D avatars ke physics calculation ke liye hai (sawaal 5). Is tool ke formulas computer simulation par base hain aur real human physical measurements par test nahi hue hain, isliye medical decisions ya real clothing design claims ke liye iska istemal nahi karna chahiye.",
+   "t": "media",
+   "type": "3D Avatar Physics Library",
+   "win": [
+    "Python 3.9 ya naya version setup karein",
+    "`pip install git+https://github.com/mino-minomushi/NatuPy`"
+   ]
+  },
+  "archived": "2027-01-03"
  },
  "mksglu/context-mode": {
   "EN": {
@@ -7035,6 +7084,79 @@
   },
   "archived": "2026-12-05"
  },
+ "nextlevelbuilder/ui-ux-pro-max-skill": {
+  "EN": {
+   "and": [
+    "Please see the official README: this CLI tool is designed for desktop AI coding environments."
+   ],
+   "bani": "AI coding assistants often produce generic or poorly structured UI layouts because they lack specialized design rules.\n\nMade by nextlevelbuilder, this tool gives AI agents a set of 194 design rules and 80 UI styles, ensuring generated code follows proper layout, color contrast, and usability standards.",
+   "job": "developers, web developers, AI engineers, designers, Claude Code users, UI/UX designers",
+   "kahan": "Web development agencies, SaaS app design, frontend component development, indie developer projects.",
+   "kya": "This project is an AI skill and CLI tool that equips AI coding assistants (such as Claude Code, Cursor, and Windsurf) with professional UI/UX design rules. It includes 194 reasoning rules and 80 searchable UI styles so your AI helper creates visually consistent and user-friendly web interfaces. You can easily set it up using npm commands across various supported AI tools.",
+   "need": "Ideal for frontend developers and creators who want their AI code assistants to write professional-looking UI components.\n\nEveryday example: When prompting an AI to generate a pricing card component, this skill ensures the AI applies correct spacing, typography hierarchy, and accessible button designs.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Node.js",
+    "Terminal"
+   ],
+   "rn": "Low risk. The tool is distributed as a standard npm package and editor plugin with no direct remote script downloads or unsafe execution.",
+   "type": "AI design intelligence skill and CLI tool",
+   "win": [
+    "npm install -g ui-ux-pro-max-cli",
+    "uipro init --ai claude"
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: yeh CLI tool desktop AI coding environments ke liye design kiya gaya hai."
+   ],
+   "bani": "Jab developers AI se frontend code ya UI screen banwate hain, toh aksar AI plain, inconsistent, ya poor usability wala design generate karta hai.\n\nIs problem ko solve karne ke liye Made by nextlevelbuilder ne yeh project banaya hai. Ismein 194 detailed UI/UX rules aur 80 styles ka collection hai jo aapke AI assistant ko professional design decision lene mein help karta hai.",
+   "job": "developers, web developers, AI engineers, designers, Claude Code users, UI/UX designers",
+   "kahan": "Web development agencies, SaaS product development, frontend design systems, indie hacker projects.",
+   "kya": "Yeh ek AI skill aur CLI tool hai jo AI coding assistants (jaise Claude Code, Cursor, aur Windsurf) ko UI/UX design ki intelligence deta hai. Ismein 194 reasoning rules aur 80 searchable UI styles milte hain, jisse aapka AI assistant behtar frontend interfaces, design systems, aur user-friendly app layouts generate kar sakta hai. Isko CLI command `npm install -g ui-ux-pro-max-cli` se install karke alag-alag AI tools ke saath configure kiya ja sakta hai.",
+   "lang": [
+    [
+     "Python",
+     82.8
+    ],
+    [
+     "TypeScript",
+     7.6
+    ],
+    [
+     "JavaScript",
+     5.9
+    ],
+    [
+     "HTML",
+     3.4
+    ],
+    [
+     "Other",
+     0.3
+    ]
+   ],
+   "need": "Yeh un web developers aur designers ke liye useful hai jo apne AI coding workflow se high-quality UI/UX components banwana chahte hain.\n\nEveryday example: Agar aap apne dashboard ke liye modern dark-mode table banwana chahte hain, toh yeh skill aapke AI assistant ko sahi spacing, contrast, aur color rules suggest karke ek polished React component likhne mein help karega.",
+   "plat": [
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Node.js",
+    "Terminal"
+   ],
+   "r": "low",
+   "rn": "Low risk. Yeh ek open-source CLI tool aur skill package hai jo standard npm registry ya editor plugin mechanism se install hota hai. Koi suspicious remote script execution nahi hai.",
+   "t": "agent",
+   "type": "AI design intelligence skill and CLI tool",
+   "win": [
+    "npm install -g ui-ux-pro-max-cli",
+    "uipro init --ai claude"
+   ]
+  },
+  "archived": "2027-01-03"
+ },
  "nginx/nginx": {
   "EN": {
    "and": [
@@ -7219,6 +7341,71 @@
    ]
   },
   "archived": "2027-01-02"
+ },
+ "openai/plugins": {
+  "EN": {
+   "and": [
+    "Please see the official README: this Codex plugin repository is aimed at developer workflows, and Android commands are not stated."
+   ],
+   "bani": "Building plugins to connect an AI tool (like Codex) with everyday work applications (like Figma or Notion) usually requires setting up complex configuration files from scratch. OpenAI created this repository to provide standard plugin structures (like manifests, skills, and commands) that developers can copy and build upon.",
+   "job": "developers, AI engineers, iOS developers, web developers, Codex users",
+   "kahan": "Software development, UI/UX design, mobile app development, content management",
+   "kya": "This is an official OpenAI repository containing example plugins for the Codex AI tool. It offers sample plugins for Figma design integrations, Notion organization, iOS and macOS app development, Expo apps, Netlify, Remotion, and Google Slides.",
+   "need": "Developers and software builders who use Codex and want to connect it to tools like Figma or Notion will find this useful. For example, if you want your AI assistant to read design rules from Figma or help organize meeting notes in Notion, you can study these reference plugins.",
+   "plat": [
+    "Codex",
+    "macOS",
+    "iOS",
+    "Web app"
+   ],
+   "rn": "Low risk because this is an official repository providing standard configuration files, manifests, and reference code for plugins.",
+   "type": "A collection of Codex plugin examples and templates",
+   "win": [
+    "Please see the official README: specific install commands are not listed in the README excerpt, as this repo contains plugin template files."
+   ]
+  },
+  "R": {
+   "and": [
+    "Official README dekhein: ye Codex AI plugin collection desktop/coding workflow ke liye hai, Android setup explicitly given nahi hai."
+   ],
+   "bani": "Developer ko Codex AI ke sath alag-alag tools (jaise Figma, Notion, iOS build tools) ko connect karne ke liye khud se saari configurations aur plugin structures nahi banani padti. OpenAI ne is repository mein standard plugin files (jaise manifest, skills, commands, hooks) ka ek poora folder structure aur marketplace system bana kar diya hai.",
+   "job": "developers, AI engineers, iOS developers, web developers, Codex users",
+   "kahan": "Software development, UI/UX design, mobile app development, content management",
+   "kya": "Ye OpenAI ka ek official repository hai jisme Codex AI tool ke liye tayar kiye gaye alag-alag plugins ke examples diye gaye hain. Isme Figma design rules, Notion research/planning, iOS (SwiftUI), macOS, Expo/React Native, Netlify, Remotion aur Google Slides ke ready-made plugin bundles shamil hain.",
+   "lang": [
+    [
+     "JavaScript",
+     40.6
+    ],
+    [
+     "Python",
+     27.9
+    ],
+    [
+     "HTML",
+     25.9
+    ],
+    [
+     "Other",
+     5.6
+    ]
+   ],
+   "need": "Agar aap Codex AI assistant ka use karte hain aur Figma, Notion ya app development tools ke sath integration banana chahte hain, to ye repo aapke kaam ki hai. Jaise agar aap Figma design ko code mein convert karna chahte hain ya Notion mein meeting notes organize karna chahte hain, to aap yahan se example plugins dekh kar try kar sakte hain.",
+   "plat": [
+    "Codex",
+    "macOS",
+    "iOS",
+    "Web app"
+   ],
+   "r": "low",
+   "rn": "Low risk kyunki ye sirf documentation, JSON manifests aur plugin configuration examples ka official repository hai. Isme koi direct risk nahi hai.",
+   "t": "agent",
+   "type": "Codex plugin examples aur templates ki collection",
+   "win": [
+    "Official README dekhein: README excerpt mein setup command nahi di gayi hai, isme plugins ki structures aur marketplace files shamil hain."
+   ]
+  },
+  "archived": "2027-01-03"
  },
  "openai/skills": {
   "EN": {
@@ -8518,6 +8705,116 @@
    ]
   },
   "archived": "2026-12-29"
+ },
+ "starwalkercolumn/valorant-menu": {
+  "EN": {
+   "and": [
+    "Not supported for Android devices."
+   ],
+   "bani": "It was built to alter gameplay mechanics and give unauthorized advantages in the game Valorant, such as seeing through obstacles.",
+   "job": "security researchers, QA testers, developers",
+   "kahan": "Game security research and anti-cheat analysis.",
+   "kya": "This project claims to be a cheating utility for the game Valorant, offering features like silent aim, wall hacks (ESP), and bullet accuracy tweaks.",
+   "need": "It is intended for individuals analyzing game security and anti-cheat systems. For example, security researchers studying how unauthorized modifications interact with game memory.",
+   "plat": [
+    "Windows"
+   ],
+   "rn": "High risk because this breaks game terms of service, risks permanent account bans from anti-cheat systems, and game cheats often contain malware (question 1 and question 5).",
+   "type": "Game modification and cheating utility",
+   "win": [
+    "Please see the official README for details."
+   ]
+  },
+  "R": {
+   "and": [
+    "Not supported for Android devices."
+   ],
+   "bani": "Valorant game mein extra advantages (jaise wall ke aar-paar dekhna aur automated aim) lene ke irade se yeh tool banaya gaya hai. Iska aim game features ko manipulate karna hai.",
+   "job": "security researchers, QA testers, developers",
+   "kahan": "Game security research aur anti-cheat analysis.",
+   "kya": "Yeh project Valorant game ke liye ek cheat utility hai jisme silent aim, external wall hack (ESP), aur accuracy optimization jaise features claim kiye gaye hain.",
+   "lang": [
+    [
+     "HTML",
+     100.0
+    ]
+   ],
+   "need": "Yeh un logon ke liye hai jo game mechanics aur anti-cheat detection systems ki study karte hain. Example ke liye, security researchers yeh dekhne ke liye test kar sakte hain ki game hacks kaise work karte hain.",
+   "plat": [
+    "Windows"
+   ],
+   "r": "high",
+   "rn": "High risk kyunki yeh game terms of service ko break karta hai, anti-cheat detection se ban ho sakta hai, aur external game modifications mein malware ka high risk hota hai (sawaal 1 aur sawaal 5).",
+   "t": "sec",
+   "type": "Game modification and cheating utility",
+   "win": [
+    "Official README dekhein: matches/downloads ke liye official source check karein."
+   ]
+  },
+  "archived": "2027-01-03"
+ },
+ "t8y2/motty": {
+  "EN": {
+   "and": [
+    "There is no native Android APK package, but you can deploy the Docker web container on your server or host machine.",
+    "After launching the container, open your server IP in your Android phone or tablet web browser (e.g. `http://localhost:8090`)."
+   ],
+   "bani": "Managing remote servers usually requires jumping between separate tools—like a terminal for SSH, a separate app for file transfer (SFTP), and browser tabs for remote screens or AI support. Motty was created to solve this by bringing terminal logs, file transfers, remote desktops, and AI helper tools together into one single window.",
+   "job": "developers, DevOps, web developers, AI engineers, automation builders, server administrators",
+   "kahan": "Cloud hosting, IT infrastructure management, homelabs, software development agencies",
+   "kya": "Motty is a desktop app and Docker-based web workbench that combines an SSH terminal, SFTP file manager, port forwarding, VNC/RDP remote desktop, and an AI assistant into a single window. It is built natively with Go and Viva (without heavy webview memory usage) and can also run in a browser on a headless server or NAS using Docker.",
+   "need": "This is useful for anyone managing remote servers, virtual private servers (VPS), or home servers who wants to avoid switching between multiple windows. For example, while viewing a server log in the terminal, you can browse files in the SFTP panel and ask the built-in AI assistant to explain an error message—all inside the same app.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Docker",
+    "Web browser"
+   ],
+   "rn": "Medium risk because it manages remote server credentials (SSH keys, passwords) and full command execution access to servers (question 2). When hosting the Docker web interface, setting a strong password and placing it behind secure TLS protection is critical.",
+   "type": "Desktop SSH & Remote Management Client",
+   "win": [
+    "Download the Windows installer (`.exe`) or portable zip directly from the official GitHub releases page.",
+    "Alternatively, run the web build in Docker Desktop using `docker run -d --name motty -p 8090:8090 -e 'MOTTY_PASSWORD=change-me' -v motty-data:/data t8y2/motty-web:latest`."
+   ]
+  },
+  "R": {
+   "and": [
+    "Android device par koi direct APK build nahi hai, lekin aap apne server par Docker build setup kar sakte hain.",
+    "Server par container run hone ke baad Android browser mein server IP address open karein (e.g. `http://localhost:8090`)."
+   ],
+   "bani": "Server management karte time log alag-alag tools use karte hain—jaise terminal SSH ke liye, FileZilla SFTP ke liye, aur browser tabs remote desktop ya AI help ke liye. Is bhatkav ko khatam karne ke liye Motty ko banaya gaya hai, taaki ek hi unified interface mein file transfer, terminal logs, remote screen, aur AI assistant ka access mil sake.",
+   "job": "developers, DevOps, web developers, AI engineers, automation builders, server administrators",
+   "kahan": "Cloud hosting, IT infrastructure management, homelabs, software development agencies",
+   "kya": "Motty ek desktop app aur Docker-based web workbench hai jo SSH terminal, SFTP file transfer panel, port forwarding, VNC/RDP remote desktop aur AI assistant ko ek hi window mein combine karta hai. Ye Go language aur Viva framework se bani native application hai (bina kisi webview ke heavy memory usage ke), aur Docker ke through headless server ya NAS par bhi browser mein chal sakti hai.",
+   "lang": [
+    [
+     "Go",
+     94.3
+    ],
+    [
+     "Other",
+     5.7
+    ]
+   ],
+   "need": "Ye un log ke liye zaroori hai jo remote servers, VPS, ya homelab containers manage karte hain aur multiple apps kholne ke bajaye ek clean interface chahte hain. Example ke liye, jab aap apne cloud server ki log file inspect kar rahe ho, to SFTP panel se file edit kar sakte hain aur AI assistant se error logs ka meaning pooch sakte hain bina screen switch kiye.",
+   "plat": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Docker",
+    "Web browser"
+   ],
+   "r": "med",
+   "rn": "Medium risk kyunki ye remote server credentials (SSH keys, passwords) aur server environment ka full access handle karta hai (sawaal 2). Docker build expose karte time proper password set karna aur secure TLS setup karna zaroori hai.",
+   "t": "infra",
+   "type": "Desktop SSH & Remote Management Client",
+   "win": [
+    "Official GitHub releases page se Windows installer (`.exe`) ya portable zip download karke run karein.",
+    "Ya Docker Desktop par browser version chalayein using `docker run -d --name motty -p 8090:8090 -e 'MOTTY_PASSWORD=change-me' -v motty-data:/data t8y2/motty-web:latest` command."
+   ]
+  },
+  "archived": "2027-01-03"
  },
  "thedotmack/claude-mem": {
   "EN": {
